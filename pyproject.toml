@@ -1,0 +1,32 @@
+[project]
+name = "socle-uemoa"
+version = "0.1.0"
+description = "Couche régionale UEMOA des « repères socio-fiscaux » : connecteur EDEN (BCEAO), codes pays BCEAO, DBnomics BCEAO (millésimes, table des bases), EDEN → cache. Entre le socle générique et les dépôts-pays."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mahdi Ben Jelloul" }]
+dependencies = [
+    "socle-socio-fiscal",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+socle-uemoa-sonder = "socle_uemoa.sondage:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/socle_uemoa"]
+
+[tool.uv.sources]
+socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
