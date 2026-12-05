@@ -1,0 +1,13 @@
+{
+  "name": "socle-uemoa-local",
+  "owner": {
+    "name": "socle-uemoa"
+  },
+  "plugins": [
+    {
+      "name": "socle-uemoa",
+      "source": "./.claude",
+      "description": "Agents génériques de socle-uemoa"
+    }
+  ]
+}
