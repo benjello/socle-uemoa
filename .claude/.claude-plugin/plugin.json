@@ -1,5 +1,5 @@
 {
   "name": "socle-uemoa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Agents génériques de socle-uemoa (généré par socle-agents depuis .pi/agents/*.md : ne pas éditer)"
 }

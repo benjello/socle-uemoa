@@ -114,20 +114,21 @@ foi) ; une directive peut être modifiée par une directive ultérieure — vér
   d'Ivoire, 2026-12 ; citée dans `reperes-socio-fiscaux-senegal/dispositifs/tva.yml`).
 - **Accises tabacs** : directive n° 01/2017/CM/UEMOA du 22 décembre 2017 (vérifiée droit-afrique,
   2026-12 ; citée dans `reperes-socio-fiscaux-senegal/dispositifs/droits-accises.yml`, période depuis 2018).
-- **Accises autres produits** : un plafond UEMOA (cosmétiques) et une non-conformité générale sont
-  évoqués sans numéro vérifié (`reperes-socio-fiscaux-cote-ivoire/dispositifs/droits-accises.yml:
-  174,307`) — lacune. Taux de TVA ivoirien à 20 % rapproché d'une ancienne directive TVA sans
-  numéro ni date établis (`docs/notes/backlog-ci.md:52`) — lacune.
-- Impôt sur les sociétés et conventions de non-double imposition régionales : rien d'attesté dans
-  les dépôts lus ; piste à instruire, pas à affirmer.
+- **Directives-cadres et modifications** (accises 03/98 et 03/2009 avec leurs fourchettes, TVA
+  02/2009 avec le taux unique et le taux réduit) : voir la note de droit dérivé citée en fin de
+  fichier. Elle éclaire `reperes-socio-fiscaux-cote-ivoire/dispositifs/droits-accises.yml`
+  (cosmétiques, assiette). Le 20 % ivoirien est le plafond de la fourchette TVA, sans preuve qu'il
+  en découle (`docs/notes/backlog-ci.md`).
+- **Non-double imposition** : règlement UEMOA d'application directe (2008), voir la même note ; IS
+  (directive 01/2008) seulement `annonce`.
 
 ## Cadre harmonisé des finances publiques
 
 Un cadre de surveillance multilatérale UEMOA (critères de convergence, RSESM, TOFE en % du PIB)
 est attesté (`sources-afrique-ouest/sources/registre.yml`, entrée UEMOA ; `docs/notes/
-uemoa-rsesm-historique.md`). Un cadre harmonisé LOLF/nomenclature budgétaire UEMOA existe dans la
-littérature communautaire mais **n'est vérifié dans aucun fichier lu ici** : à instruire sur
-uemoa.int avant de citer un numéro.
+uemoa-rsesm-historique.md`). Le cadre harmonisé de 2009 (directives 01 et 06 à 10/2009 : transparence,
+lois de finances, comptabilité publique, nomenclature, plan comptable, TOFE) est vérifié : voir la
+note de droit dérivé.
 
 ## Prévoyance sociale (CIPRES) et OHADA
 
@@ -135,14 +136,15 @@ La **CIPRES** contrôle les caisses des pays membres ; ses rapports annuels sont
 indépendante** des textes fondateurs de chaque caisse (IPRES, CSS, IPS-CNPS, IPS-CGRAE, INPS, CMSS,
 CANAM) — voir `sources-afrique-ouest/docs/chaines/cipres.md` et l'entrée CIPRES du registre. Pour
 la base légale d'une caisse, remonter au code national de prévoyance sociale, pas au rapport
-CIPRES ; la convention et les règlements propres de la CIPRES n'ont pas été consultés ici.
-**OHADA** (actes uniformes, SYSCOHADA) : aucun fait attesté dans les fichiers lus ; piste à
-instruire sur ohada.org si un dispositif-pays en a besoin.
+CIPRES. Traité de 1993 et traité révisé : voir la note de droit dérivé ; règlements de contrôle
+non consultés. **OHADA** : AUDCIF et SYSCOHADA révisé (2017), voir la même note.
 
-## Lacunes connues (ne rien affirmer sans source primaire)
+## Textes repérés et lacunes restantes
 
-Numéro/date de la directive-cadre accises (plafonds, conformité générale) ; numéro/date de la
-directive TVA à l'origine du taux ivoirien de 20 % ; existence d'un cadre harmonisé des finances
-publiques UEMOA à confirmer sur source primaire ; règlements UEMOA/CEDEAO d'application directe non
-identifiés ; conventions de non-double imposition régionales non instruites ; textes propres CIPRES
-et OHADA non consultés.
+Numéros, dates, fourchettes et statuts (accises 03/98 et 03/2009, TVA 02/2009, règlement 08/2008
+de non-double imposition, directives de 2009 des finances publiques, CIPRES, AUDCIF/SYSCOHADA) :
+`sources-afrique-ouest/docs/notes/uemoa-droit-derive.md`. Lis-la avant de chercher en ligne ; ne
+recopie pas ses faits ici. Ses lacunes restent ouvertes : fourchette tabacs de 01/2017, art. 29
+d'origine de 02/98, origine du 20 % ivoirien, acte additionnel CEDEAO, directive 01/2008 (IS),
+règlements CIPRES de contrôle, Bulletins officiels UEMOA depuis 2023. uemoa.int : certificat TLS
+incomplet (`curl -k`).
