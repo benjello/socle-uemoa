@@ -52,6 +52,23 @@ def tableau_long(eden: list[dict], wdi: list[dict], weo: list[dict]) -> tuple[st
     return entete + corps, min(par), max(par)
 
 
+def donnees_long(eden: list[dict], wdi: list[dict], weo: list[dict]):
+    """Les trois diffuseurs année par année (cellule vide si absent) : l'onglet Données et le
+    figdata téléchargeable de la figure riche."""
+    import pandas as pd
+
+    par: dict[int, dict] = {}
+    for nom, lignes in (("BCEAO EDEN", eden), ("Banque mondiale", wdi), ("FMI WEO", weo)):
+        for r in lignes:
+            d = par.setdefault(int(r["periode"]), {})
+            d[nom] = round(float(r["valeur"]), 1)
+            if nom == "BCEAO EDEN":
+                d["Segment EDEN"] = r["base"]
+    colonnes = ["BCEAO EDEN", "Segment EDEN", "Banque mondiale", "FMI WEO"]
+    return pd.DataFrame([{"Année": a, **{c: d.get(c) for c in colonnes}}
+                         for a, d in sorted(par.items())])
+
+
 def sources_catalogue(catalogue: Path, prefixe: str) -> str:
     """Onglet Sources : titre, sources et réserves des trois entrées du catalogue (préfixe « Snapshot … » élagué)."""
     from socle.serie import charger_catalogue
@@ -95,7 +112,9 @@ def figure_long(eden: list[dict], wdi: list[dict], weo: list[dict]):
 
 
 def pib_nominal_long(prefixe: str, pays_de: str, racine: Path | None = None) -> str:
-    """Markdown de la figure à onglets `#fig-pib-nominal-long` (slug « pib-nominal-long »).
+    """Markdown de la figure riche à onglets `#fig-pib-nominal-long` (slug « pib-nominal-long ») :
+    tableau exportable et figdata sourcé (`socle.figtools_riche`). La cellule ne porte pas de
+    `#| label: fig-…` (la figure est numérotée par le composant).
 
     `prefixe` : « sn », « ci », « ml » ; `pays_de` : « du Sénégal », « de la Côte d'Ivoire », « du Mali ».
     """
@@ -104,9 +123,9 @@ def pib_nominal_long(prefixe: str, pays_de: str, racine: Path | None = None) -> 
     racine = racine or quarto.racine()
     cache = racine / "data" / "seriescache"
     eden, wdi, weo = (_lire(cache, prefixe, suffixe) for _, suffixe, _ in SERIES)
-    table, a0, a1 = tableau_long(eden, wdi, weo)
+    _table, a0, a1 = tableau_long(eden, wdi, weo)
     return quarto.figure_tabs(
-        figure_long(eden, wdi, weo), table, slug="pib-nominal-long",
+        figure_long(eden, wdi, weo), donnees_long(eden, wdi, weo), slug="pib-nominal-long",
         caption=(f"PIB nominal {pays_de} selon trois diffuseurs, {a0}-{a1}, en milliards de FCFA "
                  "(séries non raccordées)"),
         sources_md=sources_catalogue(racine / "catalog.yml", prefixe),
