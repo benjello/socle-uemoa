@@ -1,0 +1,418 @@
+annee,variable,unite,valeur,code_source
+1905,net_public_revenue,1937 PPP F per head,20.11281394958496,1
+1905,tax_revenue,1937 PPP F per head,17.96153450012207,1
+1905,head_taxes,1937 PPP F per head,8.313817977905273,1
+1905,external_trade_taxes,1937 PPP F per head,8.648030281066895,1
+1905,export_taxes,1937 PPP F per head,0.6447344422340393,1
+1905,import_taxes,1937 PPP F per head,7.920064926147461,1
+1905,intermediate_taxes,1937 PPP F per head,0.9996855854988098,1
+1905,direct_intermediate_taxes,1937 PPP F per head,0.7351655960083008,1
+1905,indirect_intermediate_taxes,1937 PPP F per head,0.2645200490951538,1
+1905,modern_taxes,1937 PPP F per head,0,1
+1905,direct_modern_taxes,1937 PPP F per head,0,1
+1905,indirect_modern_taxes,1937 PPP F per head,0,1
+1905,monopoly_revenue,1937 PPP F per head,0.9448256492614746,1
+1905,net_subsidies_from_france,1937 PPP F per head,1.6365126371383667,1
+1905,net_borrowing,1937 PPP F per head,17.494749069213867,1
+1905,gdp,1937 PPP F per head,519.5604248046875,1
+1905,total_population,no unit,11742103,1
+1905,deflator_base_100_1937,no unit,6.6934404373168945,1
+1905,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1907,net_public_revenue,1937 PPP F per head,21.815811157226562,1
+1907,tax_revenue,1937 PPP F per head,19.191219329833984,1
+1907,head_taxes,1937 PPP F per head,7.447207450866699,1
+1907,external_trade_taxes,1937 PPP F per head,10.322566986083984,1
+1907,export_taxes,1937 PPP F per head,0.879339337348938,1
+1907,import_taxes,1937 PPP F per head,9.334392547607422,1
+1907,intermediate_taxes,1937 PPP F per head,1.4167876243591309,1
+1907,direct_intermediate_taxes,1937 PPP F per head,1.1331446170806885,1
+1907,indirect_intermediate_taxes,1937 PPP F per head,0.2836430072784424,1
+1907,modern_taxes,1937 PPP F per head,0.004657824989408255,1
+1907,direct_modern_taxes,1937 PPP F per head,0,1
+1907,indirect_modern_taxes,1937 PPP F per head,0.004657824989408255,1
+1907,monopoly_revenue,1937 PPP F per head,1.9430036544799805,1
+1907,net_subsidies_from_france,1937 PPP F per head,1.2527304887771606,1
+1907,net_borrowing,1937 PPP F per head,6.379950523376465,1
+1907,gdp,1937 PPP F per head,506.64837646484375,1
+1907,total_population,no unit,11949809,1
+1907,deflator_base_100_1937,no unit,6.480881214141846,1
+1907,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1910,net_public_revenue,1937 PPP F per head,30.22435760498047,1
+1910,tax_revenue,1937 PPP F per head,27.05548667907715,1
+1910,head_taxes,1937 PPP F per head,11.506081581115723,1
+1910,external_trade_taxes,1937 PPP F per head,13.482475280761719,1
+1910,export_taxes,1937 PPP F per head,0.9695717692375183,1
+1910,import_taxes,1937 PPP F per head,12.472004890441895,1
+1910,intermediate_taxes,1937 PPP F per head,2.060579776763916,1
+1910,direct_intermediate_taxes,1937 PPP F per head,1.6823009252548218,1
+1910,indirect_intermediate_taxes,1937 PPP F per head,0.3782789409160614,1
+1910,modern_taxes,1937 PPP F per head,0.006348708178848028,1
+1910,direct_modern_taxes,1937 PPP F per head,0,1
+1910,indirect_modern_taxes,1937 PPP F per head,0.006348708178848028,1
+1910,monopoly_revenue,1937 PPP F per head,2.397216796875,1
+1910,net_subsidies_from_france,1937 PPP F per head,0.6175439953804016,1
+1910,net_borrowing,1937 PPP F per head,2.858856439590454,1
+1910,gdp,1937 PPP F per head,535.5165405273438,1
+1910,total_population,no unit,12268830,1
+1910,deflator_base_100_1937,no unit,6.321112632751465,1
+1910,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1913,net_public_revenue,1937 PPP F per head,33.02180480957031,1
+1913,tax_revenue,1937 PPP F per head,28.329198837280273,1
+1913,head_taxes,1937 PPP F per head,13.798492431640625,1
+1913,external_trade_taxes,1937 PPP F per head,12.66252613067627,1
+1913,export_taxes,1937 PPP F per head,0.5507879853248596,1
+1913,import_taxes,1937 PPP F per head,12.072484970092773,1
+1913,intermediate_taxes,1937 PPP F per head,1.817539095878601,1
+1913,direct_intermediate_taxes,1937 PPP F per head,1.4783834218978882,1
+1913,indirect_intermediate_taxes,1937 PPP F per head,0.3391555845737457,1
+1913,modern_taxes,1937 PPP F per head,0.050641365349292755,1
+1913,direct_modern_taxes,1937 PPP F per head,0,1
+1913,indirect_modern_taxes,1937 PPP F per head,0.050641365349292755,1
+1913,monopoly_revenue,1937 PPP F per head,4.149030685424805,1
+1913,net_subsidies_from_france,1937 PPP F per head,0.8602105379104614,1
+1913,net_borrowing,1937 PPP F per head,-2.4131100177764893,1
+1913,gdp,1937 PPP F per head,515.4395751953125,1
+1913,total_population,no unit,12542497,1
+1913,deflator_base_100_1937,no unit,6.238303184509277,1
+1913,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1916,net_public_revenue,1937 PPP F per head,21.491130828857422,1
+1916,tax_revenue,1937 PPP F per head,18.57308578491211,1
+1916,head_taxes,1937 PPP F per head,10.270865440368652,1
+1916,external_trade_taxes,1937 PPP F per head,6.914874076843262,1
+1916,export_taxes,1937 PPP F per head,0.24747487902641296,1
+1916,import_taxes,1937 PPP F per head,6.639363765716553,1
+1916,intermediate_taxes,1937 PPP F per head,1.3863937854766846,1
+1916,direct_intermediate_taxes,1937 PPP F per head,1.3057372570037842,1
+1916,indirect_intermediate_taxes,1937 PPP F per head,0.08065658807754517,1
+1916,modern_taxes,1937 PPP F per head,0.0009539879392832518,1
+1916,direct_modern_taxes,1937 PPP F per head,0,1
+1916,indirect_modern_taxes,1937 PPP F per head,0.0009539879392832518,1
+1916,monopoly_revenue,1937 PPP F per head,2.3911044597625732,1
+1916,net_subsidies_from_france,1937 PPP F per head,0.14261490106582642,1
+1916,net_borrowing,1937 PPP F per head,-3.364677906036377,1
+1916,gdp,1937 PPP F per head,478.1758728027344,1
+1916,total_population,no unit,12822355,1
+1916,deflator_base_100_1937,no unit,4.321521282196045,1
+1916,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1919,net_public_revenue,1937 PPP F per head,18.254135131835938,1
+1919,tax_revenue,1937 PPP F per head,15.555397033691406,1
+1919,head_taxes,1937 PPP F per head,7.584525108337402,1
+1919,external_trade_taxes,1937 PPP F per head,6.69669246673584,1
+1919,export_taxes,1937 PPP F per head,1.2559725046157837,1
+1919,import_taxes,1937 PPP F per head,5.172379016876221,1
+1919,intermediate_taxes,1937 PPP F per head,1.273703694343567,1
+1919,direct_intermediate_taxes,1937 PPP F per head,0.8721757531166077,1
+1919,indirect_intermediate_taxes,1937 PPP F per head,0.40152791142463684,1
+1919,modern_taxes,1937 PPP F per head,0.0004759179428219795,1
+1919,direct_modern_taxes,1937 PPP F per head,0,1
+1919,indirect_modern_taxes,1937 PPP F per head,0.0004759179428219795,1
+1919,monopoly_revenue,1937 PPP F per head,1.767019510269165,1
+1919,net_subsidies_from_france,1937 PPP F per head,1.2881240844726562,1
+1919,net_borrowing,1937 PPP F per head,-1.2992023229599,1
+1919,gdp,1937 PPP F per head,485.71429443359375,1
+1919,total_population,no unit,13108546,1
+1919,deflator_base_100_1937,no unit,2.2177865505218506,1
+1919,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1922,net_public_revenue,1937 PPP F per head,25.127290725708008,1
+1922,tax_revenue,1937 PPP F per head,21.669116973876953,1
+1922,head_taxes,1937 PPP F per head,10.258973121643066,1
+1922,external_trade_taxes,1937 PPP F per head,7.712573051452637,1
+1922,export_taxes,1937 PPP F per head,1.489737629890442,1
+1922,import_taxes,1937 PPP F per head,6.075970649719238,1
+1922,intermediate_taxes,1937 PPP F per head,3.697176694869995,1
+1922,direct_intermediate_taxes,1937 PPP F per head,3.212595224380493,1
+1922,indirect_intermediate_taxes,1937 PPP F per head,0.4845813810825348,1
+1922,modern_taxes,1937 PPP F per head,0.0003936294815503061,1
+1922,direct_modern_taxes,1937 PPP F per head,0,1
+1922,indirect_modern_taxes,1937 PPP F per head,0.0003936294815503061,1
+1922,monopoly_revenue,1937 PPP F per head,2.6729559898376465,1
+1922,net_subsidies_from_france,1937 PPP F per head,1.4181327819824219,1
+1922,net_borrowing,1937 PPP F per head,2.9183828830718994,1
+1922,gdp,1937 PPP F per head,480.3077087402344,1
+1922,total_population,no unit,13592014,1
+1922,european_population,no unit,8876,1
+1922,deflator_base_100_1937,no unit,1.8011527061462402,1
+1922,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1925,net_public_revenue,1937 PPP F per head,34.151763916015625,1
+1925,tax_revenue,1937 PPP F per head,30.178834915161133,1
+1925,head_taxes,1937 PPP F per head,9.250743865966797,1
+1925,external_trade_taxes,1937 PPP F per head,13.025245666503906,1
+1925,export_taxes,1937 PPP F per head,1.8856453895568848,1
+1925,import_taxes,1937 PPP F per head,11.001612663269043,1
+1925,intermediate_taxes,1937 PPP F per head,7.871155261993408,1
+1925,direct_intermediate_taxes,1937 PPP F per head,7.118238925933838,1
+1925,indirect_intermediate_taxes,1937 PPP F per head,0.7529162764549255,1
+1925,modern_taxes,1937 PPP F per head,0.03169149160385132,1
+1925,direct_modern_taxes,1937 PPP F per head,0,1
+1925,indirect_modern_taxes,1937 PPP F per head,0.03169149160385132,1
+1925,monopoly_revenue,1937 PPP F per head,3.2242207527160645,1
+1925,net_subsidies_from_france,1937 PPP F per head,0.2648043930530548,1
+1925,net_borrowing,1937 PPP F per head,-1.959262728691101,1
+1925,gdp,1937 PPP F per head,544.6923217773438,1
+1925,total_population,no unit,14193445,1
+1925,european_population,no unit,13418,1
+1925,deflator_base_100_1937,no unit,1.3008975982666016,1
+1925,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1928,net_public_revenue,1937 PPP F per head,47.93867874145508,1
+1928,tax_revenue,1937 PPP F per head,41.233985900878906,1
+1928,head_taxes,1937 PPP F per head,12.518182754516602,1
+1928,external_trade_taxes,1937 PPP F per head,17.36922264099121,1
+1928,export_taxes,1937 PPP F per head,2.658001661300659,1
+1928,import_taxes,1937 PPP F per head,14.546026229858398,1
+1928,intermediate_taxes,1937 PPP F per head,11.254457473754883,1
+1928,direct_intermediate_taxes,1937 PPP F per head,9.888120651245117,1
+1928,indirect_intermediate_taxes,1937 PPP F per head,1.3663376569747925,1
+1928,modern_taxes,1937 PPP F per head,0.09212516248226166,1
+1928,direct_modern_taxes,1937 PPP F per head,0,1
+1928,indirect_modern_taxes,1937 PPP F per head,0.09212516248226166,1
+1928,monopoly_revenue,1937 PPP F per head,5.817159652709961,1
+1928,net_subsidies_from_france,1937 PPP F per head,-0.6623976230621338,1
+1928,net_borrowing,1937 PPP F per head,-1.211181402206421,1
+1928,gdp,1937 PPP F per head,580.0220336914062,1
+1928,total_population,no unit,14821667,1
+1928,european_population,no unit,17789,1
+1928,deflator_base_100_1937,no unit,1.0506409406661987,1
+1928,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1931,net_public_revenue,1937 PPP F per head,40.850833892822266,1
+1931,tax_revenue,1937 PPP F per head,31.874980926513672,1
+1931,head_taxes,1937 PPP F per head,14.685062408447266,1
+1931,external_trade_taxes,1937 PPP F per head,9.30427360534668,1
+1931,export_taxes,1937 PPP F per head,1.7488845586776733,1
+1931,import_taxes,1937 PPP F per head,7.419412612915039,1
+1931,intermediate_taxes,1937 PPP F per head,7.053920745849609,1
+1931,direct_intermediate_taxes,1937 PPP F per head,5.833862781524658,1
+1931,indirect_intermediate_taxes,1937 PPP F per head,1.2200582027435303,1
+1931,modern_taxes,1937 PPP F per head,0.8317257165908813,1
+1931,direct_modern_taxes,1937 PPP F per head,0,1
+1931,indirect_modern_taxes,1937 PPP F per head,0.8317257165908813,1
+1931,monopoly_revenue,1937 PPP F per head,6.527308464050293,1
+1931,net_subsidies_from_france,1937 PPP F per head,-0.5909205675125122,1
+1931,net_borrowing,1937 PPP F per head,5.781915187835693,1
+1931,gdp,1937 PPP F per head,535.1428833007812,1
+1931,total_population,no unit,15458814,1
+1931,european_population,no unit,22088,1
+1931,deflator_base_100_1937,no unit,1.0428615808486938,1
+1931,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1934,net_public_revenue,1937 PPP F per head,39.034244537353516,1
+1934,tax_revenue,1937 PPP F per head,31.535921096801758,1
+1934,head_taxes,1937 PPP F per head,12.874554634094238,1
+1934,external_trade_taxes,1937 PPP F per head,11.454387664794922,1
+1934,export_taxes,1937 PPP F per head,1.7251648902893066,1
+1934,import_taxes,1937 PPP F per head,9.207063674926758,1
+1934,intermediate_taxes,1937 PPP F per head,4.361942768096924,1
+1934,direct_intermediate_taxes,1937 PPP F per head,2.6114399433135986,1
+1934,indirect_intermediate_taxes,1937 PPP F per head,1.750502586364746,1
+1934,modern_taxes,1937 PPP F per head,2.845036029815674,1
+1934,direct_modern_taxes,1937 PPP F per head,0.1394004225730896,1
+1934,indirect_modern_taxes,1937 PPP F per head,2.7056355476379395,1
+1934,monopoly_revenue,1937 PPP F per head,5.405514717102051,1
+1934,net_subsidies_from_france,1937 PPP F per head,4.485208988189697,1
+1934,net_borrowing,1937 PPP F per head,2.2884693145751953,1
+1934,gdp,1937 PPP F per head,473.72528076171875,1
+1934,total_population,no unit,16083768,1
+1934,european_population,no unit,23794,1
+1934,deflator_base_100_1937,no unit,1.1629259586334229,1
+1934,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1937,net_public_revenue,1937 PPP F per head,49.868797302246094,1
+1937,tax_revenue,1937 PPP F per head,42.23457717895508,1
+1937,head_taxes,1937 PPP F per head,11.349750518798828,1
+1937,external_trade_taxes,1937 PPP F per head,20.723125457763672,1
+1937,export_taxes,1937 PPP F per head,3.08127760887146,1
+1937,import_taxes,1937 PPP F per head,16.929153442382812,1
+1937,intermediate_taxes,1937 PPP F per head,5.090582370758057,1
+1937,direct_intermediate_taxes,1937 PPP F per head,2.9056737422943115,1
+1937,indirect_intermediate_taxes,1937 PPP F per head,2.184908390045166,1
+1937,modern_taxes,1937 PPP F per head,5.071117877960205,1
+1937,direct_modern_taxes,1937 PPP F per head,0.20972788333892822,1
+1937,indirect_modern_taxes,1937 PPP F per head,4.861389636993408,1
+1937,monopoly_revenue,1937 PPP F per head,5.841705322265625,1
+1937,net_subsidies_from_france,1937 PPP F per head,0.9110504984855652,1
+1937,net_borrowing,1937 PPP F per head,1.8876863718032837,1
+1937,gdp,1937 PPP F per head,548.6813354492188,1
+1937,total_population,no unit,16734076,1
+1937,european_population,no unit,25633,1
+1937,deflator_base_100_1937,no unit,1,1
+1937,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1940,net_public_revenue,1937 PPP F per head,30.979816436767578,1
+1940,tax_revenue,1937 PPP F per head,24.73097038269043,1
+1940,head_taxes,1937 PPP F per head,9.59850025177002,1
+1940,external_trade_taxes,1937 PPP F per head,8.887038230895996,1
+1940,export_taxes,1937 PPP F per head,1.8461766242980957,1
+1940,import_taxes,1937 PPP F per head,6.461544990539551,1
+1940,intermediate_taxes,1937 PPP F per head,2.9800307750701904,1
+1940,direct_intermediate_taxes,1937 PPP F per head,1.6800918579101562,1
+1940,indirect_intermediate_taxes,1937 PPP F per head,1.2999390363693237,1
+1940,modern_taxes,1937 PPP F per head,3.2654001712799072,1
+1940,direct_modern_taxes,1937 PPP F per head,0.5068249106407166,1
+1940,indirect_modern_taxes,1937 PPP F per head,2.758575201034546,1
+1940,monopoly_revenue,1937 PPP F per head,5.197210788726807,1
+1940,net_subsidies_from_france,1937 PPP F per head,1.6584320068359375,1
+1940,net_borrowing,1937 PPP F per head,3.931532859802246,1
+1940,gdp,1937 PPP F per head,491.3626708984375,1
+1940,total_population,no unit,17410768,1
+1940,european_population,no unit,27613,1
+1940,deflator_base_100_1937,no unit,0.5504183173179626,1
+1940,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1946,net_public_revenue,1937 PPP F per head,52.03182601928711,1
+1946,tax_revenue,1937 PPP F per head,41.24538040161133,1
+1946,head_taxes,1937 PPP F per head,7.9370198249816895,1
+1946,external_trade_taxes,1937 PPP F per head,22.160778045654297,1
+1946,export_taxes,1937 PPP F per head,3.08990740776062,1
+1946,import_taxes,1937 PPP F per head,18.641559600830078,1
+1946,intermediate_taxes,1937 PPP F per head,8.015401840209961,1
+1946,direct_intermediate_taxes,1937 PPP F per head,1.8605527877807617,1
+1946,indirect_intermediate_taxes,1937 PPP F per head,6.154849052429199,1
+1946,modern_taxes,1937 PPP F per head,3.1321842670440674,1
+1946,direct_modern_taxes,1937 PPP F per head,3.1321842670440674,1
+1946,indirect_modern_taxes,1937 PPP F per head,0,1
+1946,monopoly_revenue,1937 PPP F per head,7.290656089782715,1
+1946,net_subsidies_from_france,1937 PPP F per head,2.1302692890167236,1
+1946,net_borrowing,1937 PPP F per head,3.4532113075256348,1
+1946,gdp,1937 PPP F per head,406.4065856933594,1
+1946,total_population,no unit,19298484,1
+1946,european_population,no unit,32044,1
+1946,deflator_base_100_1937,no unit,0.19038553535938263,1
+1946,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1949,net_public_revenue,1937 PPP F per head,98.70088958740234,1
+1949,tax_revenue,1937 PPP F per head,76.25830841064453,1
+1949,head_taxes,1937 PPP F per head,10.854247093200684,1
+1949,external_trade_taxes,1937 PPP F per head,42.669464111328125,1
+1949,export_taxes,1937 PPP F per head,9.228721618652344,1
+1949,import_taxes,1937 PPP F per head,32.8065299987793,1
+1949,intermediate_taxes,1937 PPP F per head,15.398650169372559,1
+1949,direct_intermediate_taxes,1937 PPP F per head,4.6451263427734375,1
+1949,indirect_intermediate_taxes,1937 PPP F per head,10.753523826599121,1
+1949,modern_taxes,1937 PPP F per head,7.335946083068848,1
+1949,direct_modern_taxes,1937 PPP F per head,5.466707706451416,1
+1949,indirect_modern_taxes,1937 PPP F per head,1.8692381381988525,1
+1949,monopoly_revenue,1937 PPP F per head,14.564764976501465,1
+1949,net_subsidies_from_france,1937 PPP F per head,29.106687545776367,1
+1949,net_borrowing,1937 PPP F per head,-2.7771406173706055,1
+1949,gdp,1937 PPP F per head,747.75830078125,1
+1949,total_population,no unit,20341772,1
+1949,european_population,no unit,58798,1
+1949,deflator_base_100_1937,no unit,0.08958486467599869,1
+1949,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1952,net_public_revenue,1937 PPP F per head,128.92596435546875,1
+1952,tax_revenue,1937 PPP F per head,99.8962173461914,1
+1952,head_taxes,1937 PPP F per head,17.458847045898438,1
+1952,external_trade_taxes,1937 PPP F per head,47.88509750366211,1
+1952,export_taxes,1937 PPP F per head,13.610917091369629,1
+1952,import_taxes,1937 PPP F per head,33.43012237548828,1
+1952,intermediate_taxes,1937 PPP F per head,22.357820510864258,1
+1952,direct_intermediate_taxes,1937 PPP F per head,6.378074645996094,1
+1952,indirect_intermediate_taxes,1937 PPP F per head,15.979745864868164,1
+1952,modern_taxes,1937 PPP F per head,12.19444751739502,1
+1952,direct_modern_taxes,1937 PPP F per head,7.749105453491211,1
+1952,indirect_modern_taxes,1937 PPP F per head,4.445342063903809,1
+1952,monopoly_revenue,1937 PPP F per head,22.12459373474121,1
+1952,net_subsidies_from_france,1937 PPP F per head,74.97004699707031,1
+1952,net_borrowing,1937 PPP F per head,-0.20004312694072723,1
+1952,gdp,1937 PPP F per head,877.3406982421875,1
+1952,total_population,no unit,21599072,1
+1952,european_population,no unit,67863,1
+1952,deflator_base_100_1937,no unit,0.06705109030008316,1
+1952,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1955,net_public_revenue,1937 PPP F per head,133.32089233398438,1
+1955,tax_revenue,1937 PPP F per head,115.9950942993164,1
+1955,head_taxes,1937 PPP F per head,21.489055633544922,1
+1955,external_trade_taxes,1937 PPP F per head,50.39080810546875,1
+1955,export_taxes,1937 PPP F per head,13.750935554504395,1
+1955,import_taxes,1937 PPP F per head,36.047969818115234,1
+1955,intermediate_taxes,1937 PPP F per head,30.813016891479492,1
+1955,direct_intermediate_taxes,1937 PPP F per head,5.852358818054199,1
+1955,indirect_intermediate_taxes,1937 PPP F per head,24.960657119750977,1
+1955,modern_taxes,1937 PPP F per head,13.30221176147461,1
+1955,direct_modern_taxes,1937 PPP F per head,7.383938789367676,1
+1955,indirect_modern_taxes,1937 PPP F per head,5.918272972106934,1
+1955,monopoly_revenue,1937 PPP F per head,13.476401329040527,1
+1955,net_subsidies_from_france,1937 PPP F per head,20.267135620117188,1
+1955,net_borrowing,1937 PPP F per head,-2.6240103244781494,1
+1955,gdp,1937 PPP F per head,915.7142944335938,1
+1955,total_population,no unit,22998704,1
+1955,european_population,no unit,83529,1
+1955,deflator_base_100_1937,no unit,0.05850005894899368,1
+1955,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1958,net_public_revenue,1937 PPP F per head,112.84276580810547,1
+1958,tax_revenue,1937 PPP F per head,94.34243774414062,1
+1958,head_taxes,1937 PPP F per head,12.620229721069336,1
+1958,external_trade_taxes,1937 PPP F per head,59.377044677734375,1
+1958,intermediate_taxes,1937 PPP F per head,12.230202674865723,1
+1958,direct_intermediate_taxes,1937 PPP F per head,5.44230318069458,1
+1958,indirect_intermediate_taxes,1937 PPP F per head,6.787898063659668,1
+1958,modern_taxes,1937 PPP F per head,10.651989936828613,1
+1958,direct_modern_taxes,1937 PPP F per head,7.486391544342041,1
+1958,indirect_modern_taxes,1937 PPP F per head,3.165598154067993,1
+1958,monopoly_revenue,1937 PPP F per head,8.128334999084473,1
+1958,net_subsidies_from_france,1937 PPP F per head,25.153831481933594,1
+1958,net_borrowing,1937 PPP F per head,-5.2268147468566895,1
+1958,gdp,1937 PPP F per head,965.3407592773438,1
+1958,total_population,no unit,24549274,1
+1958,deflator_base_100_1937,no unit,0.04026170074939728,1
+1958,purchasing_power_parity_adjustor,no unit,1.0989011526107788,1
+1959,net_public_revenue,1937 PPP F per head,104.44720458984375,2
+1959,tax_revenue,1937 PPP F per head,97.3258056640625,2
+1959,external_trade_taxes,1937 PPP F per head,60.78510665893555,2
+1959,monopoly_revenue,1937 PPP F per head,7.121399879455566,2
+1959,net_subsidies_from_france,1937 PPP F per head,31.693546295166016,2
+1959,net_borrowing,1937 PPP F per head,-3.5607004165649414,2
+1959,gdp,1937 PPP F per head,984.4615478515625,2
+1959,total_population,no unit,25100350,2
+1959,deflator_base_100_1937,no unit,0.03614714741706848,2
+1959,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1960,net_public_revenue,1937 PPP F per head,119.41252899169922,2
+1960,net_subsidies_from_france,1937 PPP F per head,28.60683822631836,2
+1960,net_borrowing,1937 PPP F per head,7.264616012573242,2
+1960,gdp,1937 PPP F per head,1009.9011840820312,2
+1960,total_population,no unit,25665284,2
+1960,deflator_base_100_1937,no unit,0.033611636608839035,2
+1960,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1961,net_public_revenue,1937 PPP F per head,127.13610076904297,2
+1961,net_subsidies_from_france,1937 PPP F per head,25.969661712646484,2
+1961,net_borrowing,1937 PPP F per head,6.378178596496582,2
+1961,gdp,1937 PPP F per head,1035.1539306640625,2
+1961,total_population,no unit,26330140,2
+1961,deflator_base_100_1937,no unit,0.03250933066010475,2
+1961,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1962,net_public_revenue,1937 PPP F per head,137.62698364257812,2
+1962,net_subsidies_from_france,1937 PPP F per head,27.350576400756836,2
+1962,net_borrowing,1937 PPP F per head,4.997678756713867,2
+1962,gdp,1937 PPP F per head,1037.461669921875,2
+1962,total_population,no unit,27013340,2
+1962,deflator_base_100_1937,no unit,0.03153619170188904,2
+1962,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1963,net_public_revenue,1937 PPP F per head,131.1470184326172,2
+1963,net_subsidies_from_france,1937 PPP F per head,26.507165908813477,2
+1963,net_borrowing,1937 PPP F per head,6.081753253936768,2
+1963,gdp,1937 PPP F per head,1064.1978759765625,2
+1963,total_population,no unit,27715420,2
+1963,deflator_base_100_1937,no unit,0.030525775626301765,2
+1963,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1964,net_public_revenue,1937 PPP F per head,131.5277862548828,2
+1964,net_subsidies_from_france,1937 PPP F per head,37.50129699707031,2
+1964,net_borrowing,1937 PPP F per head,7.723556041717529,2
+1964,gdp,1937 PPP F per head,1111.9671630859375,2
+1964,total_population,no unit,28436938,2
+1964,deflator_base_100_1937,no unit,0.029677994549274445,2
+1964,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1965,net_public_revenue,1937 PPP F per head,131.60723876953125,2
+1965,net_subsidies_from_france,1937 PPP F per head,32.905364990234375,2
+1965,net_borrowing,1937 PPP F per head,3.176252841949463,2
+1965,gdp,1937 PPP F per head,1112.6923828125,2
+1965,total_population,no unit,29178472,2
+1965,deflator_base_100_1937,no unit,0.02865534834563732,2
+1965,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1966,net_public_revenue,1937 PPP F per head,140.5404815673828,2
+1966,net_subsidies_from_france,1937 PPP F per head,29.26396369934082,2
+1966,net_borrowing,1937 PPP F per head,2.913740634918213,2
+1966,gdp,1937 PPP F per head,1127.835205078125,2
+1966,total_population,no unit,29940612,2
+1966,deflator_base_100_1937,no unit,0.027822138741612434,2
+1966,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2
+1967,net_public_revenue,1937 PPP F per head,142.63792419433594,2
+1967,net_subsidies_from_france,1937 PPP F per head,36.893463134765625,2
+1967,net_borrowing,1937 PPP F per head,1.7403773069381714,2
+1967,gdp,1937 PPP F per head,1125.681396484375,2
+1967,total_population,no unit,30723972,2
+1967,deflator_base_100_1937,no unit,0.02879222296178341,2
+1967,purchasing_power_parity_adjustor,no unit,1.0989011526107788,2

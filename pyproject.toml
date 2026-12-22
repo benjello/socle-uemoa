@@ -12,7 +12,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff>=0.5"]
+dev = ["pytest>=8.0", "ruff>=0.5", "socle-uemoa[quarto]"]
+# figures (aof.figure_structure, finances_aof) : pandas, matplotlib, itables via le socle
+quarto = ["socle-socio-fiscal[quarto]"]
 
 [project.scripts]
 socle-uemoa-sonder = "socle_uemoa.sondage:main"

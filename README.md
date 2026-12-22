@@ -22,6 +22,7 @@ UEMOA importe les deux. La Tunisie n'importe que le socle.
 | `socle_uemoa.connecteurs.eden` | connecteur EDEN (edenpub.bceao.int : formulaires à état de session), codes pays (`PAYS`, `prefixe_serie`), libellés des tableaux, `ConnecteurEden` (protocole `socle.connecteurs.interface.ConnecteurSeries`, indicateur `"<idTab>:<code>"`) |
 | `socle_uemoa.macro` | `extraire_serie`, `eden_vers_cache` (EDEN → snapshot `socle.cache`), à l'identique de l'ancien `socle.macro` |
 | `socle_uemoa.sondage` | sondage EDEN par fenêtres d'années avec cache par fenêtre (`socle.fenetres`) : contre l'instabilité du serveur ; une fenêtre capturée n'est jamais re-sollicitée. CLI `socle-uemoa-sonder` |
+| `socle_uemoa.aof` | finances de la fédération de l'AOF (Cogneau, Dupraz, Mesplé-Somps, JEH 2021 ; openICPSR 133361, CC BY-SA 4.0) : `lire`, `structure`, `ecarts`, `figure_structure`, `finances_aof(pays_de)` (figure à onglets `#fig-aof-recettes-coloniales`, une par page) ; CSV empaqueté `donnees/aof-cogneau.csv` construit par `scripts/construire_aof_cogneau.py`. Extra `quarto` requis |
 | `socle_uemoa.dbnomics_bceao` | BCEAO via DBnomics : `connecteur(idtab)` (API, dernière version, connecteur générique du socle), exports bruts versionnés (`lister_millesimes`, `telecharger_millesime` avec cache par millésime, `lire_export_brut`, `series_par_millesime`), table `BASES` / `base_de` |
 
 ### Ce qu'EDEN est, et n'est pas
