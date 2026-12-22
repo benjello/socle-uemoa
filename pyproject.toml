@@ -18,6 +18,7 @@ quarto = ["socle-socio-fiscal[quarto]"]
 
 [project.scripts]
 socle-uemoa-sonder = "socle_uemoa.sondage:main"
+socle-uemoa-dbnomics = "socle_uemoa.dbnomics_cli:main"
 
 [build-system]
 requires = ["hatchling"]

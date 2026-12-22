@@ -26,6 +26,7 @@ pas dans EDEN et restent **à confirmer** par l'ANStat / l'INSTAT. Sénégal : n
 from __future__ import annotations
 
 import re
+import warnings
 from pathlib import Path
 from urllib.parse import quote
 
@@ -61,9 +62,17 @@ SOURCE_DATA_WEB = "https://git.nomics.world/dbnomics-source-data/bceao-source-da
 FICHIERS = {
     "2": "A_2_TABLEAU_DES_OPERATIONS_FINANCIERES_DE_L'ETAT.csv",
     "3": "A_3_PIB_ET_SES_EMPLOIS_EN_VALEUR_NOMINALE.csv",
+    "5": "A_5_INDICE_DES_PRIX_A_LA_CONSOMMATION_ANNUEL.csv",
     "17": "A_17_PIB_ET_SES_EMPLOIS_A_PRIX_CONSTANT.csv",
     "39": "A_39_PRINCIPAUX_INDICATEURS_MACROECONOMIQUES.csv",
 }
+# Tableaux dont les segments de base sont connus (comptes nationaux) ; pour les autres, la colonne
+# `base` du « tidy » prend le libellé de SANS_BASE (ou « sans objet »).
+TABLEAUX_A_BASE = ("3", "17")
+SANS_BASE = {"2": "sans objet (TOFE)", "5": "indice (base non écrite dans EDEN)"}
+# Années affichées par défaut dans la matrice de ruptures.
+ANNEES_RUPTURES = (1985, 1989, 1990, 1995, 1999, 2000, 2005, 2010, 2013, 2014, 2015, 2018, 2020,
+                   2022, 2023)
 UA = "socle-uemoa/0.1 (recherche)"
 
 # Segments de base par pays et millésime (date du commit, AAAA-MM-JJ) : (annee_min, annee_max,
@@ -230,3 +239,97 @@ def base_de(pays_iso: str, millesime: str, annee: int) -> str:
                 if lo <= annee <= hi:
                     return lib
     return "non identifiée"
+
+
+# --- 3. matrice de ruptures et export « tidy » (purs, hors réseau) ---------------------------
+
+def ruptures(dossier: str | Path, idtab: str, pays_iso: str, code_variable: str = PIB_NOMINAL,
+             annees: tuple[int, ...] | list[int] = ANNEES_RUPTURES
+             ) -> list[tuple[str, dict[int, float]]]:
+    """Matrice millésime × année d'un agrégat : [(date, {année: valeur})], date croissante.
+
+    Seules les `annees` demandées sont gardées ; tous les
+    millésimes en cache sont listés (valeurs vides si la série y est absente : lacune visible). C'est ici
+    que le changement de base « saute aux yeux » (niveau qui change d'un millésime à l'autre).
+    Pour les plages révisées, voir `series_par_millesime` + `socle.millesimes.comparer`.
+    """
+    voulues = set(annees)
+    code = code_serie(pays_iso, code_variable)
+    out = []
+    for date, _sha, p in millesimes_en_cache(dossier, idtab):
+        texte = p.read_bytes().decode("utf-8", errors="replace")
+        serie = {r["annee"]: r["valeur"] for r in lire_export_brut(texte) if r["code"] == code}
+        out.append((date, {a: v for a, v in serie.items() if a in voulues}))
+    return out
+
+
+def formater_ruptures(lignes: list[tuple[str, dict[int, float]]],
+                      annees: tuple[int, ...] | list[int] = ANNEES_RUPTURES) -> str:
+    """Texte aligné de la matrice (« - » si absent)."""
+    tete = "millesime  " + " ".join(f"{a:>8}" for a in annees)
+    corps = [f"{d} " + " ".join(f"{v[a]:8.0f}" if a in v else f"{'-':>8}" for a in annees)
+             for d, v in lignes]
+    return "\n".join([tete, *corps])
+
+
+COLONNES_TIDY = ("pays", "tableau", "code", "variable", "base", "annee", "valeur", "unite",
+                 "millesime_eden", "source")
+
+
+def tidy(dossier: str | Path, idtabs: list[str], pays: list[str],
+         tous_millesimes: bool = False) -> list[dict]:
+    """Lignes « tidy » multi-tableaux (colonnes `COLONNES_TIDY`), base par segment.
+
+    Par défaut le dernier millésime en cache de chaque tableau ; `tous_millesimes` : tous.
+    `source` porte l'URL du commit. Un tableau sans export en cache est ignoré (le CLI le signale) ; `FileNotFoundError` si
+    aucun des tableaux n'a d'export.
+    """
+    voulus = {p.upper() for p in pays}
+    lignes, manquants = [], []
+    for t in idtabs:
+        lots = millesimes_en_cache(dossier, t)
+        if not lots:
+            manquants.append(t)
+            continue
+        for date, sha, p in (lots if tous_millesimes else lots[-1:]):
+            texte = p.read_bytes().decode("utf-8", errors="replace")
+            for r in lire_export_brut(texte):
+                if r["pays"] not in voulus:
+                    continue
+                base = (base_de(r["pays"], date, r["annee"]) if t in TABLEAUX_A_BASE
+                        else SANS_BASE.get(t, "sans objet"))
+                lignes.append({
+                    "pays": r["pays"], "tableau": int(t), "code": r["code"],
+                    "variable": r["variable"], "base": base, "annee": r["annee"],
+                    "valeur": r["valeur"],
+                    "unite": r["unite"] or ("indice" if t == "5" else "milliards FCFA"),
+                    "millesime_eden": date,
+                    "source": f"BCEAO EDEN via DBnomics, {url_millesime(t, sha)}"})
+    if manquants and len(manquants) == len(idtabs):
+        raise FileNotFoundError(f"aucun export en cache pour {manquants} dans {dossier}")
+    if manquants:
+        warnings.warn(f"tableaux sans export en cache, ignorés : {manquants}", stacklevel=2)
+    return lignes
+
+
+def ecrire_tidy(lignes: list[dict], sortie: str | Path) -> Path:
+    """Écrit les lignes en CSV (en-tête fixe `COLONNES_TIDY`, même vide)."""
+    import csv
+    sortie = Path(sortie)
+    sortie.parent.mkdir(parents=True, exist_ok=True)
+    with sortie.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(COLONNES_TIDY))
+        w.writeheader()
+        w.writerows(lignes)
+    return sortie
+
+
+def ecrire_sha256sums(dossier: str | Path) -> Path:
+    """`SHA256SUMS` des exports en cache (empreinte d'intégrité du corpus)."""
+    import hashlib
+    d = Path(dossier)
+    lignes = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}"
+              for p in sorted(d.glob("A_*.csv"))]
+    out = d / "SHA256SUMS"
+    out.write_text("\n".join(lignes) + "\n")
+    return out

@@ -23,7 +23,8 @@ UEMOA importe les deux. La Tunisie n'importe que le socle.
 | `socle_uemoa.macro` | `extraire_serie`, `eden_vers_cache` (EDEN → snapshot `socle.cache`), à l'identique de l'ancien `socle.macro` |
 | `socle_uemoa.sondage` | sondage EDEN par fenêtres d'années avec cache par fenêtre (`socle.fenetres`) : contre l'instabilité du serveur ; une fenêtre capturée n'est jamais re-sollicitée. CLI `socle-uemoa-sonder` |
 | `socle_uemoa.aof` | finances de la fédération de l'AOF (Cogneau, Dupraz, Mesplé-Somps, JEH 2021 ; openICPSR 133361, CC BY-SA 4.0) : `lire`, `structure`, `ecarts`, `figure_structure`, `finances_aof(pays_de)` (figure à onglets `#fig-aof-recettes-coloniales`, une par page) ; CSV empaqueté `donnees/aof-cogneau.csv` construit par `scripts/construire_aof_cogneau.py`. Extra `quarto` requis |
-| `socle_uemoa.dbnomics_bceao` | BCEAO via DBnomics : `connecteur(idtab)` (API, dernière version, connecteur générique du socle), exports bruts versionnés (`lister_millesimes`, `telecharger_millesime` avec cache par millésime, `lire_export_brut`, `series_par_millesime`), table `BASES` / `base_de` |
+| `socle_uemoa.dbnomics_bceao` | BCEAO via DBnomics : `connecteur(idtab)` (API, dernière version, connecteur générique du socle), exports bruts versionnés (`lister_millesimes`, `telecharger_millesime` avec cache par millésime, `lire_export_brut`, `series_par_millesime`), table `BASES` / `base_de`, `ruptures` (matrice millésime × année), `tidy` / `ecrire_tidy` (export multi-tableaux avec base par segment), `ecrire_sha256sums` |
+| `socle_uemoa.dbnomics_cli` | CLI `socle-uemoa-dbnomics -c CACHE {millesimes,telecharger,ruptures,tidy}` (cf. ci-dessous) |
 
 ### Ce qu'EDEN est, et n'est pas
 
@@ -45,6 +46,15 @@ for m in db.lister_millesimes("3"):                       # réseau (git.nomics.
 ms = db.series_par_millesime("corpus/bceao/dbnomics", "3", "CI")   # hors réseau
 for r in millesimes.comparer(ms):
     print(r.avant, "->", r.apres, r.revisees, f"{r.ecart_max_rel:.0%}")
+```
+
+### CLI `socle-uemoa-dbnomics`
+
+```bash
+socle-uemoa-dbnomics -c corpus/bceao/dbnomics/source-data millesimes -t 3     # réseau
+socle-uemoa-dbnomics -c … telecharger -t 3,17,2 --annuel                       # ou --commits sha,sha
+socle-uemoa-dbnomics -c … ruptures -t 3 -p CI,ML [--code SR1015A0BP]           # hors réseau
+socle-uemoa-dbnomics -c … tidy -t 3,17,2 -p CI,ML [--tous-millesimes] -o x.csv # hors réseau
 ```
 
 ## Développement
