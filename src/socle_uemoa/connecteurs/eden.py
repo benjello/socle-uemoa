@@ -27,7 +27,7 @@ import re
 import time
 
 import httpx
-from socle.connecteurs.interface import Observation, SerieExtraite
+from ppg_core.connecteurs.interface import Observation, SerieExtraite
 
 BASE = "https://edenpub.bceao.int"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"

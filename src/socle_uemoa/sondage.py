@@ -23,7 +23,7 @@ import argparse
 from collections.abc import Callable
 from pathlib import Path
 
-from socle import fenetres
+from ppg_core import fenetres
 
 from .connecteurs import eden
 

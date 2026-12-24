@@ -3,8 +3,8 @@
 from pathlib import Path
 
 import pytest
-from socle import cache
-from socle.connecteurs.interface import ConnecteurSeries
+from ppg_core import cache
+from ppg_core.connecteurs.interface import ConnecteurSeries
 
 from socle_uemoa import macro
 from socle_uemoa.connecteurs import eden
