@@ -31,7 +31,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import httpx
-from socle.connecteurs.dbnomics import ConnecteurDBnomics
+from ppg_core.connecteurs.dbnomics import ConnecteurDBnomics
 
 from .connecteurs import eden
 

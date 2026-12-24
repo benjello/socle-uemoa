@@ -5,7 +5,7 @@ from pathlib import Path
 
 import httpx
 import pytest
-from socle import millesimes
+from ppg_core import millesimes
 
 from socle_uemoa import dbnomics_bceao as db
 from socle_uemoa import sondage

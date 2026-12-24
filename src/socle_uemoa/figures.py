@@ -71,7 +71,7 @@ def donnees_long(eden: list[dict], wdi: list[dict], weo: list[dict]):
 
 def sources_catalogue(catalogue: Path, prefixe: str) -> str:
     """Onglet Sources : titre, sources et réserves des trois entrées du catalogue (préfixe « Snapshot … » élagué)."""
-    from socle.serie import charger_catalogue
+    from ppg_core.serie import charger_catalogue
 
     cat = {s.id: s for s in charger_catalogue(catalogue)}
     out: list[str] = []
@@ -118,7 +118,7 @@ def pib_nominal_long(prefixe: str, pays_de: str, racine: Path | None = None) -> 
 
     `prefixe` : « sn », « ci », « ml » ; `pays_de` : « du Sénégal », « de la Côte d'Ivoire », « du Mali ».
     """
-    from socle import quarto
+    from ppg_core import quarto
 
     racine = racine or quarto.racine()
     cache = racine / "data" / "seriescache"

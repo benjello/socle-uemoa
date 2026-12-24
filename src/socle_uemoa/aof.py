@@ -126,7 +126,7 @@ def finances_aof(pays_de: str, racine: Path | None = None) -> str:
 
     `pays_de`: « du Sénégal », « de la Côte d'Ivoire », « du Mali » (context of the caption:
     the series is the federation's, not the country's)."""
-    from socle import quarto
+    from ppg_core import quarto
 
     df = structure()
     a0, a1 = int(df["annee"].min()), int(df["annee"].max())

@@ -16,7 +16,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from socle import cache
+from ppg_core import cache
 
 from .connecteurs import eden
 

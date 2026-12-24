@@ -7,14 +7,14 @@ requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
 dependencies = [
-    "socle-socio-fiscal",
+    "ppg-core",
     "httpx>=0.27",
 ]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5", "socle-uemoa[quarto]"]
 # figures (aof.figure_structure, finances_aof) : pandas, matplotlib, itables via le socle
-quarto = ["socle-socio-fiscal[quarto]"]
+quarto = ["ppg-core[quarto]"]
 
 [project.scripts]
 socle-uemoa-sonder = "socle_uemoa.sondage:main"
@@ -28,7 +28,7 @@ build-backend = "hatchling.build"
 packages = ["src/socle_uemoa"]
 
 [tool.uv.sources]
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 
 [tool.ruff]
 line-length = 100

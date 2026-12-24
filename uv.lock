@@ -6,10 +6,10 @@ resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'emscripten'",
     "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'win32'",
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'win32'",
+    "python_full_version < '3.12' and sys_platform == 'emscripten'",
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
@@ -921,6 +921,24 @@ wheels = [
 ]
 
 [[package]]
+name = "ppg-core"
+version = "0.1.0"
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#c5e2c826fb81bde3c086fc0c5d8efc619982148f" }
+dependencies = [
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "pypdf" },
+    { name = "pyyaml" },
+]
+
+[package.optional-dependencies]
+quarto = [
+    { name = "itables" },
+    { name = "matplotlib" },
+    { name = "pandas" },
+]
+
+[[package]]
 name = "pydantic"
 version = "2.14.4"
 source = { registry = "https://pypi.org/simple" }
@@ -1225,49 +1243,31 @@ wheels = [
 ]
 
 [[package]]
-name = "socle-socio-fiscal"
-version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#59e2c25b5ac0a20bf692eafe6be1fe7dcef67839" }
-dependencies = [
-    { name = "httpx" },
-    { name = "pydantic" },
-    { name = "pypdf" },
-    { name = "pyyaml" },
-]
-
-[package.optional-dependencies]
-quarto = [
-    { name = "itables" },
-    { name = "matplotlib" },
-    { name = "pandas" },
-]
-
-[[package]]
 name = "socle-uemoa"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "httpx" },
-    { name = "socle-socio-fiscal" },
+    { name = "ppg-core" },
 ]
 
 [package.optional-dependencies]
 dev = [
+    { name = "ppg-core", extra = ["quarto"] },
     { name = "pytest" },
     { name = "ruff" },
-    { name = "socle-socio-fiscal", extra = ["quarto"] },
 ]
 quarto = [
-    { name = "socle-socio-fiscal", extra = ["quarto"] },
+    { name = "ppg-core", extra = ["quarto"] },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27" },
+    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "ppg-core", extras = ["quarto"], marker = "extra == 'quarto'", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
-    { name = "socle-socio-fiscal", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
-    { name = "socle-socio-fiscal", extras = ["quarto"], marker = "extra == 'quarto'", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "socle-uemoa", extras = ["quarto"], marker = "extra == 'dev'" },
 ]
 provides-extras = ["dev", "quarto"]

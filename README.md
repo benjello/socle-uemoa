@@ -38,7 +38,7 @@ UEMOA importe les deux. La Tunisie n'importe que le socle.
   la plage rebasée (révision en bloc, gros écart de niveau) et le point de raccord.
 
 ```python
-from socle import millesimes
+from ppg_core import millesimes
 from socle_uemoa import dbnomics_bceao as db
 
 for m in db.lister_millesimes("3"):                       # réseau (git.nomics.world)
