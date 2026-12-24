@@ -185,7 +185,7 @@ Restent :
 2. *(fait le 24/12 soir : PR #3 ici, mali #6, cote-divoire #52, senegal #52)* **Distribution `ppg-core-uemoa`** et passage des 3 guides UEMOA aux nouveaux noms (dépendance, source,
    imports `ppg_core_uemoa`, mentions de provenance) : après la fin du chantier ppg-core dans les guides, en une
    PR par guide ; ou à confier à la session core pendant son passage (à lui proposer).
-3. **Retrait** de la coquille et des alias quand `git grep -E 'socle_uemoa|socle-uemoa-'` rend 0 dans les guides
+3. *(fait le 24/12 soir : PR #4, 0.3.0 ; sources-afrique-ouest #1 ; guides montés)* **Retrait** de la coquille et des alias quand `git grep -E 'socle_uemoa|socle-uemoa-'` rend 0 dans les guides
    et `sources-afrique-ouest` (qui appelle le CLI avec les sous-commandes françaises).
    Au 24/12 soir : guides à 0 ; bloqué par `sources-afrique-ouest` (dans `~/data`, accord requis) et des
    commentaires du socle (session core).

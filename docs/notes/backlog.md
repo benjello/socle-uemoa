@@ -13,21 +13,21 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
   `ppg-verify-all --no-render`, cellules de figures exécutées. `uv lock` a remplacé `socle-uemoa@ac550db` par
   `ppg-core-uemoa@e063338` sans erreur. Plus aucun ancien nom dans leur code (`socle.toml` garde le chemin local
   `../../socle-uemoa`, à reprendre avec le dossier local).
+- 24/12 soir : `sources-afrique-ouest` (accord de l'utilisateur pour `~/data`) : script
+  `dbnomics_bceao_extraire.py` sur `ppg-core-uemoa`, sous-commandes anglaises, `db.NOMINAL_GDP`
+  (benjello/policy-guides-sources-west-africa #1) ; sortie `--tidy` identique à l'octet près.
+- 24/12 soir : **retrait de la coquille `socle_uemoa` et des alias** (PR #4, 96a945f, version 0.3.0 ; CI verte) ;
+  table de correspondance gardée (`docs/notes/renommage/correspondance.csv`). Guides montés à 0.3.0 : mali #7,
+  cote-divoire #53, senegal #55 (tests, `ppg-verify-all --no-render`, cellules de figures : sorties inchangées).
+  Leçon : `gh pr checks --watch` lancé juste après la création de la PR répond « no checks » et laisse fusionner
+  avant la CI (arrivé sur #4, CI verte a posteriori) : attendre ~20 s avant de surveiller.
 
 ## À faire (sans décision)
 
-- **EN ATTENTE (accord : écriture dans `~/data`)** `sources-afrique-ouest/scripts/dbnomics_bceao_extraire.py`
-  (`~/projets/sources-afrique-ouest` → `~/data/policy-guides-sources/west-africa`) : dépendance
-  `ppg-core-uemoa`, import `ppg_core_uemoa`, passer aux sous-commandes et options anglaises
-  (`vintages`, `download`, `breaks` ; `--all-vintages`) et à `db.NOMINAL_GDP`.
-- **Retrait** de la coquille `socle_uemoa`, des alias de `_legacy.py` et des commandes `socle-uemoa-*` quand
-  `git grep -E 'socle_uemoa|socle-uemoa-'` rend 0 dans les guides et les dépôts de données (notes datées exclues).
-  État du 24/12 soir : 0 dans les 3 guides ; restent le script de `sources-afrique-ouest` (seul usage réel) et des
-  commentaires du socle.
-- **Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core ;
+- **EN ATTENTE R3 de ppg-core — Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core ;
   puis `socles`/`voisins` des 3 `socle.toml`, marketplace Claude (`~/.claude/plugins/known_marketplaces.json`),
   paquet pi.
-- **Socle** (quand sa session aura fini ; question posée par WalkyTalky, sans réponse au 24/12 soir) : mentions de `socle_uemoa` dans `src/ppg_core/__init__.py`,
+- **EN ATTENTE session core — Socle** (WalkyTalky wt_pkx3v7d6cji6, non lu au 24/12 soir ; défaut : à la fin de son chantier) : mentions de `socle_uemoa` dans `src/ppg_core/__init__.py`,
   `src/ppg_core/fenetres.py`, `connecteurs/{__init__,dbnomics,interface}.py`, `millesimes.py`, `README.md`, `docs/demarrer-un-pays.md`, `docs/notes/cadrage-renommage/consommateurs.csv`.
 
 ## Reports antérieurs (README)
