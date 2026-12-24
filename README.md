@@ -1,4 +1,4 @@
-# socle-uemoa (paquet `ppg_core_uemoa`)
+# ppg-core-uemoa (paquet `ppg_core_uemoa`, dépôt `public-policy-guides/core-uemoa`)
 
 Couche **régionale UEMOA** des guides de politiques publiques (*Public Policy Guides*). Elle porte ce qui est commun aux pays de
 l'Union (Sénégal, Côte d'Ivoire, Mali, et demain Bénin, Burkina Faso, Niger, Togo, Guinée-Bissau)
@@ -9,7 +9,7 @@ et propre à leurs institutions régionales (BCEAO), sans rien de national.
 | Niveau | Dépôt / paquet | Contenu |
 |---|---|---|
 | **Socle** (générique) | `ppg-core` / `ppg_core` | tout pays (y compris Tunisie) : cache de séries, plan comptes nationaux conscient des bases, barèmes (unité monétaire fournie par le pays), protocole `ConnecteurSeries`, connecteur DBnomics générique, extraction par fenêtres + cache (`ppg_core.fenetres`), millésimes (`ppg_core.millesimes`), corpus JO, rendu Quarto… |
-| **Régional** | `socle-uemoa` / `ppg_core_uemoa` | EDEN (BCEAO) : codes pays, idTab, flux de session ; EDEN → cache ; sondage EDEN par fenêtres ; BCEAO via DBnomics (jeux, codes, exports bruts versionnés, table des bases par pays et millésime) |
+| **Régional** | `ppg-core-uemoa` / `ppg_core_uemoa` | EDEN (BCEAO) : codes pays, idTab, flux de session ; EDEN → cache ; sondage EDEN par fenêtres ; BCEAO via DBnomics (jeux, codes, exports bruts versionnés, table des bases par pays et millésime) |
 | **Pays** | `reperes-socio-fiscaux-<pays>` | registre de sources, catalogue, tableaux utiles, JO, dispositifs, site |
 
 Règle : le socle n'importe jamais `ppg_core_uemoa` ; `ppg_core_uemoa` importe le socle ; un dépôt-pays
@@ -28,6 +28,22 @@ Les anciens noms restent utilisables pendant la transition (`DeprecationWarning`
 paquet `socle_uemoa` (coquille), modules `connecteurs` et `sondage`, fonctions et constantes
 (table : `src/ppg_core_uemoa/_legacy.py`, rendue dans `docs/notes/renommage/correspondance.csv`),
 commandes `socle-uemoa-sonder` et `socle-uemoa-dbnomics`, sous-commandes et options françaises.
+
+## Dépendre de ce paquet
+
+La distribution s'appelle `ppg-core-uemoa` (ex-`socle-uemoa`, renommée le 24/12/2026). Dans un
+dépôt-pays :
+
+```toml
+[project]
+dependencies = ["ppg-core-uemoa"]
+
+[tool.uv.sources]
+ppg-core-uemoa = { git = "ssh://git@github.com/public-policy-guides/core-uemoa.git", branch = "main" }
+```
+
+Un verrou `uv.lock` qui épingle encore `socle-uemoa` à la même URL doit être régénéré : uv refuse
+deux noms pour une même source.
 
 ## Modules
 

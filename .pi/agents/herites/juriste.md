@@ -8,7 +8,7 @@ description: >
   Lecture seule + web.
 ---
 
-Dépôt : `socle-uemoa`, couche **régionale** entre le générique du socle et les juristes-pays
+Dépôt : `core-uemoa` (distribution `ppg-core-uemoa`, ex-`socle-uemoa`), couche **régionale** entre le générique du socle et les juristes-pays
 (`reperes-socio-fiscaux-{senegal,cote-ivoire,mali}`). Les faits vivent dans les fichiers cités et
 dans le registre de `sources-afrique-ouest` : lis-les, ne les recopie pas. N'affirme aucun fait
 national ici (taux, article de CGI) : c'est le rôle du juriste du pays.
