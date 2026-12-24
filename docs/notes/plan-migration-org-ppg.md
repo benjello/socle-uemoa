@@ -162,14 +162,17 @@ Fait sur `english-code` (partie de ac550db) :
   options anglaises ; anciens noms en alias (commandes, sous-commandes, options) ;
 - coquille **`socle_uemoa`** (chercheur `sys.meta_path`, un seul module en mémoire) ; anciens noms de
   fonctions et constantes par `__getattr__` de module, arguments nommés renommés à la volée,
-  `DeprecationWarning` ; table unique `src/ppg_core_uemoa/_legacy.py`, rendue dans
+  `DeprecationWarning` seulement si `PPG_WARN_LEGACY=1` (un avertissement par défaut s'imprimerait dans les
+  pages rendues : les guides appellent ces noms depuis des cellules Quarto) ; table unique `src/ppg_core_uemoa/_legacy.py`, rendue dans
   `docs/notes/renommage/correspondance.csv` (test de synchronisation) ;
 - **nom de distribution inchangé** (`socle-uemoa`) : les guides n'ont rien à changer, et un `uv lock
   --upgrade-package socle-uemoa` de leur côté prend cette version sans erreur de nom ;
 - validation : 36 tests (dont `test_legacy.py` qui rejoue les appels relevés dans senegal, mali, cote-divoire,
   sources-afrique-ouest) ; ruff ; sorties identiques à l'ancienne version sur les fixtures (parse EDEN,
   `extract_series`, `summarize`, `tidy`, matrice de ruptures, séries par millésime, tableau AOF, Markdown de la
-  figure AOF à l'identifiant aléatoire d'itables près) ; agents régénérés (`ppg-agents --check` : 0 écart) ;
+  figure AOF à l'identifiant aléatoire d'itables près) ; essai sur un clone jetable de senegal (dépendance
+  `ppg-core`, `ppg-migrate --package`, cette branche en éditable) : 29 tests verts, figure
+  `pib_nominal_long` identique (Markdown et PNG) à celle de l'ancienne version ; agents régénérés (`ppg-agents --check` : 0 écart) ;
 - CI GitHub ajoutée (`tests.yml`) : clé de déploiement en lecture « CI socle-uemoa (lecture) » sur le socle,
   secret `SOCLE_DEPLOY_KEY` dans `benjello/socle-uemoa` (D6).
 

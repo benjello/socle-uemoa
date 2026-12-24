@@ -4,7 +4,9 @@ Single source of truth for the rename: modules, functions, constants, keyword ar
 module-level `__getattr__` of each renamed module, the `socle_uemoa` compatibility shell, the
 rename table (`docs/notes/renommage/correspondance.csv`, see `tests/test_legacy.py`) and the tests.
 
-Old names emit a `DeprecationWarning` when used. To be removed once no repository uses them
+Old names emit a `DeprecationWarning` only when `PPG_WARN_LEGACY` is set (and not `0`): the guides
+call them from Quarto cells, where a default warning would be printed into the rendered page. To be
+removed once no repository uses them
 (`git grep` over the guides and the data repositories returns nothing).
 """
 
@@ -12,6 +14,7 @@ from __future__ import annotations
 
 import functools
 import importlib
+import os
 import warnings
 from collections.abc import Callable
 
@@ -81,6 +84,12 @@ NAMES: dict[str, dict[str, str]] = {
 }
 
 
+def warn(message: str, stacklevel: int = 3) -> None:
+    """`DeprecationWarning` for a former name, only if `PPG_WARN_LEGACY` is set (not `0`)."""
+    if os.environ.get("PPG_WARN_LEGACY", "0") not in ("", "0"):
+        warnings.warn(message, DeprecationWarning, stacklevel=stacklevel)
+
+
 def _wrap(old: str, new_obj: Callable, where: str) -> Callable:
     rel = where.removeprefix(PACKAGE + ".")
     renames = {**KWARGS, **KWARGS_BY_FUNCTION.get(f"{rel}.{old}", {})}
@@ -104,8 +113,7 @@ def getattr_for(module_name: str) -> Callable[[str], object]:
         if name not in table:
             raise AttributeError(f"module {module_name!r} has no attribute {name!r}")
         new = table[name]
-        warnings.warn(f"{name} is deprecated: use {module_name}.{new}", DeprecationWarning,
-                      stacklevel=2)
+        warn(f"{name} is deprecated: use {module_name}.{new}")
         obj = getattr(importlib.import_module(module_name), new)
         if callable(obj) and not isinstance(obj, type):
             return _wrap(name, obj, module_name)

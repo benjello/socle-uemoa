@@ -23,7 +23,8 @@ français, parce qu'ils sont lus par le lecteur ou écrits dans des fichiers des
 libellés des figures, les identifiants de figures (`#fig-pib-nominal-long`…), les colonnes de
 l'export « tidy », les clés stockées dans les caches.
 
-Les anciens noms restent utilisables pendant la transition, avec un `DeprecationWarning` :
+Les anciens noms restent utilisables pendant la transition (`DeprecationWarning` seulement si
+`PPG_WARN_LEGACY=1` : les guides les appellent depuis des cellules Quarto) :
 paquet `socle_uemoa` (coquille), modules `connecteurs` et `sondage`, fonctions et constantes
 (table : `src/ppg_core_uemoa/_legacy.py`, rendue dans `docs/notes/renommage/correspondance.csv`),
 commandes `socle-uemoa-sonder` et `socle-uemoa-dbnomics`, sous-commandes et options françaises.

@@ -15,6 +15,23 @@ import ppg_core_uemoa
 from ppg_core_uemoa import _legacy
 
 FIX = Path(__file__).parent / "fixtures"
+
+
+@pytest.fixture(autouse=True)
+def _warn_legacy(monkeypatch):
+    monkeypatch.setenv("PPG_WARN_LEGACY", "1")
+
+
+def test_silent_by_default(monkeypatch):
+    """No warning by default: guides call the old names from Quarto cells."""
+    import warnings
+
+    from socle_uemoa import figures
+
+    monkeypatch.delenv("PPG_WARN_LEGACY")
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")
+        assert figures.pib_nominal_long.__wrapped__ is figures.nominal_gdp_long
 HTML = (FIX / "rapport_pibn_sn.html").read_text(encoding="utf-8")
 
 

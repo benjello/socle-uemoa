@@ -4,7 +4,7 @@
 module object as its new counterpart (`socle_uemoa.connecteurs.eden` -> `ppg_core_uemoa.connectors.eden`,
 `socle_uemoa.sondage` -> `ppg_core_uemoa.probe`): a `sys.meta_path` finder, one module in memory.
 Former French function and constant names resolve through each module's `__getattr__`
-(`ppg_core_uemoa._legacy`), with a `DeprecationWarning`. To be removed once nothing imports
+(`ppg_core_uemoa._legacy`), with a `DeprecationWarning` when `PPG_WARN_LEGACY` is set. To be removed once nothing imports
 `socle_uemoa` any more.
 """
 from __future__ import annotations

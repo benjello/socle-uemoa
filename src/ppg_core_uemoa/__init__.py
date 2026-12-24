@@ -30,10 +30,8 @@ def __getattr__(name: str):
 
     if name in _legacy.MODULES:
         import importlib
-        import warnings
 
         new = _legacy.MODULES[name]
-        warnings.warn(f"{name} is deprecated: use {__name__}.{new}", DeprecationWarning,
-                      stacklevel=2)
+        _legacy.warn(f"{name} is deprecated: use {__name__}.{new}")
         return importlib.import_module(f"{__name__}.{new}")
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
