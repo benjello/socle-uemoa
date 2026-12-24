@@ -1,0 +1,36 @@
+# Tests on GitHub: pull requests and pushes to main, except documentation-only changes.
+name: tests
+
+on:
+  pull_request:
+    paths-ignore: ["docs/**", "**/*.md"]
+  push:
+    branches: [main]
+    paths-ignore: ["docs/**", "**/*.md"]
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read key for ppg-core (private repository)
+        uses: webfactory/ssh-agent@v0.10.0
+        with:
+          ssh-private-key: ${{ secrets.SOCLE_DEPLOY_KEY }}
+      - name: GitHub known_hosts
+        run: ssh-keyscan github.com >> ~/.ssh/known_hosts
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Install
+        run: uv sync --frozen --extra dev --python 3.13
+      - name: Ruff
+        run: uv run --no-sync ruff check src tests scripts
+      - name: Pytest
+        run: uv run --no-sync pytest -q --tb=short -p no:warnings

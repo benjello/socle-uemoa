@@ -7,7 +7,7 @@
     {
       "name": "socle-uemoa",
       "source": "./.claude",
-      "description": "Agents génériques de socle-uemoa"
+      "description": "Generic agents of the WAEMU regional layer (socle-uemoa)"
     }
   ]
 }
