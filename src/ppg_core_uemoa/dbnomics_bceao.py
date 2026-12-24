@@ -36,7 +36,6 @@ from urllib.parse import quote
 import httpx
 from ppg_core.connecteurs.dbnomics import ConnecteurDBnomics
 
-from . import _legacy
 from .connectors import eden
 
 PROVIDER = "BCEAO"
@@ -338,6 +337,3 @@ def write_sha256sums(directory: str | Path) -> Path:
     out = d / "SHA256SUMS"
     out.write_text("\n".join(lines) + "\n")
     return out
-
-
-__getattr__ = _legacy.getattr_for(__name__)

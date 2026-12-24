@@ -4,9 +4,6 @@
     ppg-uemoa-dbnomics -c CACHE download -t 3,17,2 [--annual | --commits sha1,sha2]
     ppg-uemoa-dbnomics -c CACHE breaks -t 3 -p CI,ML [--code SR1015A0BP]
     ppg-uemoa-dbnomics -c CACHE tidy -t 3,17,2 -p CI,ML [--all-vintages] -o output.csv
-
-Former French sub-commands and options (`millesimes`, `telecharger`, `ruptures`; `--tableau`,
-`--pays`, `--annuel`, `--tous-millesimes`, `--sortie`) are kept as aliases.
 """
 
 from __future__ import annotations
@@ -16,12 +13,9 @@ import json
 import sys
 from pathlib import Path
 
-from . import _legacy
 from . import dbnomics_bceao as db
 
-# Sub-command -> former French name (alias).
-SUBCOMMANDS = {"vintages": "millesimes", "download": "telecharger", "breaks": "ruptures",
-               "tidy": None}
+SUBCOMMANDS = ("vintages", "download", "breaks", "tidy")
 
 
 def select_vintages(vintages: list[dict], annual: bool = False,
@@ -44,23 +38,23 @@ def _parser(prog: str = "ppg-uemoa-dbnomics") -> argparse.ArgumentParser:
     ap.add_argument("-c", "--cache", type=Path, default=Path("source-data"),
                     help="cache directory of the exports (default: ./source-data)")
     sp = ap.add_subparsers(dest="subcommand", required=True)
-    for name, old in SUBCOMMANDS.items():
-        s = sp.add_parser(name, aliases=[old] if old else [])
+    for name in SUBCOMMANDS:
+        s = sp.add_parser(name)
         s.set_defaults(cmd=name)
-        s.add_argument("-t", "--table", "--tableau", dest="table", default="3",
+        s.add_argument("-t", "--table", dest="table", default="3",
                        help="comma-separated idTab(s)")
         if name != "vintages":
-            s.add_argument("-p", "--countries", "--pays", dest="countries", default="CI,ML")
+            s.add_argument("-p", "--countries", dest="countries", default="CI,ML")
         if name == "download":
-            s.add_argument("--annual", "--annuel", dest="annual", action="store_true",
+            s.add_argument("--annual", dest="annual", action="store_true",
                            help="last vintage of each year")
             s.add_argument("--commits", help="comma-separated short shas")
         if name == "breaks":
             s.add_argument("--code", default=db.NOMINAL_GDP, help="EDEN code suffix")
         if name == "tidy":
-            s.add_argument("--all-vintages", "--tous-millesimes", dest="all_vintages",
+            s.add_argument("--all-vintages", dest="all_vintages",
                            action="store_true")
-            s.add_argument("-o", "--output", "--sortie", dest="output", type=Path, required=True)
+            s.add_argument("-o", "--output", dest="output", type=Path, required=True)
     return ap
 
 
@@ -100,9 +94,6 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: {e}", file=sys.stderr)
         return 1
     return 0
-
-
-__getattr__ = _legacy.getattr_for(__name__)
 
 
 if __name__ == "__main__":

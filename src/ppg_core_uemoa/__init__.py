@@ -13,25 +13,13 @@ Modules:
                       (one commit = one vintage), table of bases by country and vintage.
 - `figures`, `aof`  : figures shared by the WAEMU country guides.
 
-Former name: `socle_uemoa` (compatibility shell, French names kept as deprecated aliases:
-see `_legacy`).
+Former name: `socle_uemoa` (French names; compatibility shell removed in 0.3.0, rename table in
+`docs/notes/renommage/correspondance.csv`).
 """
 
 from . import connectors, dbnomics_bceao, macro, probe
 from .connectors import eden
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 __all__ = ["connectors", "dbnomics_bceao", "eden", "macro", "probe"]
 
-
-def __getattr__(name: str):
-    """Former sub-module names (`connecteurs`, `sondage`) reached as attributes."""
-    from . import _legacy
-
-    if name in _legacy.MODULES:
-        import importlib
-
-        new = _legacy.MODULES[name]
-        _legacy.warn(f"{name} is deprecated: use {__name__}.{new}")
-        return importlib.import_module(f"{__name__}.{new}")
-    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
