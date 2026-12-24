@@ -189,4 +189,4 @@ Restent :
    et `sources-afrique-ouest` (qui appelle le CLI avec les sous-commandes françaises).
    Au 24/12 soir : guides à 0 ; bloqué par `sources-afrique-ouest` (dans `~/data`, accord requis) et des
    commentaires du socle (session core).
-4. **Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core.
+4. *(fait le 24/12 soir, cible `~/projets/public-policy-guides/core-uemoa`)* **Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core.

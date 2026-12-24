@@ -21,12 +21,20 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
   cote-divoire #53, senegal #55 (tests, `ppg-verify-all --no-render`, cellules de figures : sorties inchangées).
   Leçon : `gh pr checks --watch` lancé juste après la création de la PR répond « no checks » et laisse fusionner
   avant la CI (arrivé sur #4, CI verte a posteriori) : attendre ~20 s avant de surveiller.
+- 24/12 soir : **dossier local** déplacé en `~/projets/public-policy-guides/core-uemoa` (cible de l'utilisateur),
+  lien `~/projets/socle-uemoa` → ce dossier (même geste que le socle, `~/projets/socle-socio-fiscal` → `core`).
+  `socle.toml` des 3 guides : `socles`/`voisins` = `../core`, `../core-uemoa` ; agents régénérés (mali #8,
+  cote-divoire #54, senegal #56 ; `ppg-agents --check` 0, `ppg-session start` trouve les deux,
+  `ppg-verify-all --no-render` OK sur main après `uv sync --all-extras`). Leçon : dans un worktree neuf,
+  `uv run` sans extras fait échouer `ppg-verify-all` (ModuleNotFoundError) : `uv sync --all-extras` d'abord, et
+  ne pas enchaîner la fusion sans contrôler le BILAN.
 
 ## À faire (sans décision)
 
-- **EN ATTENTE R3 de ppg-core — Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core ;
-  puis `socles`/`voisins` des 3 `socle.toml`, marketplace Claude (`~/.claude/plugins/known_marketplaces.json`),
-  paquet pi.
+- Liens qui passent encore par `~/projets/socle-uemoa` (fonctionnent ; à reprendre seulement si le lien doit
+  disparaître) : marketplace Claude (`~/.claude/plugins/known_marketplaces.json`, comme pour le socle), chemin PEP 723
+  de `sources-afrique-ouest/scripts/dbnomics_bceao_extraire.py` (dans `~/data`), `opencode.json` de
+  `sources-afrique-ouest`.
 - **EN ATTENTE session core — Socle** (WalkyTalky wt_pkx3v7d6cji6, non lu au 24/12 soir ; défaut : à la fin de son chantier) : mentions de `socle_uemoa` dans `src/ppg_core/__init__.py`,
   `src/ppg_core/fenetres.py`, `connecteurs/{__init__,dbnomics,interface}.py`, `millesimes.py`, `README.md`, `docs/demarrer-un-pays.md`, `docs/notes/cadrage-renommage/consommateurs.csv`.
 
