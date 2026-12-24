@@ -182,9 +182,11 @@ Restent :
    (la note de la session core dit « transfert GitHub : par l'utilisateur, quand demandé »). Commande :
    `gh api repos/benjello/socle-uemoa/transfer -f new_owner=public-policy-guides -f new_name=core-uemoa`.
    Le secret de CI suit le dépôt ; la clé de déploiement est sur le socle, inchangée.
-2. **Distribution `ppg-core-uemoa`** et passage des 3 guides UEMOA aux nouveaux noms (dépendance, source,
+2. *(fait le 24/12 soir : PR #3 ici, mali #6, cote-divoire #52, senegal #52)* **Distribution `ppg-core-uemoa`** et passage des 3 guides UEMOA aux nouveaux noms (dépendance, source,
    imports `ppg_core_uemoa`, mentions de provenance) : après la fin du chantier ppg-core dans les guides, en une
    PR par guide ; ou à confier à la session core pendant son passage (à lui proposer).
 3. **Retrait** de la coquille et des alias quand `git grep -E 'socle_uemoa|socle-uemoa-'` rend 0 dans les guides
    et `sources-afrique-ouest` (qui appelle le CLI avec les sous-commandes françaises).
+   Au 24/12 soir : guides à 0 ; bloqué par `sources-afrique-ouest` (dans `~/data`, accord requis) et des
+   commentaires du socle (session core).
 4. **Dossier local** `~/projets/core-uemoa` + lien depuis `~/projets/socle-uemoa`, avec l'étape R3 de ppg-core.
