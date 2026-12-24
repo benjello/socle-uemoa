@@ -41,6 +41,12 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
   dans l'index), marketplace Claude (`known_marketplaces.json`, vérifiée par `claude plugin marketplace update`),
   cote-divoire `CONSIGNES.md` (#56). Notes historiques et worktrees d'autres sessions non touchés. Restent les
   mentions `socle-socio-fiscal` de sources-afrique-ouest (lien du socle : session core).
+- 24/12 soir : `socle.toml` → `../core` (PR #6, CI verte, `ppg-agents --check` 0 écart ; procédure
+  `core/docs/notes/renommage/retirer-le-lien.md`). La régénération renomme la marketplace Claude du dépôt en
+  `core-uemoa-local` (plugin `core-uemoa`, 0.1.4) : marketplace globale réenregistrée, plugin réinstallé (portée
+  locale) dans mali, cote-divoire, senegal et sources-afrique-ouest, dont les `.claude/settings.local.json` (ignorés
+  par git, oubliés lors du retrait du lien) pointent désormais vers ce dossier. Leurs entrées `socle-socio-fiscal`
+  restent à faire par chaque guide (§ « Dans chaque guide » de la même note).
 
 ## Reports antérieurs (README)
 
