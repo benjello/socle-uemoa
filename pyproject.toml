@@ -1,5 +1,5 @@
 [project]
-name = "socle-uemoa"
+name = "ppg-core-uemoa"
 version = "0.2.0"
 description = "WAEMU (UEMOA) regional layer of the Public Policy Guides: EDEN connector (BCEAO), BCEAO country codes, BCEAO via DBnomics (vintages, table of bases), EDEN to cache, shared figures. Between ppg-core and the country guides."
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff>=0.5", "socle-uemoa[quarto]"]
+dev = ["pytest>=8.0", "ruff>=0.5", "ppg-core-uemoa[quarto]"]
 # figures (aof.structure_figure, aof_finances, figures): pandas, matplotlib, itables via ppg-core
 quarto = ["ppg-core[quarto]"]
 

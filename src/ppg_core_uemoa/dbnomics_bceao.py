@@ -77,7 +77,7 @@ NO_BASE = {"2": "sans objet (TOFE)", "5": "indice (base non écrite dans EDEN)"}
 # Years shown by default in the breaks matrix.
 BREAK_YEARS = (1985, 1989, 1990, 1995, 1999, 2000, 2005, 2010, 2013, 2014, 2015, 2018, 2020,
                2022, 2023)
-UA = "socle-uemoa/0.1 (research)"
+UA = "ppg-core-uemoa/0.2 (research)"
 
 # Base segments by country and vintage (commit date, YYYY-MM-DD): (first_year, last_year, label).
 # GDP at constant prices (A_17) is NOT at base-year prices ("Base 100 = 2008" on DBnomics): only
