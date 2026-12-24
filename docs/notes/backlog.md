@@ -35,11 +35,11 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
   disparaître) : marketplace Claude (`~/.claude/plugins/known_marketplaces.json`, comme pour le socle), chemin PEP 723
   de `sources-afrique-ouest/scripts/dbnomics_bceao_extraire.py` (dans `~/data`), `opencode.json` de
   `sources-afrique-ouest`.
-- **EN ATTENTE session core — Socle** : PR prête public-policy-guides/core#76 (branche `docs-core-uemoa-names`,
-  worktree `~/projets/core-wt-uemoa-names`) : `socle_uemoa` → `ppg_core_uemoa` dans les commentaires, docstrings,
-  README et `docs/demarrer-un-pays.md` ; aucun code. Laissée à la session core pour la fusion (walky wt_1ylp88aap2hk,
-  remplace wt_pkx3v7d6cji6). Volontairement non touchés : CHANGELOG, notes historiques, `migrer.py` (anciens noms
-  que l'outil réécrit). Après fusion : retirer le worktree.
+- Fait 24/12 soir : mentions `socle_uemoa` du socle corrigées par public-policy-guides/core#76 (docs et
+  commentaires seuls ; CI verte, fusionnée par cette session faute de réponse de la session core, prévenue).
+  Non touchés exprès : CHANGELOG, notes historiques, `migrer.py`.
+- Décision 24/12 (option A) : le lien `~/projets/socle-uemoa` est gardé ; les chemins résiduels qui passent
+  par lui ne sont pas réécrits tant que le lien du socle est lui aussi gardé.
 
 ## Reports antérieurs (README)
 
