@@ -2,9 +2,9 @@
 # requires-python = ">=3.11"
 # dependencies = ["openpyxl"]
 # ///
-"""Build src/socle_uemoa/donnees/aof-cogneau.csv from the Cogneau-Dupraz-Mesplé-Somps workbook.
+"""Build src/ppg_core_uemoa/data/aof-cogneau.csv from the Cogneau-Dupraz-Mesplé-Somps workbook.
 
-    uv run --script scripts/construire_aof_cogneau.py --xlsx PATH/FrEmpirePubFin.xlsx
+    uv run --script scripts/build_aof_cogneau.py --xlsx PATH/FrEmpirePubFin.xlsx
 
 Keeps the "West Africa" territory (AOF federation to 1958, the 8 ex-colonies after) and the
 useful variables only. Values are written as read (no rounding). Long format:
@@ -27,7 +27,7 @@ KEEP = (
     "gdp", "total_population", "european_population",
     "deflator_base_100_1937", "purchasing_power_parity_adjustor",
 )
-OUT = Path(__file__).resolve().parent.parent / "src" / "socle_uemoa" / "donnees" / "aof-cogneau.csv"
+OUT = Path(__file__).resolve().parent.parent / "src" / "ppg_core_uemoa" / "data" / "aof-cogneau.csv"
 
 
 def variable_and_unit(label: str) -> tuple[str, str]:

@@ -2,13 +2,19 @@
   "name": "socle-uemoa",
   "private": true,
   "version": "0.0.0",
-  "description": "Paquet pi local : expose les agents de la couche régionale UEMOA (.pi/agents) via pi-subagents, assemblés par héritage sur socle-socio-fiscal. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.",
-  "keywords": ["pi-package"],
+  "description": "Local pi package: exposes the agents of the WAEMU (UEMOA) regional layer (.pi/agents) through pi-subagents, assembled by inheritance on ppg-core. See socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
     "extensions": [],
     "skills": [],
     "prompts": [],
     "themes": [],
-    "subagents": { "agents": ["./.pi/agents"] }
+    "subagents": {
+      "agents": [
+        "./.pi/agents"
+      ]
+    }
   }
 }
