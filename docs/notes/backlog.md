@@ -31,15 +31,16 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
 
 ## À faire (sans décision)
 
-- Liens qui passent encore par `~/projets/socle-uemoa` (fonctionnent ; à reprendre seulement si le lien doit
-  disparaître) : marketplace Claude (`~/.claude/plugins/known_marketplaces.json`, comme pour le socle), chemin PEP 723
-  de `sources-afrique-ouest/scripts/dbnomics_bceao_extraire.py` (dans `~/data`), `opencode.json` de
-  `sources-afrique-ouest`.
 - Fait 24/12 soir : mentions `socle_uemoa` du socle corrigées par public-policy-guides/core#76 (docs et
   commentaires seuls ; CI verte, fusionnée par cette session faute de réponse de la session core, prévenue).
   Non touchés exprès : CHANGELOG, notes historiques, `migrer.py`.
-- Décision 24/12 (option A) : le lien `~/projets/socle-uemoa` est gardé ; les chemins résiduels qui passent
-  par lui ne sont pas réécrits tant que le lien du socle est lui aussi gardé.
+- 24/12 soir, décision de l'utilisateur : **lien `~/projets/socle-uemoa` supprimé** après correction de ses
+  usages : sources-afrique-ouest (PR benjello/policy-guides-sources-west-africa#2 : socle.toml, session.sh, agents
+  régénérés par ppg-agents, PEP 723 du script dbnomics, note AOF), sauvegarde (`inclusions-A.txt`, 9dcdee7 ; une
+  suppression indexée par une autre session y était partie par erreur, restaurée par le commit suivant et remise
+  dans l'index), marketplace Claude (`known_marketplaces.json`, vérifiée par `claude plugin marketplace update`),
+  cote-divoire `CONSIGNES.md` (#56). Notes historiques et worktrees d'autres sessions non touchés. Restent les
+  mentions `socle-socio-fiscal` de sources-afrique-ouest (lien du socle : session core).
 
 ## Reports antérieurs (README)
 
