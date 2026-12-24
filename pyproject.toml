@@ -28,7 +28,7 @@ build-backend = "hatchling.build"
 packages = ["src/ppg_core_uemoa"]
 
 [tool.uv.sources]
-ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/public-policy-guides/core.git", branch = "main" }
 
 [tool.ruff]
 line-length = 100
