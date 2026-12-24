@@ -923,7 +923,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#c5e2c826fb81bde3c086fc0c5d8efc619982148f" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#fc2179286bd6778aee6b985eb1257d5e5068dc07" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -960,8 +960,8 @@ quarto = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27" },
-    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
-    { name = "ppg-core", extras = ["quarto"], marker = "extra == 'quarto'", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "ppg-core", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" },
+    { name = "ppg-core", extras = ["quarto"], marker = "extra == 'quarto'", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" },
     { name = "ppg-core-uemoa", extras = ["quarto"], marker = "extra == 'dev'" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
