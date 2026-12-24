@@ -2,21 +2,17 @@
 
 Mis à jour le 24/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (section « État »).
 
-## Décisions attendues de l'utilisateur
+## Fait
 
-1. **Transfert GitHub** `benjello/socle-uemoa` → `public-policy-guides/core-uemoa` (geste de l'utilisateur,
-   comme pour le core). Commande : `gh api repos/benjello/socle-uemoa/transfer -f new_owner=public-policy-guides
-   -f new_name=core-uemoa`, puis `git remote set-url origin git@github.com:public-policy-guides/core-uemoa.git`.
-   GitHub redirige les anciennes URL : les `[tool.uv.sources]` des guides continuent de marcher.
-   Options : (a) **transférer maintenant (recommandé)** : indépendant du reste, réversible ; (b) attendre le
-   transfert du core (R3) pour tout faire d'un coup. Ce qui ferait préférer (b) : vouloir une seule fenêtre de
-   changement d'URL pour les guides.
+- 24/12 : **transfert GitHub** vers `public-policy-guides/core-uemoa` (recommandation acceptée par
+  l'utilisateur) ; remote local mis à jour ; l'ancienne URL ssh redirige (vérifié par `git ls-remote`), donc les
+  `[tool.uv.sources]` des guides marchent sans changement ; secret de CI conservé.
 
 ## À faire (sans décision)
 
 - **Après la fin du chantier ppg-core dans les guides** (exception de la session core, voir l'`AGENTS.md` du
   socle) : distribution `ppg-core-uemoa` (pyproject), puis une PR par guide UEMOA (mali, senegal, cote-divoire) :
-  dépendance et source, imports `socle_uemoa` → `ppg_core_uemoa` et anciens noms → nouveaux
+  dépendance et source (`public-policy-guides/core-uemoa`), imports `socle_uemoa` → `ppg_core_uemoa` et anciens noms → nouveaux
   (`docs/notes/renommage/correspondance.csv`), mentions de provenance (`catalog.yml`, `pivots.lock.yml`,
   `registre.yml`, `pays.py`), agents régénérés ; tests, golden, recette. Attention : uv refuse une source dont le
   nom de distribution change ; il faut aussi régénérer le verrou si une entrée ancienne épingle la même URL

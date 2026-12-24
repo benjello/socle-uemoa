@@ -178,7 +178,7 @@ Fait sur `english-code` (partie de ac550db) :
 
 Restent :
 
-1. **Transfert GitHub** `benjello/socle-uemoa` → `public-policy-guides/core-uemoa` : geste de l'utilisateur
+1. *(fait le 24/12, accord de l'utilisateur)* **Transfert GitHub** `benjello/socle-uemoa` → `public-policy-guides/core-uemoa` : geste de l'utilisateur
    (la note de la session core dit « transfert GitHub : par l'utilisateur, quand demandé »). Commande :
    `gh api repos/benjello/socle-uemoa/transfer -f new_owner=public-policy-guides -f new_name=core-uemoa`.
    Le secret de CI suit le dépôt ; la clé de déploiement est sur le socle, inchangée.
