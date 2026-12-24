@@ -17,7 +17,6 @@ from pathlib import Path
 
 from ppg_core import cache
 
-from . import _legacy
 from .connectors import eden
 
 
@@ -101,6 +100,3 @@ def eden_to_cache(country_iso: str, idtab: str, start: int, end: int, series_id:
             "unstable server: try again later, snapshot not written.")
     cache_rows = extract_series(rows, code=code, label=label, base=base, source=source)
     return cache.ecrire(series_id, cache_rows, directory)
-
-
-__getattr__ = _legacy.getattr_for(__name__)

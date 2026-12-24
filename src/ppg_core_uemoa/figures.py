@@ -24,8 +24,6 @@ import csv
 import re
 from pathlib import Path
 
-from . import _legacy
-
 READING_NOTE = ("Échelle logarithmique. Les traits bleus sont les segments de la série BCEAO, "
                 "séparés par un pointillé vertical à chaque rupture de base ; ils ne sont pas reliés. "
                 "Les écarts entre diffuseurs viennent de bases et de raccords différents.")
@@ -137,6 +135,3 @@ def nominal_gdp_long(prefix: str, country_of: str, root: Path | None = None) -> 
         sources_md=catalogue_sources(root / "catalog.yml", prefix),
         note_lecture=READING_NOTE,
     )
-
-
-__getattr__ = _legacy.getattr_for(__name__)

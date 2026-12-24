@@ -17,8 +17,6 @@ from __future__ import annotations
 import csv
 from pathlib import Path
 
-from . import _legacy
-
 DATA = Path(__file__).parent / "data" / "aof-cogneau.csv"
 SLUG = "aof-recettes-coloniales"
 LAST_DETAIL_YEAR = 1958          # fiscal detail is empty after this year
@@ -143,6 +141,3 @@ def aof_finances(country_of: str, root: Path | None = None) -> str:
         sources_md=f"- {CITATION}\n- {DATASET}\n",
         note_lecture=READING_NOTE,
     )
-
-
-__getattr__ = _legacy.getattr_for(__name__)

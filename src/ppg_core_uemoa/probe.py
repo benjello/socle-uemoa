@@ -25,7 +25,6 @@ from pathlib import Path
 
 from ppg_core import fenetres
 
-from . import _legacy
 from .connectors import eden
 
 Extractor = Callable[[list[str], str, int, int], list[list[str]]]
@@ -99,24 +98,20 @@ def report(results: list[fenetres.ResultatFenetre]) -> list[str]:
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(prog="ppg-uemoa-probe",
                                 description="EDEN probe by year windows, with a cache per window.")
-    # Former French options kept as aliases (rename of 24/12/2026).
-    p.add_argument("--table", "--tableau", dest="table", default="3")
-    p.add_argument("--country", "--pays", dest="country", default="SN")
-    p.add_argument("--start", "--debut", dest="start", type=int, default=1960)
-    p.add_argument("--end", "--fin", dest="end", type=int, default=2024)
-    p.add_argument("--step", "--pas", dest="step", type=int, default=5)
+    p.add_argument("--table", dest="table", default="3")
+    p.add_argument("--country", dest="country", default="SN")
+    p.add_argument("--start", dest="start", type=int, default=1960)
+    p.add_argument("--end", dest="end", type=int, default=2024)
+    p.add_argument("--step", dest="step", type=int, default=5)
     p.add_argument("--pause", type=float, default=4.0)
-    p.add_argument("--dir", "--dossier", dest="dir", type=Path,
+    p.add_argument("--dir", dest="dir", type=Path,
                    default=Path("corpus/bceao/cache"))
-    p.add_argument("--report", "--rapport", dest="report", action="store_true",
+    p.add_argument("--report", dest="report", action="store_true",
                    help="cache only, no request")
     a = p.parse_args(argv)
     res = probe(a.country, a.table, start=a.start, end=a.end, step=a.step, directory=a.dir,
                 network=not a.report, pause=a.pause)
     print("\n".join(report(res)))
-
-
-__getattr__ = _legacy.getattr_for(__name__)
 
 
 if __name__ == "__main__":

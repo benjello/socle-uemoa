@@ -60,13 +60,16 @@ def test_cli_breaks_tidy(cache, tmp_path, capsys):
     assert cli.main(["-c", str(cache), "tidy", "-t", "99", "-o", str(out)]) == 2
 
 
-def test_cli_former_french_names(cache, tmp_path, capsys):
-    """Sub-commands and options as called by `sources-afrique-ouest` (aliases)."""
-    assert cli.main(["-c", str(cache), "ruptures", "--tableau", "3", "--pays", "CI"]) == 0
+def test_cli_long_options(cache, tmp_path, capsys):
+    """Long options, as called by `sources-afrique-ouest`; former French names are gone (0.3.0)."""
+    with pytest.raises(SystemExit):
+        cli.main(["-c", str(cache), "ruptures", "-t", "3"])
+    capsys.readouterr()
+    assert cli.main(["-c", str(cache), "breaks", "--table", "3", "--countries", "CI"]) == 0
     assert "AAASR1015A0BP" in capsys.readouterr().out
     out = tmp_path / "y.csv"
-    assert cli.main(["-c", str(cache), "tidy", "-t", "3", "-p", "CI", "--tous-millesimes",
-                     "--sortie", str(out)]) == 0
+    assert cli.main(["-c", str(cache), "tidy", "-t", "3", "-p", "CI", "--all-vintages",
+                     "--output", str(out)]) == 0
     assert {r["millesime_eden"] for r in csv.DictReader(out.open())} == {"2020-03-11",
                                                                          "2020-10-24"}
 
