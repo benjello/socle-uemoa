@@ -1,13 +1,13 @@
 {
-  "name": "socle-uemoa-local",
+  "name": "core-uemoa-local",
   "owner": {
-    "name": "socle-uemoa"
+    "name": "core-uemoa"
   },
   "plugins": [
     {
-      "name": "socle-uemoa",
+      "name": "core-uemoa",
       "source": "./.claude",
-      "description": "Generic agents of the WAEMU regional layer (socle-uemoa)"
+      "description": "Agents génériques de core-uemoa"
     }
   ]
 }
