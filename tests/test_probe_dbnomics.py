@@ -133,7 +133,7 @@ def test_base_of():
     assert db.base_of("SN", "2025-01-30", 2014) == "non identifiée"  # table not given
     assert db.base_of("SN", "2025-01-30", 2014, "3") == "base 2014"
     assert db.base_of("SN", "2025-01-30", 1999, "3") == "base 2014"
-    assert db.base_of("SN", "2022-02-19", 1999, "3").startswith("ancienne base raccordée")
+    assert db.base_of("SN", "2022-02-19", 1999, "3") == "ancienne base 1999 raccordée"
     assert db.base_of("SN", "2020-08-19", 2015, "3") == "millésime transitoire, non fiable"
     assert db.base_of("SN", "2025-03-19", 1995, "3").startswith("série révisée en 2022")
     assert db.base_of("SN", "2022-06-16", 2015, "17").startswith("bases mêlées")
@@ -146,14 +146,14 @@ def test_snapshots_by_base(tmp_path):
     for f in FIX.glob("A_3_*.csv"):
         shutil.copy(f, tmp_path)
     snaps = db.snapshots_by_base(tmp_path, "3", "CI")
-    assert set(snaps) == {"base 2015", "ancienne base (1996 ? à confirmer)"}
-    new, old = snaps["base 2015"], snaps["ancienne base (1996 ? à confirmer)"]
+    assert set(snaps) == {"base 2015", "ancienne base 1996"}
+    new, old = snaps["base 2015"], snaps["ancienne base 1996"]
     assert "2020-10-24" in new[0]["source"] and "2020-03-11" in old[0]["source"]
     assert new[-1]["periode"] == "2016" and [r["periode"] for r in old][-1] == "2015"
     assert all(r["base"] == "base 2015" for r in new)
     out = tmp_path / "cache"
     paths = db.write_snapshots_by_base(tmp_path, "3", "CI", "ci-pib-nominal-eden", out)
     names = sorted(p.name for p in paths)
-    assert names == ["ci-pib-nominal-eden-ancienne-base-1996-a-confirmer.csv",
+    assert names == ["ci-pib-nominal-eden-ancienne-base-1996.csv",
                      "ci-pib-nominal-eden-base-2015.csv"]
     assert paths[0].read_text().startswith("periode,valeur,base,source")

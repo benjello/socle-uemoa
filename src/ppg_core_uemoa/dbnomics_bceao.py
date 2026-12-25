@@ -20,8 +20,11 @@ Two accesses:
 `BASES` / `base_of`: table of base segments by country and vintage, established by comparing
 vintages (analysis of 2026-12-04, repository `sources-afrique-ouest`,
 `docs/notes/backlog-stats.md`; Senegal added on 2026-12-25 against the ANSD base 2014 edition).
-The "old" base years (CI 1996, ML 1997, SN 1999) are not written in EDEN and remain **to be
-confirmed** with ANStat / INSTAT / ANSD. An entry may be restricted to some tables (`tables`):
+The "old" base years (CI 1996, ML 1997, SN 1999, all SNA 1993) are not written in EDEN; they were
+checked on 2026-12-25 in national sources: CI, DGBF, annex 3 of the DPBEP 2023-2025, PDF p. 39
+("Rebasage 2015 (ancienne base1996)"); ML, INSTAT, "Révision des comptes nationaux 2015-2016",
+PDF p. 7 ("l'année de base élaborée selon le SCN 93 date de 1997"); SN, ANSD, "Synthèse des
+résultats du PRCN", PDF p. 7 (2014 "doit remplacer la base 1999"). An entry may be restricted to some tables (`tables`):
 Senegal's GDP at current prices (A_3) and at constant prices (A_17) were not rebased in the
 same vintage.
 
@@ -79,7 +82,7 @@ NO_BASE = {"2": "sans objet (TOFE)", "5": "indice (base non écrite dans EDEN)"}
 # Years shown by default in the breaks matrix.
 BREAK_YEARS = (1985, 1989, 1990, 1995, 1999, 2000, 2005, 2010, 2013, 2014, 2015, 2018, 2020,
                2022, 2023)
-UA = "ppg-core-uemoa/0.4 (research)"
+UA = "ppg-core-uemoa/0.6 (research)"
 
 # Base segments by country and vintage (commit date, YYYY-MM-DD): (first_year, last_year, label).
 # GDP at constant prices (A_17) is NOT at base-year prices ("Base 100 = 2008" on DBnomics): only
@@ -89,7 +92,7 @@ BASES: list[dict] = [
     # 2020-08-19; from 2020-10-24, base 2015 backcast to 1990, spliced before.
     {"country": "CI", "start": "0000-00-00", "end": "2020-03-11", "segments": [
         (1960, 1989, "ancienne série (avant 1990, base non documentée)"),
-        (1990, 2100, "ancienne base (1996 ? à confirmer)")]},
+        (1990, 2100, "ancienne base 1996")]},
     {"country": "CI", "start": "2020-03-12", "end": "2020-10-23", "segments": [
         (1960, 2100, "millésime transitoire, non fiable")]},
     {"country": "CI", "start": "2020-10-24", "end": "9999-99-99", "segments": [
@@ -97,11 +100,11 @@ BASES: list[dict] = [
     # Mali: old base up to 2025-01-18; from 2025-01-30, base 2015 from 2014 onwards, old series
     # kept up to 2013 without backcasting (jump 2013 -> 2014).
     {"country": "ML", "start": "0000-00-00", "end": "2020-03-11", "segments": [
-        (1960, 2100, "ancienne base (1997 ? à confirmer)")]},
+        (1960, 2100, "ancienne base 1997")]},
     {"country": "ML", "start": "2020-03-12", "end": "2020-10-23", "segments": [
         (1960, 2100, "millésime transitoire, non fiable")]},
     {"country": "ML", "start": "2020-10-24", "end": "2025-01-18", "segments": [
-        (1960, 2100, "ancienne base (1997 ? à confirmer)")]},
+        (1960, 2100, "ancienne base 1997")]},
     {"country": "ML", "start": "2025-01-30", "end": "9999-99-99", "segments": [
         (1960, 2013, "ancienne base raccordée (non rebasée)"), (2014, 2100, "base 2015")]},
     # Senegal, A_3 (current prices): 2014 onwards = ANSD base 2014 in every vintage (2014 =
@@ -111,12 +114,12 @@ BASES: list[dict] = [
     # ANSD base 2021 not yet in EDEN (last DBnomics vintage 2025-03-19): update when it appears.
     {"country": "SN", "tables": ("3",), "start": "0000-00-00", "end": "2020-03-11", "segments": [
         (1960, 1989, "ancienne série (avant 1990, base non documentée)"),
-        (1990, 2013, "ancienne base raccordée (1999 ? à confirmer)"), (2014, 2100, "base 2014")]},
+        (1990, 2013, "ancienne base 1999 raccordée"), (2014, 2100, "base 2014")]},
     {"country": "SN", "tables": ("3",), "start": "2020-03-12", "end": "2020-10-23", "segments": [
         (1960, 2100, "millésime transitoire, non fiable")]},
     {"country": "SN", "tables": ("3",), "start": "2020-10-24", "end": "2022-05-05", "segments": [
         (1960, 1989, "ancienne série (avant 1990, base non documentée)"),
-        (1990, 2013, "ancienne base raccordée (1999 ? à confirmer)"), (2014, 2100, "base 2014")]},
+        (1990, 2013, "ancienne base 1999 raccordée"), (2014, 2100, "base 2014")]},
     {"country": "SN", "tables": ("3",), "start": "2022-05-06", "end": "9999-99-99", "segments": [
         (1960, 1989, "ancienne série raccordée (non rebasée)"),
         (1990, 1998, "série révisée en 2022 (rétropolation non documentée)"),
