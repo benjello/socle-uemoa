@@ -83,3 +83,6 @@ l'issue de la révision des critères de convergence » ; le texte de cette rév
   en nature, n'est pas comparable sans le dire.
 - Après publication du nouvel acte : reprendre le tableau des critères, ne pas présumer que les normes de 2015
   sont reconduites.
+- Prudence : une page en ligne (auditiaafrica.com, « Convergence budgétaire UEMOA 2026 », introuvable le 29/12)
+  prête au nouveau pacte un critère de **solde budgétaire de base positif ou nul (hors dons)** ; c'était le critère
+  clé des pactes de 1999 et 2009, pas une norme publiée de l'acte de 2026 : non retenu.
