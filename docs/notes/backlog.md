@@ -107,8 +107,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - ~~Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer~~ : vérifiées le 25/12/2026
   (DGBF annexe 3 DPBEP 2023-2025 p. 39 ; INSTAT révision 2015-2016 p. 7 ; ANSD synthèse PRCN p. 7, copie Internet
   Archive 2023-03-13), libellés sans « ? » en 0.6.0. Report à **sources-afrique-ouest** (noté dans son `backlog-stats.md`,
-  benjello/policy-guides-sources-west-africa#6) : régénérer `corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv`
-  (sous ~/data : accord requis, voir Décisions attendues).
+  benjello/policy-guides-sources-west-africa#6) : ~~régénérer `corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv`~~
+  fait le 25/12 (voir Décisions prises, point 3).
 - ~~Fonction « millésimes → snapshots du cache par base »~~ faite (0.5.0).
 
 ## Lacunes
@@ -130,16 +130,14 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
      « non identifiée » → base 2014 / série révisée en 2022 / ancienne série raccordée).
      `eden-dbnomics-sn-millesimes.csv` (tableaux 2, 5) non concerné. Noté dans son `backlog-stats.md`
      (benjello/policy-guides-sources-west-africa#4, fusionnée). Neuf fichiers d'agents/`opencode.json` non
-     commités d'une autre session y sont restés intacts.
+     commités d'une autre session y sont restés intacts (commités le 25/12 : #7, chemins d'agents).
+  3. **Corpus `eden-dbnomics-ci-ml-millesimes.csv`** (option A retenue par l'utilisateur, 25/12) : régénéré par la
+     chaîne (`dbnomics_bceao_extraire.py --tidy --tableau 3,17,2 --pays CI,ML --tous-millesimes`, cache local).
+     Lignes communes : seule la colonne `base` change (18 950 libellés sans « ? »). S'y ajoutent 16 112 lignes TOFE
+     (tableau 2) de 4 millésimes entrés dans le cache depuis (73 267 → 89 379 lignes). SHA256SUMS à jour. Noté
+     dans son `backlog-stats.md` (benjello/policy-guides-sources-west-africa#8, fusionnée), avec un report :
+     `rsesm_textes.py` verra ces millésimes TOFE à sa prochaine exécution.
 
 ## Décisions attendues
 
-1. **Corpus `eden-dbnomics-ci-ml-millesimes.csv`** (`~/data/policy-guides-sources/west-africa/corpus/bceao/dbnomics/`,
-   ignoré par git) : ses 18 950 lignes portent les anciens libellés « (199x ? à confirmer) ».
-   - A. Le régénérer par `scripts/dbnomics_bceao_extraire.py` de sources-afrique-ouest (chaîne déclarée ; réseau,
-     calcul léger) : fidèle à la chaîne, provenance propre ; demande l'écriture sous ~/data.
-   - B. Remplacer les libellés en place (`sed`, colonne `base` seule) : immédiat, mais hors chaîne.
-   - C. Laisser tel quel jusqu'à la prochaine régénération : aucun risque, libellés périmés en attendant.
-   Fait établi (25/12) : lu par trois scripts de sources-afrique-ouest, aucun ne filtre sur le libellé ; aucune page
-   publiée des guides ne le lit. Recommandation : **A** à la prochaine session sources-afrique-ouest (B si GitLab
-   DBnomics est indisponible) ; C sans inconvénient en attendant.
+Aucune (25/12).
