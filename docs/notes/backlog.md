@@ -54,6 +54,12 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   lu et `verifie` ; C/REG.1/06/13 et 06/2014 seulement `atteste` (visas), textes non trouvés en ligne.
   Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
+- TVA : 27/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
+  5-10 % sur dix lignes au plus depuis 2009, seuils). Restes : 06/2002 (médicaments), 03/98, 03/2009, 01/2017
+  (accises), art. 21 d'origine, absence de directive TVA après 2009 à confirmer (e-docucenter, BO depuis 2023).
+  Reports aux guides : **CI** sourcer la transposition du taux réduit de 9 % (pas de taux réduit avant la
+  02/2009) ; **SN** identifier le texte national du taux réduit de 10 % de 2011 ; **ML** aucune mention des
+  directives TVA dans ses dispositifs.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
@@ -76,7 +82,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Reports antérieurs (README)
 
-- Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA (backlog du socle).
+- ~~Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA~~ : notes `tec-uemoa-cedeao.md`
+  et `tva-uemoa.md` (27/12).
 - Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer.
 - ~~Fonction « millésimes → snapshots du cache par base »~~ faite (0.5.0).
 
