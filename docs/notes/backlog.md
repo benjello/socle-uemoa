@@ -55,8 +55,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 27/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
-  5-10 % sur dix lignes au plus depuis 2009, seuils). Restes : 06/2002 (médicaments), 03/98, 03/2009, 01/2017
-  (accises), art. 21 d'origine, absence de directive TVA après 2009 à confirmer (e-docucenter, BO depuis 2023).
+  5-10 % sur dix lignes au plus depuis 2009, seuils). 28/12 : 06/2002 (art. 1-4), 03/2009 (fourchettes d'accises)
+  et 01/2017 (tabacs 50-150 %, conformité au 31/12/2019) `verifie`. Restes : annexe de la 06/2002, 03/98 d'origine, art. 21 d'origine, absence de directive TVA après 2009 à confirmer (e-docucenter, BO depuis 2023).
   Reports aux guides : **CI** sourcer la transposition du taux réduit de 9 % (pas de taux réduit avant la
   02/2009) ; **SN** identifier le texte national du taux réduit de 10 % de 2011 ; **ML** aucune mention des
   directives TVA dans ses dispositifs.
