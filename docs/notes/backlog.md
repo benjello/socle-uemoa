@@ -52,6 +52,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Puis PR #12 : PCS (04/96, 07/99,
   03/2017, 01/2018, 01/2019) et règlement 02/2000. 27/12 : C/REG.1/09/13 (MCP : TAI, TCP, plafond 70 %)
   lu et `verifie` ; C/REG.1/06/13 et 06/2014 seulement `atteste` (visas), textes non trouvés en ligne.
+  25/12 (PR #25) : BO UEMOA de 2014 épuisé (aucun BO 2014-début 2015 en ligne) ; 06/2014 `atteste` par le rapport
+  2015 de surveillance commerciale (art. 5 nouveau cité, structure 5 899 lignes), 07/2014 identifié (liste des
+  catégories, SH 2012). Pistes restantes : Wayback Machine, izf.net, douanes nationales.
   Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 27/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
