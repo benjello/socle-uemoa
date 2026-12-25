@@ -71,3 +71,22 @@ Lecture seule, 30 min. Je n'ai lu qu'un seul texte primaire : la préface du TEC
 - **Règlement 02/2000** : il modifie l'art. 8 de 02/97, donc possiblement la RS. Il figure sur le site DGE et n'est pas lu. Le « 1 % » de l'art. 8 de 1997 vaut donc sous réserve de ce texte.
 - **Taux 0/5/10/20 % de 2000 à 2014** : le règlement 02/97 fixe les taux. Il manque encore une édition du TEC de 2000 ou une circulaire nationale pour montrer leur application.
 - **Corrections à la note** : l'étape A/SA.1/06/09 passe d'« atteste » à « verifie ». Le Sénégal reste à reclasser pour l'étape 2015.
+
+---
+
+<!-- Troisième passage (session mali, 2026-12-25) : textes lus directement (pdftotext, ou OCR tesseract pour 03/2017). Ce passage prime sur les lacunes « PCS » et « règlement 02/2000 » ci-dessus. -->
+
+## PCS et redevance statistique : textes lus (2026-12-25, session mali)
+
+| Texte | Statut | Article et citation | URL |
+|---|---|---|---|
+| Acte additionnel n° 04/96 du 10 mai 1996 | **verifie** | Art. 16 : PCS « de 0,5 % sur la valeur en douane des marchandises importées » ; art. 20 : taux modifiable par acte de la Conférence. | https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2004-96%20_R%C3%A9gime%20du%20pr%C3%A9l%C3%A8vement%20Communautaire%20de%20Solidarit%C3%A9%20(P.C.S).pdf |
+| Acte additionnel n° 07/99 du 8 décembre 1999 | **verifie** | Art. 1er : PCS « porté à 1 % » ; art. 2 : en vigueur « à compter du 1er janvier 2000 ». | https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B0%2007-%2099%20portant%20pr%C3%A9levement...pdf |
+| Règlement n° 02/2000/CM/UEMOA du 29 juin 2000 | **verifie** | Art. 8 nouveau du règlement 02/97 : RS « fixé à 1% », exonérations (financements extérieurs avec clause, privilèges diplomatiques) ; en vigueur à la signature. | https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/REGLEMENT/R%C3%A8glement%20n%C2%B0%2002-%202000-CM-UEMOA%20modifiant%20et%20compl%C3%A9tant%20le%20r%C3%A8glement%2002-97-CM-UEMOA.pdf |
+| Acte additionnel n° 03/2017/CCEG/UEMOA du 10 avril 2017 | **verifie** (scan, OCR) | Art. 1er : PCS « fixé à 0,8 % […] pour compter du 1er juillet 2017, avec pour objectif de le stabiliser à 0,5% au 1er janvier 2019 ». | https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B003-2017--CCEG-UEMOA%20portant%20r%C3%A9duction%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20de%20solidarit%C3%A9%20(PCS).pdf |
+| Acte additionnel n° 01/2018/CCEG/UEMOA | **verifie** | Art. 1er : PCS « maintenu à 0,8 % […] pour compter du 1er janvier 2019, pour une période d'un an ». | https://www.dge.gouv.ci/sites/default/files/tableau/TEXTES%20COMMUNAUTAIRES%20CLASSSIFIES/UEMOA/ACTE%20ADDITIONNEL/Acte%20additionnel%20n%C2%B001-2018-CCEG-Uemoa%20fixant%20le%20taux%20du%20pr%C3%A9l%C3%A8vement%20communautaire%20(Pcs)..pdf |
+| Acte additionnel n° 01/2019/CCEG/UEMOA du 12 juillet 2019 | **verifie** (BO UEMOA n° 105) | Art. 1er : PCS « maintenu à 0,80 % […] pour compter du 1er janvier 2020 » (sans terme) ; art. 5 : en vigueur à la signature. | https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf |
+
+Chronologie du PCS : 0,5 % (1996) → 1 % (1er janv. 2000) → 0,8 % (1er juill. 2017, maintenu en 2019 et depuis 2020).
+Appliqué au modèle malien (openfisca-mali 3.2.0) et au dispositif ML. **À vérifier pour SN et CI** (modèles et
+dispositifs : un PCS à 1 % après juin 2017 serait faux). Reste non lu : date d'entrée en vigueur de l'acte 04/96.
