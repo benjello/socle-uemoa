@@ -54,7 +54,7 @@ deux noms pour une même source.
 | `ppg_core_uemoa.probe` | sondage EDEN par fenêtres d'années avec cache par fenêtre (`ppg_core.fenetres`) : contre l'instabilité du serveur ; une fenêtre capturée n'est jamais re-sollicitée. CLI `ppg-uemoa-probe` |
 | `ppg_core_uemoa.figures` | `nominal_gdp_long(prefix, country_of)` : figure riche à onglets `#fig-pib-nominal-long` (trois diffuseurs, sans raccord) |
 | `ppg_core_uemoa.aof` | finances de la fédération de l'AOF (Cogneau, Dupraz, Mesplé-Somps, JEH 2021 ; openICPSR 133361, CC BY-SA 4.0) : `read`, `structure`, `gaps`, `structure_figure`, `aof_finances(country_of)` (figure à onglets `#fig-aof-recettes-coloniales`, une par page) ; CSV empaqueté `data/aof-cogneau.csv` construit par `scripts/build_aof_cogneau.py`. Extra `quarto` requis |
-| `ppg_core_uemoa.dbnomics_bceao` | BCEAO via DBnomics : `connector(idtab)` (API, dernière version, connecteur générique du socle), exports bruts versionnés (`list_vintages`, `download_vintage` avec cache par millésime, `read_raw_export`, `series_by_vintage`), table `BASES` / `base_of`, `breaks` (matrice millésime × année), `tidy` / `write_tidy` (export multi-tableaux avec base par segment), `write_sha256sums` |
+| `ppg_core_uemoa.dbnomics_bceao` | BCEAO via DBnomics : `connector(idtab)` (API, dernière version, connecteur générique du socle), exports bruts versionnés (`list_vintages`, `download_vintage` avec cache par millésime, `read_raw_export`, `series_by_vintage`), table `BASES` / `base_of`, `snapshots_by_base` / `write_snapshots_by_base` (millésimes → un instantané `ppg_core.cache` par segment de base), `breaks` (matrice millésime × année), `tidy` / `write_tidy` (export multi-tableaux avec base par segment), `write_sha256sums` |
 | `ppg_core_uemoa.dbnomics_cli` | CLI `ppg-uemoa-dbnomics -c CACHE {vintages,download,breaks,tidy}` (cf. ci-dessous) |
 
 ### Ce qu'EDEN est, et n'est pas
@@ -111,5 +111,5 @@ en anglais le même jour (plan : `docs/notes/plan-migration-org-ppg.md`).
   nominal (millésime 2022-05-06) non documentée, segments du PIB à prix constants (A_17, révisé en
   entier au millésime 2022-07-29) non établis, base 2021 de l'ANSD pas encore dans EDEN ; table à
   tenir à jour quand un nouveau millésime apparaît.
-- Pas encore de fonction « millésimes → snapshots du cache par base » (un CSV par segment de base) :
-  à écrire quand la table des bases sera stabilisée.
+- Commun régional, TEC : textes repérés dans `docs/notes/tec-uemoa-cedeao.md` (textes primaires
+  CEDEAO non lus) ; forme du commun régional (données partagées par les guides) à décider.

@@ -139,3 +139,20 @@ def test_base_of():
     assert db.base_of("SN", "2022-06-16", 2015, "17").startswith("bases mêlées")
     assert db.base_of("SN", "2022-07-29", 2015, "17").startswith("série révisée")
     assert db.base_of("CI", "2025-03-19", 2015, "17") == "base 2015"  # unrestricted entry
+
+
+def test_snapshots_by_base(tmp_path):
+    for f in FIX.glob("A_3_*.csv"):
+        shutil.copy(f, tmp_path)
+    snaps = db.snapshots_by_base(tmp_path, "3", "CI")
+    assert set(snaps) == {"base 2015", "ancienne base (1996 ? à confirmer)"}
+    new, old = snaps["base 2015"], snaps["ancienne base (1996 ? à confirmer)"]
+    assert "2020-10-24" in new[0]["source"] and "2020-03-11" in old[0]["source"]
+    assert new[-1]["periode"] == "2016" and [r["periode"] for r in old][-1] == "2015"
+    assert all(r["base"] == "base 2015" for r in new)
+    out = tmp_path / "cache"
+    paths = db.write_snapshots_by_base(tmp_path, "3", "CI", "ci-pib-nominal-eden", out)
+    names = sorted(p.name for p in paths)
+    assert names == ["ci-pib-nominal-eden-ancienne-base-1996-a-confirmer.csv",
+                     "ci-pib-nominal-eden-base-2015.csv"]
+    assert paths[0].read_text().startswith("periode,valeur,base,source")
