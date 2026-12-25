@@ -140,5 +140,6 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
      calcul léger) : fidèle à la chaîne, provenance propre ; demande l'écriture sous ~/data.
    - B. Remplacer les libellés en place (`sed`, colonne `base` seule) : immédiat, mais hors chaîne.
    - C. Laisser tel quel jusqu'à la prochaine régénération : aucun risque, libellés périmés en attendant.
-   Recommandation : **A** (B seulement si le réseau GitLab de DBnomics est indisponible) ; C si le fichier n'est
-   lu par aucune page publiée.
+   Fait établi (25/12) : lu par trois scripts de sources-afrique-ouest, aucun ne filtre sur le libellé ; aucune page
+   publiée des guides ne le lit. Recommandation : **A** à la prochaine session sources-afrique-ouest (B si GitLab
+   DBnomics est indisponible) ; C sans inconvénient en attendant.
