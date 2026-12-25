@@ -19,8 +19,11 @@ Two accesses:
 
 `BASES` / `base_of`: table of base segments by country and vintage, established by comparing
 vintages (analysis of 2026-12-04, repository `sources-afrique-ouest`,
-`docs/notes/backlog-stats.md`). The "old" base years (CI 1996, ML 1997) are not in EDEN and remain
-**to be confirmed** with ANStat / INSTAT. Senegal: not analysed yet.
+`docs/notes/backlog-stats.md`; Senegal added on 2026-12-25 against the ANSD base 2014 edition).
+The "old" base years (CI 1996, ML 1997, SN 1999) are not written in EDEN and remain **to be
+confirmed** with ANStat / INSTAT / ANSD. An entry may be restricted to some tables (`tables`):
+Senegal's GDP at current prices (A_3) and at constant prices (A_17) were not rebased in the
+same vintage.
 
 Segment labels, units and `source` strings end up in the published tables: they stay in French,
 as do the column names of the tidy export (`TIDY_COLUMNS`, a data contract).
@@ -76,7 +79,7 @@ NO_BASE = {"2": "sans objet (TOFE)", "5": "indice (base non écrite dans EDEN)"}
 # Years shown by default in the breaks matrix.
 BREAK_YEARS = (1985, 1989, 1990, 1995, 1999, 2000, 2005, 2010, 2013, 2014, 2015, 2018, 2020,
                2022, 2023)
-UA = "ppg-core-uemoa/0.2 (research)"
+UA = "ppg-core-uemoa/0.4 (research)"
 
 # Base segments by country and vintage (commit date, YYYY-MM-DD): (first_year, last_year, label).
 # GDP at constant prices (A_17) is NOT at base-year prices ("Base 100 = 2008" on DBnomics): only
@@ -101,6 +104,30 @@ BASES: list[dict] = [
         (1960, 2100, "ancienne base (1997 ? à confirmer)")]},
     {"country": "ML", "start": "2025-01-30", "end": "9999-99-99", "segments": [
         (1960, 2013, "ancienne base raccordée (non rebasée)"), (2014, 2100, "base 2015")]},
+    # Senegal, A_3 (current prices): 2014 onwards = ANSD base 2014 in every vintage (2014 =
+    # 9 775 Md). Up to 2022-02-19, 1990-2013 = old base spliced before 2014; from 2022-05-06,
+    # 1999-2013 = ANSD base 2014 backcast (identical to the ANSD edition 1999-2023), 1990-1998
+    # also revised (not in the ANSD edition: origin not documented); 1960-1989 never revised.
+    # ANSD base 2021 not yet in EDEN (last DBnomics vintage 2025-03-19): update when it appears.
+    {"country": "SN", "tables": ("3",), "start": "0000-00-00", "end": "2020-03-11", "segments": [
+        (1960, 1989, "ancienne série (avant 1990, base non documentée)"),
+        (1990, 2013, "ancienne base raccordée (1999 ? à confirmer)"), (2014, 2100, "base 2014")]},
+    {"country": "SN", "tables": ("3",), "start": "2020-03-12", "end": "2020-10-23", "segments": [
+        (1960, 2100, "millésime transitoire, non fiable")]},
+    {"country": "SN", "tables": ("3",), "start": "2020-10-24", "end": "2022-05-05", "segments": [
+        (1960, 1989, "ancienne série (avant 1990, base non documentée)"),
+        (1990, 2013, "ancienne base raccordée (1999 ? à confirmer)"), (2014, 2100, "base 2014")]},
+    {"country": "SN", "tables": ("3",), "start": "2022-05-06", "end": "9999-99-99", "segments": [
+        (1960, 1989, "ancienne série raccordée (non rebasée)"),
+        (1990, 1998, "série révisée en 2022 (rétropolation non documentée)"),
+        (1999, 2100, "base 2014")]},
+    # Senegal, A_17 (constant prices): up to 2022-06-16 the series mixes bases without a proper
+    # splice (volume "growth" -47 % in 1990, +191 % in 1991); from 2022-07-29 the whole series
+    # 1960-2021 is revised (growth rates changed over the whole history): segments not established.
+    {"country": "SN", "tables": ("17",), "start": "0000-00-00", "end": "2022-07-28", "segments": [
+        (1960, 2100, "bases mêlées sans raccord (rupture 1990-1991)")]},
+    {"country": "SN", "tables": ("17",), "start": "2022-07-29", "end": "9999-99-99", "segments": [
+        (1960, 2100, "série révisée en 2022 (segments non établis)")]},
 ]
 
 
@@ -233,10 +260,15 @@ def series_by_vintage(directory: str | Path, idtab: str, country_iso: str,
     return out
 
 
-def base_of(country_iso: str, vintage: str, year: int) -> str:
-    """Label of the base segment of an observation (country, vintage YYYY-MM-DD, year)."""
+def base_of(country_iso: str, vintage: str, year: int, idtab: str | None = None) -> str:
+    """Label of the base segment of an observation (country, vintage YYYY-MM-DD, year).
+
+    An entry restricted to some `tables` only matches when `idtab` is one of them.
+    """
     m = vintage[:10]
     for b in BASES:
+        if "tables" in b and idtab not in b["tables"]:
+            continue
         if b["country"] == country_iso.upper() and b["start"] <= m <= b["end"]:
             for lo, hi, lab in b["segments"]:
                 if lo <= year <= hi:
@@ -300,7 +332,7 @@ def tidy(directory: str | Path, idtabs: list[str], countries: list[str],
             for r in read_raw_export(text):
                 if r["country"] not in wanted:
                     continue
-                base = (base_of(r["country"], date, r["year"]) if t in TABLES_WITH_BASE
+                base = (base_of(r["country"], date, r["year"], t) if t in TABLES_WITH_BASE
                         else NO_BASE.get(t, "sans objet"))
                 rows.append({
                     "pays": r["country"], "tableau": int(t), "code": r["code"],

@@ -1,6 +1,6 @@
 [project]
 name = "ppg-core-uemoa"
-version = "0.3.0"
+version = "0.4.0"
 description = "WAEMU (UEMOA) regional layer of the Public Policy Guides: EDEN connector (BCEAO), BCEAO country codes, BCEAO via DBnomics (vintages, table of bases), EDEN to cache, shared figures. Between ppg-core and the country guides."
 readme = "README.md"
 requires-python = ">=3.11"

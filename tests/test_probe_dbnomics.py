@@ -130,4 +130,12 @@ def test_base_of():
     assert db.base_of("CI", "2025-03-19_933c2f8b", 1985).startswith("ancienne série raccordée")
     assert db.base_of("ML", "2025-01-18", 2015).startswith("ancienne base")
     assert db.base_of("ML", "2025-01-30", 2014) == "base 2015"
-    assert db.base_of("SN", "2025-01-30", 2014) == "non identifiée"
+    assert db.base_of("SN", "2025-01-30", 2014) == "non identifiée"  # table not given
+    assert db.base_of("SN", "2025-01-30", 2014, "3") == "base 2014"
+    assert db.base_of("SN", "2025-01-30", 1999, "3") == "base 2014"
+    assert db.base_of("SN", "2022-02-19", 1999, "3").startswith("ancienne base raccordée")
+    assert db.base_of("SN", "2020-08-19", 2015, "3") == "millésime transitoire, non fiable"
+    assert db.base_of("SN", "2025-03-19", 1995, "3").startswith("série révisée en 2022")
+    assert db.base_of("SN", "2022-06-16", 2015, "17").startswith("bases mêlées")
+    assert db.base_of("SN", "2022-07-29", 2015, "17").startswith("série révisée")
+    assert db.base_of("CI", "2025-03-19", 2015, "17") == "base 2015"  # unrestricted entry
