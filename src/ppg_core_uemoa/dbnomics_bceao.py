@@ -360,6 +360,54 @@ def write_tidy(rows: list[dict], output: str | Path) -> Path:
     return output
 
 
+# Base labels never turned into a snapshot (no usable base).
+UNUSABLE_BASES = ("millésime transitoire, non fiable", "non identifiée")
+
+
+def _slug(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def snapshots_by_base(directory: str | Path, idtab: str, country_iso: str,
+                      variable_code: str = NOMINAL_GDP) -> dict[str, list[dict]]:
+    """Vintages -> one snapshot per base segment: {base label: rows periode/valeur/base/source}.
+
+    For each base label of `BASES`, the rows come from the **latest** cached vintage in which
+    that label appears, restricted to the years of that segment: the current base from the last
+    vintage, an abandoned base from the last vintage before the rebasing. Unusable labels
+    (`UNUSABLE_BASES`) are skipped. Rows follow the `ppg_core.cache` format. Pure, offline.
+    """
+    code = series_code(country_iso, variable_code)
+    out: dict[str, list[dict]] = {}
+    for date, sha, p in reversed(cached_vintages(directory, idtab)):
+        text = p.read_bytes().decode("utf-8", errors="replace")
+        by_label: dict[str, list[dict]] = {}
+        for r in read_raw_export(text):
+            if r["code"] != code:
+                continue
+            lab = base_of(country_iso, date, r["year"], idtab)
+            if lab in UNUSABLE_BASES or lab in out:
+                continue
+            by_label.setdefault(lab, []).append({
+                "periode": str(r["year"]), "valeur": r["value"], "base": lab,
+                "source": f"BCEAO EDEN via DBnomics, millésime {date}, {vintage_url(idtab, sha)}"})
+        for lab, rows in by_label.items():
+            out[lab] = sorted(rows, key=lambda x: int(x["periode"]))
+    return out
+
+
+def write_snapshots_by_base(directory: str | Path, idtab: str, country_iso: str, prefix: str,
+                            output: str | Path = "data/seriescache",
+                            variable_code: str = NOMINAL_GDP) -> list[Path]:
+    """Write `snapshots_by_base` with `ppg_core.cache.ecrire`, as `<prefix>-<slug(label)>.csv`."""
+    from ppg_core import cache
+    return [cache.ecrire(f"{prefix}-{_slug(lab)}", rows, output)
+            for lab, rows in snapshots_by_base(directory, idtab, country_iso,
+                                               variable_code).items()]
+
+
 def write_sha256sums(directory: str | Path) -> Path:
     """`SHA256SUMS` of the cached exports (integrity fingerprint of the corpus)."""
     import hashlib
