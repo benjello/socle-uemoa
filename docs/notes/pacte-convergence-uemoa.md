@@ -7,7 +7,8 @@ publiée par la DGE de Côte d'Ivoire, pas le Bulletin officiel. Décision 02/20
 Une page pays qui cite un **critère de convergence** UEMOA (déficit, dette, inflation, masse salariale / recettes
 fiscales, pression fiscale) doit dire de quel pacte il relève, à quelle date, et si le pacte s'appliquait alors.
 Calendrier : pacte de 2015, horizon 2019 ; application **suspendue** le 27 avril 2020 ; nouvel acte additionnel signé
-le 22 octobre 2026 par le président en exercice, critères non publiés à la date de la note.
+le 22 octobre 2026 par le président en exercice (projet de la Commission approuvé par le Conseil des ministres le
+3 avril 2025), critères non publiés à la date de la note.
 
 ## Textes
 
@@ -17,6 +18,7 @@ le 22 octobre 2026 par le président en exercice, critères non publiés à la d
 | Déclaration de la Conférence des chefs d'État sur le PCSCS | 27 avril 2020, Abidjan (session extraordinaire en visioconférence), sur recommandation du Conseil du 20 avril 2020 | « Suspend temporairement l'application » du Pacte (COVID-19), en rappelant l'article 22 (circonstances exceptionnelles) ; constate le « respect des conditions de convergence en 2019 ». Pas de date de fin. | **verifie** (3 p.) | https://www.tralac.org/documents/resources/covid-19/regional/3436-declaration-of-the-waemu-conference-of-heads-of-state-and-government-on-the-convergence-stability-growth-and-solidarity-pact-27-april-2020/file.html (copie ; original : uemoa.int, `uemoa_declaration_pacte_de_convergence_cceg_27_04_2020.pdf`, injoignable le 29/12) |
 | Décision n° 01/2022/CM/UEMOA | 24 juin 2022 | Contenu de l'agrégat recettes fiscales. | **verifie** : voir `recettes-fiscales-uemoa.md`. | BO n° 113 |
 | Décision n° 02/2022/CM/UEMOA | 24 juin 2022, Dakar ; avis du Comité des experts statutaires du 17 juin 2022 ; en vigueur à la signature (art. 3) | Définit l'agrégat **masse salariale** des critères de convergence (art. 1) ; règles en annexe. Visas : AA 01/2015, Déclaration du 27 avril 2020, directive 01/1996 (surveillance multilatérale), directives 08/2009 (NBE), 09/2009 (PCE), 10/2009 (TOFE), recommandation 02/2020. | **verifie** (BO n° 113 ; décision p. 23-24, annexe p. 25-30 du PDF) | https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf |
+| Projet de nouveau pacte (Commission) | avis favorable du Conseil des ministres, session du 3 avril 2025, « en vue de sa soumission au sommet des Chefs d'Etat pour adoption » | Préparé par la Commission « prenant en compte notamment les défis actuels des Etats membres ». Contenu non publié dans le rapport. | **verifie** (RSM juin 2026, Introduction, p. 11 imprimée, p. 12 du PDF ; PDF créé le 6 oct. 2026, SHA256 d1359eb13e7c2f55…) | https://www.uemoa.int/sites/default/files/bibliotheque/rapport-semestriel-dexecution-de-la-surveillance-multilaterale-rsm-juin-2026.pdf |
 | Nouvel acte additionnel instituant le PCSCS | signé le 22 oct. 2026 à Abidjan par A. Ouattara, président en exercice de la Conférence | Rétablit un pacte ; adoption définitive subordonnée aux signatures des autres chefs d'État (note de la présidence ivoirienne, selon la presse). Numéro, critères, normes et horizon **non publiés**. | **atteste** (presse : Ouestaf 23/10/2026, NotreAfrik 26/10/2026, Financesao 27/10/2026) ; texte non trouvé. | — |
 
 ## Critères du pacte de 2015
@@ -77,6 +79,12 @@ l'issue de la révision des critères de convergence » ; le texte de cette rév
 - **Avant 2020** : citer le critère avec l'AA 01/2015 (art. 7 ou 8) et l'année ; la norme vaut « en 2019 ».
 - **2020 à l'entrée en vigueur du nouvel acte** : le pacte est suspendu ; un écart à la norme n'est pas un
   « non-respect » au sens de l'acte. Les rapports de surveillance continuent de publier les ratios : le dire.
+  Le RSM de juin 2026 (données arrêtées au 17 juin 2026, années 2025 et prévisions 2026) publie par État cinq
+  « principaux indicateurs macroéconomiques suivis » (§ x.x.6) : solde budgétaire global dons compris / PIB nominal,
+  inflation annuelle moyenne, encours de la dette publique / PIB nominal, masse salariale / recettes fiscales, taux
+  de pression fiscale. Il les nomme « indicateurs », pas « critères », et ne les compare à aucune norme ; il rappelle
+  que la surveillance se poursuit selon la recommandation 02/2020/CM/UEMOA et la directive 01/96/CM. Une page pays
+  qui reprend ces chiffres cite le RSM et son édition, sans parler de « respect » d'une norme.
 - **Ratio masse salariale / recettes fiscales** : depuis juin 2022, numérateur au sens de la décision 02/2022
   (cotisations patronales, collectivités et sécurité sociale incluses, avantages en nature valorisés), dénominateur
   au sens de la décision 01/2022. Une série antérieure, souvent limitée à l'administration centrale et hors avantages

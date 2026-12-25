@@ -70,8 +70,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   du 27/04/2020 (suspension) et décision 02/2022 (masse salariale = rémunération des salariés TOFE, cotisations
   patronales, collectivités et sécurité sociale incluses, avantages en nature à 5 % du prix d'acquisition) `verifie`.
   Restes : **nouvel acte additionnel signé le 22/10/2026** (texte, numéro, critères, entrée en vigueur) à chercher
-  dès publication (uemoa.int, BO) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; RSM juin 2026
-  (uemoa.int injoignable le 29/12) ; AA 01/2015 à recouper avec le BO de 2015. Reports aux guides **SN, CI, ML** :
+  dès publication (uemoa.int, BO) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
+  29/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
+  uemoa.int joignable avec `curl -k`, certificat en défaut) ; AA 01/2015 à recouper avec le BO de 2015 (absent de la liste
+  `uemoa.int/bulletins-officiels-de-l-union` le 29/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
+  « pacte de convergence » dans la couche texte, mais n° 126 en partie scanné (14 Ko de texte) : non concluant. Reports aux guides **SN, CI, ML** :
   dater tout critère de convergence (pacte suspendu 2020 → nouvel acte : pas de « non-respect ») ; ratio masse
   salariale / recettes fiscales postérieur à 2022 non comparable aux séries antérieures sans le dire.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
