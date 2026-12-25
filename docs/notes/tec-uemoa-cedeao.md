@@ -90,3 +90,26 @@ Lecture seule, 30 min. Je n'ai lu qu'un seul texte primaire : la préface du TEC
 Chronologie du PCS : 0,5 % (1996) → 1 % (1er janv. 2000) → 0,8 % (1er juill. 2017, maintenu en 2019 et depuis 2020).
 Appliqué au modèle malien (openfisca-mali 3.2.0) et au dispositif ML. **À vérifier pour SN et CI** (modèles et
 dispositifs : un PCS à 1 % après juin 2017 serait faux). Reste non lu : date d'entrée en vigueur de l'acte 04/96.
+
+---
+
+<!-- Quatrième passage (session core-uemoa, 2026-12-27) : C/REG.1/09/13 lu par OCR tesseract (scan de 6 p.) ; C/REG.3/06/13 et BO UEMOA n° 106 lus par pdftotext. Ce passage prime sur la lacune « Texte CEDEAO d'entrée en vigueur » et la ligne « Règlement 06/2014 » ci-dessus. -->
+
+## Règlements CEDEAO de 2013 et règlement 06/2014 (2026-12-27, session core-uemoa)
+
+| Texte | Statut | Article et citation | URL |
+|---|---|---|---|
+| Règlement C/REG.1/09/13 du 30 sept. 2013, mesures complémentaires de protection (MCP) | **verifie** (version anglaise, scan de 6 p. produit par le Liberia à l'OMC, OCR) | Art. 2.1 : il crée une taxe d'ajustement à l'importation (TAI) et une taxe complémentaire de protection (TCP), applicables aux marchandises des pays tiers. Art. 2.2 : un État peut appliquer des droits NPF différents du TEC sur au plus « three percent (3%) of the tariff lines during a period of five years ». Art. 3 : TAI temporaire, 5 ans, plafonnée à l'écart entre le droit NPF national et le TEC à l'entrée en vigueur, notifiée à la Commission sous 30 jours. Art. 4 : TCP déclenchée si les importations dépassent de 25 % la moyenne de 3 ans ou si le prix CAF tombe sous 80 % de cette moyenne ; droit NPF total (TAI et TCP comprises) plafonné à « seventy percent (70%) » ; durée 2 ans (volume) ou 1 an (prix). Art. 6.5 : publication au JO dans les 30 jours. Signé « Done in Abidjan this 30th day of September 2013 », Charles Koffi Diby. | https://www.wto.org/english/thewto_e/acc_e/lbr_e/WTACCLBR15_LEG_45.pdf |
+| Règlement C/REG.1/06/13 du 21 juin 2013, liste des catégories de la NTS CEDEAO | **atteste** (cité dans les visas d'un texte officiel de la même session ; texte non trouvé en ligne) | Le règlement C/REG.3/06/13 (intrants plus taxés que les produits finis, « Fait à Abidjan, le 21 juin 2013 », 70e session du Conseil des ministres) vise « le Règlement C/REG 1/06/13 portant définition de la liste composant les catégories des marchandises figurant dans la nomenclature tarifaire et statistique de la CEDEAO ». Son art. 1er y renvoie aussi. | https://www.ecowas.int/wp-content/uploads/2022/08/3-Taxes-Plus-Fortement.pdf |
+| Règlement 06/2014/CM/UEMOA du 25 sept. 2014 | **atteste**, texte toujours non lu (6 essais) | Le Bulletin officiel UEMOA n° 106 (règlement 02/2019/CM/UEMOA) le vise comme « Règlement n° 06/2014/CM/UEMOA du 25 septembre 2017, portant modification du Règlement n° 02/97/CM/UEMOA portant adoption du Tarif Extérieur Commun » : « 2017 » est une coquille de visa (le numéro dit 2014, la préface du TEC 2017 dit « 25 septembre 2014 »). | https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg106_0.pdf |
+
+Portée : la TAI et la TCP sont des **droits nationaux temporaires autorisés par le droit CEDEAO**, pas des taux
+communs. Un dispositif-pays qui les applique doit citer son propre acte (notification, circulaire ; p. ex. la
+circulaire ivoirienne n° 1702 du 13 févr. 2015, citée par douanes.ci, non lue). Les prorogations ne sont pas lues :
+le portail TFWA de la CEDEAO cite un règlement C/REG.13/09/20 du 6 sept. 2020 « portant prorogation de la période de mise en
+œuvre des mesures complémentaires de protection » (titre relevé sur https://tfms-ssfe.ecowas.int/en/knowledge/625,
+non vérifié).
+
+Lacunes restantes : texte de C/REG.1/06/13 (ni ecowas.int, ni le dossier OMC du Liberia) ; texte de 06/2014 (le
+Bulletin officiel UEMOA de 2014 n'a pas été trouvé en ligne) ; annexe de C/REG.1/09/13 (liste des produits de
+l'art. 3.3), absente du scan.
