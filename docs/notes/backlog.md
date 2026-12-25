@@ -50,9 +50,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   (voir `docs/notes/tec-uemoa-cedeao.md`).
 - TEC : textes primaires lus le 25/12 (02/97, A/DEC.17/01/06, A/SA.1/06/09, protocole A/P1/7/96 du PC
   CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Puis PR #12 : PCS (04/96, 07/99,
-  03/2017, 01/2018, 01/2019) et règlement 02/2000. Restent : règlement 06/2014/CM/UEMOA (Bulletin officiel
-  UEMOA 2014), règlements C/REG.1/06/13 et C/REG.1/09/13 (faible rendement : référence de 06/2014 déjà
-  vérifiée sur la préface du TEC 2017).
+  03/2017, 01/2018, 01/2019) et règlement 02/2000. 27/12 : C/REG.1/09/13 (MCP : TAI, TCP, plafond 70 %)
+  lu et `verifie` ; C/REG.1/06/13 et 06/2014 seulement `atteste` (visas), textes non trouvés en ligne.
+  Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
+  Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
