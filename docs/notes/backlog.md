@@ -106,8 +106,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   et `tva-uemoa.md` (27/12).
 - ~~Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer~~ : vérifiées le 25/12/2026
   (DGBF annexe 3 DPBEP 2023-2025 p. 39 ; INSTAT révision 2015-2016 p. 7 ; ANSD synthèse PRCN p. 7, copie Internet
-  Archive 2023-03-13), libellés sans « ? » en 0.6.0. Report à **sources-afrique-ouest** : renommer les libellés
-  dans `corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv` (ou le régénérer) après montée à 0.6.0.
+  Archive 2023-03-13), libellés sans « ? » en 0.6.0. Report à **sources-afrique-ouest** (noté dans son `backlog-stats.md`,
+  benjello/policy-guides-sources-west-africa#6) : régénérer `corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv`
+  (sous ~/data : accord requis, voir Décisions attendues).
 - ~~Fonction « millésimes → snapshots du cache par base »~~ faite (0.5.0).
 
 ## Lacunes
@@ -133,4 +134,12 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Décisions attendues
 
-Aucune.
+1. **Corpus `eden-dbnomics-ci-ml-millesimes.csv`** (`~/data/policy-guides-sources/west-africa/corpus/bceao/dbnomics/`,
+   ignoré par git) : ses 18 950 lignes portent les anciens libellés « (199x ? à confirmer) ».
+   - A. Le régénérer par `scripts/dbnomics_bceao_extraire.py` de sources-afrique-ouest (chaîne déclarée ; réseau,
+     calcul léger) : fidèle à la chaîne, provenance propre ; demande l'écriture sous ~/data.
+   - B. Remplacer les libellés en place (`sed`, colonne `base` seule) : immédiat, mais hors chaîne.
+   - C. Laisser tel quel jusqu'à la prochaine régénération : aucun risque, libellés périmés en attendant.
+   Fait établi (25/12) : lu par trois scripts de sources-afrique-ouest, aucun ne filtre sur le libellé ; aucune page
+   publiée des guides ne le lit. Recommandation : **A** à la prochaine session sources-afrique-ouest (B si GitLab
+   DBnomics est indisponible) ; C sans inconvénient en attendant.
