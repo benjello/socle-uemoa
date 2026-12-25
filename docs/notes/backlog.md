@@ -49,9 +49,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   `verifie` sur le PDF du TEC UEMOA 2017, pas sur un texte CEDEAO ni national : à reclasser ou à sourcer
   (voir `docs/notes/tec-uemoa-cedeao.md`).
 - TEC : textes primaires lus le 25/12 (02/97, A/DEC.17/01/06, A/SA.1/06/09, protocole A/P1/7/96 du PC
-  CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Restent : règlement
-  06/2014/CM/UEMOA (Bulletin officiel UEMOA 2014), règlements C/REG.1/06/13 et C/REG.1/09/13, règlement
-  02/2000 (modifie l'art. 8 de 02/97, RS), acte additionnel 04/96 (PCS).
+  CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Puis PR #12 : PCS (04/96, 07/99,
+  03/2017, 01/2018, 01/2019) et règlement 02/2000. Restent : règlement 06/2014/CM/UEMOA (Bulletin officiel
+  UEMOA 2014), règlements C/REG.1/06/13 et C/REG.1/09/13 (faible rendement : référence de 06/2014 déjà
+  vérifiée sur la préface du TEC 2017).
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
@@ -84,15 +85,21 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - 25/12 : `sauvegarde` (reste une mention historique dans son backlog), mémoires et skills de `~/.pi` et
   `~/.claude` : balayés, plus aucun usage de `socle-uemoa`.
 
+## Décisions prises
+
+- 26/12, décision de l'utilisateur (recommandations retenues) :
+  1. **Forme du commun régional** : **B** maintenant (note sourcée, comme `tec-uemoa-cedeao.md` ; les guides
+     recopient les étapes en citant la note) ; **A** (YAML de dispositifs régionaux dans
+     `ppg_core_uemoa/data/dispositifs/`, inclusion par `socle.dispositif`) quand un 4e pays UEMOA arrive ou que
+     les copies divergent. Rien à coder d'ici là.
+  2. **`sources-afrique-ouest` sur 0.5.x** : fait 26/12. La dépendance PEP 723 du script dbnomics est un chemin
+     éditable vers ce dépôt (aucune version à monter). `corpus/bceao/dbnomics/eden-dbnomics-sn.csv` (tableaux
+     3, 17, 2) régénéré : seule la colonne `base` change (clés et valeurs identiques ; tableaux 3 et 17 :
+     « non identifiée » → base 2014 / série révisée en 2022 / ancienne série raccordée).
+     `eden-dbnomics-sn-millesimes.csv` (tableaux 2, 5) non concerné. Noté dans son `backlog-stats.md`
+     (benjello/policy-guides-sources-west-africa#4, fusionnée). Neuf fichiers d'agents/`opencode.json` non
+     commités d'une autre session y sont restés intacts.
+
 ## Décisions attendues
 
-1. **Forme du commun régional** (TEC, directives TVA) : (A) un YAML de dispositifs régionaux dans ce paquet
-   (`ppg_core_uemoa/data/dispositifs/*.yml`, mêmes étapes que `socle.dispositif`), que les guides incluent
-   ou citent — une seule source, mais `socle.dispositif` devra savoir inclure un fichier d'un paquet ;
-   (B) une note sourcée seulement (comme `tec-uemoa-cedeao.md`), chaque guide recopiant les étapes —
-   rien à coder, mais copies qui divergent ; (C) rien de plus ici, le droit dérivé reste dans
-   `sources-afrique-ouest/docs/notes/uemoa-droit-derive.md`. **Recommandation : A** quand un 4e pays
-   UEMOA arrive ou que les copies divergent ; B d'ici là (déjà fait pour le TEC).
-2. **`sources-afrique-ouest` sur 0.5.0** (écriture dans `~/data`) : monter la dépendance PEP 723 du script
-   dbnomics pour que l'export `--tidy` porte les bases du Sénégal (la colonne `base` du SN change :
-   « non identifiée » → segments). Recommandation : oui, avec régénération des exports SN.
+Aucune.
