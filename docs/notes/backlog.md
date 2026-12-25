@@ -48,8 +48,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - Guide **Sénégal** (report à sa session) : l'étape 2015 de `dispositifs/droits-douane.yml` est en
   `verifie` sur le PDF du TEC UEMOA 2017, pas sur un texte CEDEAO ni national : à reclasser ou à sourcer
   (voir `docs/notes/tec-uemoa-cedeao.md`).
-- TEC : lire les textes primaires (A/DEC.17/01/06, A/SA.1/06/09, acte d'oct. 2013, règlement 06/2014),
-  pistes dans la note.
+- TEC : textes primaires lus le 25/12 (02/97, A/DEC.17/01/06, A/SA.1/06/09, protocole A/P1/7/96 du PC
+  CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Restent : règlement
+  06/2014/CM/UEMOA (Bulletin officiel UEMOA 2014), règlements C/REG.1/06/13 et C/REG.1/09/13, règlement
+  02/2000 (modifie l'art. 8 de 02/97, RS), acte additionnel 04/96 (PCS).
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
