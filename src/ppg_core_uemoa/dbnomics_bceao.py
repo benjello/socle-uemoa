@@ -123,11 +123,14 @@ BASES: list[dict] = [
         (1999, 2100, "base 2014")]},
     # Senegal, A_17 (constant prices): up to 2022-06-16 the series mixes bases without a proper
     # splice (volume "growth" -47 % in 1990, +191 % in 1991); from 2022-07-29 the whole series
-    # 1960-2021 is revised (growth rates changed over the whole history): segments not established.
+    # 1960-2021 is revised: growth rates 2000 onwards = ANSD base 2014 volumes (edition Dec. 2024,
+    # identical to 4 decimals up to 2021), 1960-1998 revised too (origin not documented). Levels
+    # are not at 2014 prices: use growth rates only.
     {"country": "SN", "tables": ("17",), "start": "0000-00-00", "end": "2022-07-28", "segments": [
         (1960, 2100, "bases mêlées sans raccord (rupture 1990-1991)")]},
     {"country": "SN", "tables": ("17",), "start": "2022-07-29", "end": "9999-99-99", "segments": [
-        (1960, 2100, "série révisée en 2022 (segments non établis)")]},
+        (1960, 1998, "série révisée en 2022 (rétropolation non documentée)"),
+        (1999, 2100, "base 2014")]},
 ]
 
 

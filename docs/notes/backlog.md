@@ -50,7 +50,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   (voir `docs/notes/tec-uemoa-cedeao.md`).
 - TEC : lire les textes primaires (A/DEC.17/01/06, A/SA.1/06/09, acte d'oct. 2013, règlement 06/2014),
   pistes dans la note.
-- `BASES` Sénégal A_17 : établir les segments du PIB à prix constants (millésime 2022-07-29).
+- ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
+  2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
 - Fait 24/12 soir : mentions `socle_uemoa` du socle corrigées par public-policy-guides/core#76 (docs et
   commentaires seuls ; CI verte, fusionnée par cette session faute de réponse de la session core, prévenue).

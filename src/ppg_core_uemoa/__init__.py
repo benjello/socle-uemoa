@@ -20,6 +20,6 @@ Former name: `socle_uemoa` (French names; compatibility shell removed in 0.3.0, 
 from . import connectors, dbnomics_bceao, macro, probe
 from .connectors import eden
 
-__version__ = "0.5.0"
+__version__ = "0.5.1"
 __all__ = ["connectors", "dbnomics_bceao", "eden", "macro", "probe"]
 
