@@ -1,6 +1,6 @@
-# Backlog — socle-uemoa (`ppg_core_uemoa`)
+# Backlog — core-uemoa (`ppg_core_uemoa`)
 
-Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg.md` (section « État »).
+Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (section « État »).
 
 ## Fait
 
@@ -29,7 +29,28 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
   `uv run` sans extras fait échouer `ppg-verify-all` (ModuleNotFoundError) : `uv sync --all-extras` d'abord, et
   ne pas enchaîner la fusion sans contrôler le BILAN.
 
+- 25/12 : `opencode.json` versionné, `.pi/settings.json` ignoré, comme dans les guides (PR #7).
+  `.venv` local recréé : ses scripts pointaient encore vers `~/projets/socle-uemoa/.venv` (lien supprimé),
+  d'où un `pytest` cassé ; aucun autre venv des guides touché (vérifié).
+- 25/12 : **Sénégal dans `BASES`** (PR #8, 0.4.0) : A_3 comparé millésime par millésime à l'édition ANSD
+  base 2014 (1999-2023) : 2014+ = base 2014 dans tous les millésimes ; rétropolation 1999-2013 (identique à
+  l'ANSD) et révision 1990-1998 (origine non documentée) au millésime 2022-05-06 ; 1960-1989 jamais révisé.
+  A_17 rebasé à part (2022-07-29, toute l'histoire, segments non établis) : entrées de `BASES` restreintes
+  par tableau (`tables`), `base_of(..., idtab)`. Base 2021 ANSD absente d'EDEN (dernier millésime
+  DBnomics 2025-03-19).
+- 25/12 : **`snapshots_by_base` / `write_snapshots_by_base`** (PR #9, 0.5.0) : millésimes → un instantané
+  `ppg_core.cache` par segment de base (le plus récent millésime où le segment apparaît).
+- 25/12 : note **`docs/notes/tec-uemoa-cedeao.md`** (sous-agent juriste, faits UEMOA contre-vérifiés sur la
+  préface du TEC 2017) : textes CEDEAO seulement « atteste ».
+
 ## À faire (sans décision)
+
+- Guide **Sénégal** (report à sa session) : l'étape 2015 de `dispositifs/droits-douane.yml` est en
+  `verifie` sur le PDF du TEC UEMOA 2017, pas sur un texte CEDEAO ni national : à reclasser ou à sourcer
+  (voir `docs/notes/tec-uemoa-cedeao.md`).
+- TEC : lire les textes primaires (A/DEC.17/01/06, A/SA.1/06/09, acte d'oct. 2013, règlement 06/2014),
+  pistes dans la note.
+- `BASES` Sénégal A_17 : établir les segments du PIB à prix constants (millésime 2022-07-29).
 
 - Fait 24/12 soir : mentions `socle_uemoa` du socle corrigées par public-policy-guides/core#76 (docs et
   commentaires seuls ; CI verte, fusionnée par cette session faute de réponse de la session core, prévenue).
@@ -51,11 +72,24 @@ Mis à jour le 24/12/2026 (soir). Plan de la migration : `plan-migration-org-ppg
 ## Reports antérieurs (README)
 
 - Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA (backlog du socle).
-- Table `BASES` : Sénégal non analysé ; anciennes bases CI (1996 ?) et ML (1997 ?) à confirmer.
-- Pas encore de fonction « millésimes → snapshots du cache par base ».
+- Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer.
+- ~~Fonction « millésimes → snapshots du cache par base »~~ faite (0.5.0).
 
 ## Lacunes
 
 - Disponibilité de `ppg-core-uemoa` sur PyPI non vérifiée (sans objet tant que la source est git).
-- `sauvegarde` (2 mentions de socle-uemoa) non examiné.
-- Mémoires et skills de `~/.pi`, `~/.claude` qui citent `socle-uemoa` : non balayés.
+- 25/12 : `sauvegarde` (reste une mention historique dans son backlog), mémoires et skills de `~/.pi` et
+  `~/.claude` : balayés, plus aucun usage de `socle-uemoa`.
+
+## Décisions attendues
+
+1. **Forme du commun régional** (TEC, directives TVA) : (A) un YAML de dispositifs régionaux dans ce paquet
+   (`ppg_core_uemoa/data/dispositifs/*.yml`, mêmes étapes que `socle.dispositif`), que les guides incluent
+   ou citent — une seule source, mais `socle.dispositif` devra savoir inclure un fichier d'un paquet ;
+   (B) une note sourcée seulement (comme `tec-uemoa-cedeao.md`), chaque guide recopiant les étapes —
+   rien à coder, mais copies qui divergent ; (C) rien de plus ici, le droit dérivé reste dans
+   `sources-afrique-ouest/docs/notes/uemoa-droit-derive.md`. **Recommandation : A** quand un 4e pays
+   UEMOA arrive ou que les copies divergent ; B d'ici là (déjà fait pour le TEC).
+2. **`sources-afrique-ouest` sur 0.5.0** (écriture dans `~/data`) : monter la dépendance PEP 723 du script
+   dbnomics pour que l'export `--tidy` porte les bases du Sénégal (la colonne `base` du SN change :
+   « non identifiée » → segments). Recommandation : oui, avec régénération des exports SN.
