@@ -106,7 +106,10 @@ en anglais le même jour (plan : `docs/notes/plan-migration-org-ppg.md`).
 ## Reports
 
 - Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA (backlog du socle).
-- Table `BASES` : Sénégal non analysé ; années des anciennes bases CI (1996 ?) et ML (1997 ?) à
-  confirmer par l'ANStat / l'INSTAT ; table à tenir à jour quand un nouveau millésime apparaît.
+- Table `BASES` : années des anciennes bases CI (1996 ?), ML (1997 ?) et SN (1999 ?) à confirmer par
+  l'ANStat / l'INSTAT / l'ANSD ; Sénégal (ajouté en 0.4.0) : origine de la révision 1990-1998 du PIB
+  nominal (millésime 2022-05-06) non documentée, segments du PIB à prix constants (A_17, révisé en
+  entier au millésime 2022-07-29) non établis, base 2021 de l'ANSD pas encore dans EDEN ; table à
+  tenir à jour quand un nouveau millésime apparaît.
 - Pas encore de fonction « millésimes → snapshots du cache par base » (un CSV par segment de base) :
   à écrire quand la table des bases sera stabilisée.
