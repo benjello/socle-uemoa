@@ -105,7 +105,10 @@ en anglais le même jour (plan : `docs/notes/plan-migration-org-ppg.md`).
 
 ## Reports
 
-- Commun régional, TVA : directives 02/98 et 02/2009 lues, `docs/notes/tva-uemoa.md` (06/2002 et accises non lues).
+- Commun régional, TVA et accises : `docs/notes/tva-uemoa.md` (02/98, 02/2009, 06/2002, 03/2009, 01/2017 lues ;
+  annexe de la 06/2002 et 03/98 d'origine non lues).
+- Commun régional, agrégat recettes fiscales de la surveillance multilatérale (décision 01/2022) :
+  `docs/notes/recettes-fiscales-uemoa.md` ; décision 02/2022 (masse salariale) et PCSCS non lus.
 - Table `BASES` : années des anciennes bases CI (1996 ?), ML (1997 ?) et SN (1999 ?) à confirmer par
   l'ANStat / l'INSTAT / l'ANSD ; Sénégal (ajouté en 0.4.0) : origine de la révision 1990-1998 du PIB
   nominal (millésime 2022-05-06) non documentée, origine de la révision 1960-1998 du PIB à prix constants

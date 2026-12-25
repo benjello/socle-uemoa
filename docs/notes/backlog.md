@@ -62,6 +62,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   directives TVA dans ses dispositifs.
   Accises (28/12) : guides **SN, CI, ML** vérifier que leur taux d'accise sur les tabacs est dans 50-150 % depuis
   le 31/12/2019 (directive 01/2017) et citer l'acte national ; ne pas citer la 03/98 pour les tabacs après 2019.
+- Recettes fiscales (29/12) : `docs/notes/recettes-fiscales-uemoa.md`, décision 01/2022/CM/UEMOA `verifie`
+  (droits constatés, exonérations nettes sauf marchés sur financement extérieur, PCS/PC exclus, collectivités
+  incluses, cotisations sociales exclues). Restes : décision 02/2022 (masse salariale) et Acte additionnel
+  01/2015 (PCSCS) à lire. Report aux guides **SN, CI, ML** : tout taux de pression fiscale cité doit dire s'il
+  suit la définition de 2022 (séries antérieures non harmonisées).
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
