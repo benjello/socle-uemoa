@@ -60,6 +60,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   Reports aux guides : **CI** sourcer la transposition du taux réduit de 9 % (pas de taux réduit avant la
   02/2009) ; **SN** identifier le texte national du taux réduit de 10 % de 2011 ; **ML** aucune mention des
   directives TVA dans ses dispositifs.
+  Accises (28/12) : guides **SN, CI, ML** vérifier que leur taux d'accise sur les tabacs est dans 50-150 % depuis
+  le 31/12/2019 (directive 01/2017) et citer l'acte national ; ne pas citer la 03/98 pour les tabacs après 2019.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 
