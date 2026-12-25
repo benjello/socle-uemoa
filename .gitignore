@@ -10,3 +10,5 @@ cache/
 .pi/ghost-autocomplete/
 .pi/sessions/
 .pi/history*
+# configuration pi générée par ppg-agents (propre à la machine)
+.pi/settings.json
