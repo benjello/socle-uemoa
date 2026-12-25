@@ -64,9 +64,16 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   le 31/12/2019 (directive 01/2017) et citer l'acte national ; ne pas citer la 03/98 pour les tabacs après 2019.
 - Recettes fiscales (29/12) : `docs/notes/recettes-fiscales-uemoa.md`, décision 01/2022/CM/UEMOA `verifie`
   (droits constatés, exonérations nettes sauf marchés sur financement extérieur, PCS/PC exclus, collectivités
-  incluses, cotisations sociales exclues). Restes : décision 02/2022 (masse salariale) et Acte additionnel
-  01/2015 (PCSCS) à lire. Report aux guides **SN, CI, ML** : tout taux de pression fiscale cité doit dire s'il
+  incluses, cotisations sociales exclues). Report aux guides **SN, CI, ML** : tout taux de pression fiscale cité doit dire s'il
   suit la définition de 2022 (séries antérieures non harmonisées).
+- Pacte de convergence (29/12) : `docs/notes/pacte-convergence-uemoa.md`, AA 01/2015 (copie DGE CI), Déclaration
+  du 27/04/2020 (suspension) et décision 02/2022 (masse salariale = rémunération des salariés TOFE, cotisations
+  patronales, collectivités et sécurité sociale incluses, avantages en nature à 5 % du prix d'acquisition) `verifie`.
+  Restes : **nouvel acte additionnel signé le 22/10/2026** (texte, numéro, critères, entrée en vigueur) à chercher
+  dès publication (uemoa.int, BO) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; RSM juin 2026
+  (uemoa.int injoignable le 29/12) ; AA 01/2015 à recouper avec le BO de 2015. Reports aux guides **SN, CI, ML** :
+  dater tout critère de convergence (pacte suspendu 2020 → nouvel acte : pas de « non-respect ») ; ratio masse
+  salariale / recettes fiscales postérieur à 2022 non comparable aux séries antérieures sans le dire.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
   2014 (identiques à 4 décimales jusqu'en 2021) ; 1960-1998 révisé, origine non documentée.
 

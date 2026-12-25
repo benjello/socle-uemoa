@@ -12,8 +12,8 @@ de finances ni avec les prélèvements obligatoires au sens de l'OCDE (cotisatio
 | Référence | Date | Objet | Statut | URL |
 |---|---|---|---|---|
 | Décision n° 01/2022/CM/UEMOA | 24 juin 2022 (« Fait à Dakar »), avis du Comité des experts du 17 juin 2022, en vigueur à la signature (art. 3) | Harmonise le contenu de l'agrégat recettes fiscales des critères de convergence (art. 1) ; règles de calcul en annexe. Visas : Acte additionnel n° 01/2015/CCEG/UEMOA (PCSCS), directive 10/2009 (TOFE), directives 02/98 (TVA) et 03/98 (accises) « et leurs textes modificatifs », directive 01/2008 (résultat imposable des personnes morales), décisions 10/2006 et 34/2009 (transition fiscale). | **verifie** (BO n° 113, 2e trim. 2022 ; visas p. 11-12, art. 1-3 et signature p. 13, annexe p. 14-22) | https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-ndeg113-de-luemoa-deuxieme-trimestre-2022.pdf |
-| Décision n° 02/2022/CM/UEMOA | 2022 (même BO) | Contenu de l'agrégat masse salariale. | **atteste** (titre seul, p. 23) ; non lue. | Même PDF. |
-| Acte additionnel n° 01/2015/CCEG/UEMOA | 19 janv. 2015 | Pacte de convergence, de stabilité, de croissance et de solidarité : cinq critères, dont la pression fiscale (second rang) à **20 %**. | **atteste** (visas et annexe de la décision 01/2022, p. 11 et 14) ; texte non lu. | — |
+| Décision n° 02/2022/CM/UEMOA | 24 juin 2022 (même BO) | Contenu de l'agrégat masse salariale. | **verifie** : voir `pacte-convergence-uemoa.md`. | Même PDF. |
+| Acte additionnel n° 01/2015/CCEG/UEMOA | 19 janv. 2015 | Pacte de convergence, de stabilité, de croissance et de solidarité : cinq critères, dont la pression fiscale (second rang) à **20 %**. | **verifie** (art. 8) : voir `pacte-convergence-uemoa.md` ; pacte suspendu depuis le 27 avril 2020. | Copie DGE CI (voir cette note). |
 
 ## Règles de l'annexe (section III, p. 20-21)
 
