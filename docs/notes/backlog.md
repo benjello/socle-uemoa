@@ -74,7 +74,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   29/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
   uemoa.int joignable avec `curl -k`, certificat en défaut) ; AA 01/2015 à recouper avec le BO de 2015 (absent de la liste
   `uemoa.int/bulletins-officiels-de-l-union` le 29/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
-  « pacte de convergence » dans la couche texte, mais n° 126 en partie scanné (14 Ko de texte) : non concluant. Reports aux guides **SN, CI, ML** :
+  « pacte de convergence » dans la couche texte, mais n° 126 en partie scanné (14 Ko de texte) : non concluant. 25/12 : BO n° 126
+  toujours le dernier en ligne ; note de cadrage macroéconomique (oct. 2026, veille de la signature) lue : ne cite
+  pas le nouvel acte, compte des pays « respectant » les indicateurs et invoque le règlement 10/2007 (masse
+  critique à quatre critères de premier rang) : mise en garde ajoutée à la note. Reports aux guides **SN, CI, ML** :
   dater tout critère de convergence (pacte suspendu 2020 → nouvel acte : pas de « non-respect ») ; ratio masse
   salariale / recettes fiscales postérieur à 2022 non comparable aux séries antérieures sans le dire.
 - ~~`BASES` Sénégal A_17~~ fait 25/12 (PR #10, 0.5.1) : depuis 2022-07-29, taux 2000+ = volumes ANSD base
@@ -101,7 +104,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 - ~~Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA~~ : notes `tec-uemoa-cedeao.md`
   et `tva-uemoa.md` (27/12).
-- Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer.
+- ~~Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer~~ : vérifiées le 25/12/2026
+  (DGBF annexe 3 DPBEP 2023-2025 p. 39 ; INSTAT révision 2015-2016 p. 7 ; ANSD synthèse PRCN p. 7, copie Internet
+  Archive 2023-03-13), libellés sans « ? » en 0.6.0. Report à **sources-afrique-ouest** : renommer les libellés
+  dans `corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv` (ou le régénérer) après montée à 0.6.0.
 - ~~Fonction « millésimes → snapshots du cache par base »~~ faite (0.5.0).
 
 ## Lacunes

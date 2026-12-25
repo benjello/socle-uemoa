@@ -110,8 +110,8 @@ en anglais le même jour (plan : `docs/notes/plan-migration-org-ppg.md`).
 - Commun régional, agrégat recettes fiscales de la surveillance multilatérale (décision 01/2022) :
   `docs/notes/recettes-fiscales-uemoa.md`. Pacte de convergence (AA 01/2015, suspension du 27/04/2020, nouvel acte
   signé le 22/10/2026 non publié) et agrégat masse salariale (décision 02/2022) : `docs/notes/pacte-convergence-uemoa.md`.
-- Table `BASES` : années des anciennes bases CI (1996 ?), ML (1997 ?) et SN (1999 ?) à confirmer par
-  l'ANStat / l'INSTAT / l'ANSD ; Sénégal (ajouté en 0.4.0) : origine de la révision 1990-1998 du PIB
+- Table `BASES` : anciennes bases CI 1996, ML 1997, SN 1999 (SCN 1993) vérifiées le 25/12/2026 (DGBF, INSTAT,
+  ANSD ; libellés sans « ? » depuis 0.6.0) ; Sénégal (ajouté en 0.4.0) : origine de la révision 1990-1998 du PIB
   nominal (millésime 2022-05-06) non documentée, origine de la révision 1960-1998 du PIB à prix constants
   (A_17, millésime 2022-07-29 ; 2000+ = volumes ANSD base 2014), base 2021 de l'ANSD pas encore dans EDEN ; table à
   tenir à jour quand un nouveau millésime apparaît.
