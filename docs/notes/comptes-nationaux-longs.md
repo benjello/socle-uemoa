@@ -95,7 +95,42 @@ un producteur publiait sa propre rétropolation longue : elle remplacerait alors
   est un signal à documenter, pas un chiffre à lisser.
 - Comparaison finale avec EDEN, le WEO et le WDI, avec écarts commentés.
 
-## 6. Reports et lacunes
+## 6. Décisions et premier résultat (26/12)
+
+L'auteur a retenu toutes les recommandations (Q63 a, par roadmap) : D1 B, D2, D3, D4.
+
+Outils livrés au socle :
+- `core` PR #185 : `ppg_core/undata_sna.py`, commande `ppg-undata-sna fetch|tidy|series`.
+- `core` PR #186 : `ppg_core/splice.py`, commande `ppg-splice` (ancre par défaut : la plus ancienne année commune ;
+  diagnostic par segment : années communes, coefficient, dispersion).
+
+Captures : tables 1.1 et 1.2 (groupes 101, 102) des trois pays, par `ppg-collect` (écrivain déclaré du corpus),
+sous `WA/corpus/{senegal,cote_ivoire,mali}/undata/` (fichiers `undata-sna-g{G}-c{C}-p{NN}.html` et
+`catalogue.csv`). Pages : SN 41, CI 23, ML 39.
+
+**Banc d'essai du Mali, PIB nominal** (table 1.1, B.1*g, ordre SCN 2008 série 1000 → SCN 1993 série 100 → SCN
+1968 série 20 → SCN 1968 série 10) :
+
+| Segment | Années | Chevauchement | Coefficient | Dispersion |
+|---|---|---|---|---|
+| SCN 2008, série 1000 | 2004-2025 | — | 1 | — |
+| SCN 1993, série 100 | 1990-2023 | 20 ans | 1,18912 | 1,54 % |
+| SCN 1968, série 20 | 1981-2014 | 22 ans | 1,29433 | 12,75 % |
+| SCN 1968, série 10 | 1970-1980 | aucun | — | — |
+
+- **1990-2023 : la série raccordée est identique à la rétropolation INSTAT** (écart nul à l'arrondi ; coefficient
+  1,18912 = celui de `instat-mali-rebasage.md`). La méthode B retrouve la rétropolation officielle là où elle existe.
+- 2024-2025 : +0,02 % et −0,20 % par rapport à l'INSTAT (millésimes différents, déjà signalé par le guide Mali).
+- **1981-1989 : écarts de −19 % à +6 %** avec l'INSTAT, dont la méthode avant 1990 n'est pas publiée. Le rapport entre
+  le SCN 1968 et la nouvelle base varie de 12,75 % sur les années communes : le raccord est fragile. Pour le
+  Mali, la série INSTAT (rétropolation officielle 1980-2023) passe avant, conformément à D1 ; le raccord UNdata ne
+  sert qu'au contrôle.
+- 1970-1980 : la série 10 ne chevauche pas la série 20 ; un pont reste à trouver (EDEN, WDI en contrôle).
+
+Prochaines étapes (ralenties : priorité de l'auteur aux outils et au nettoyage, 26/12) : SN et CI avec le même
+gabarit (CI : pont 2001-2004 par la BDSM) ; emplois du PIB et volumes (1.2) ; relais aux sessions pays.
+
+## 7. Reports et lacunes
 
 - Senegal Data Portal (`senegal.opendataforafrica.org`), ANStat (`anstat.ci`) et `ansd.sn` : toujours bloqués par
   Cloudflare le 26/12 (403 ou délai dépassé) ; EDEN en 404 depuis le 04/12.
