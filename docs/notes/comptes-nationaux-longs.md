@@ -133,12 +133,53 @@ sous `WA/corpus/{senegal,cote_ivoire,mali}/undata/` (fichiers `undata-sna-g{G}-c
   vient ;
 - la série 20 est égale à EDEN sur 1970-1978 à 0,6 % près.
 
-**Table 1.2 (prix constants)** : les pages capturées le 26/12 n'ont pas de colonne Value, car la sélection `c=` de l'URL
-excluait les colonnes Base Year et Value. Le lecteur est corrigé (core #198). La recapture attend l'accord de l'auteur
-pour écraser les pages.
+**Table 1.2 (prix constants)** : les premières pages n'avaient pas de colonne Value (la sélection `c=` de l'URL
+excluait Base Year et Value). Lecteur corrigé (core #198, correspondance par en-tête) ; pages recapturées le 26/12
+(Q84 a) : SN 986 lignes, CI 487, ML 853, toutes avec une valeur.
 
-Prochaines étapes (ralenties : priorité de l'auteur aux outils et au nettoyage, 26/12) : SN et CI avec le même
-gabarit (CI : pont 2001-2004 par la BDSM) ; emplois du PIB et volumes (1.2) ; relais aux sessions pays.
+**Constats de la Côte d'Ivoire** (session cote-divoire, 26/12, PR #116, `pib-long-undata-2026-12-26.md`) :
+- la série 1000 d'UNdata est la base 2015 ; la rétropolation officielle 1996-2014 est un coefficient constant (1,3823) ;
+- avant 1985, la série EDEN du PIB nominal (AAASR1015A0BP) est **décalée dans le temps** : EDEN 1975-1984 = SCN 1968
+  (série 10) deux ans plus tôt, 1972-1973 un an plus tôt ; le FMI (SM/86/128) confirme UNdata ;
+- le WEO avant 1990 ≈ SCN 1968 × 1,382 ; aucun chevauchement entre les segments UNdata.
+
+**Contrôle d'EDEN au Mali avant 1990** (core-uemoa, 26/12 ; EDEN `DDDSR1015A0BP`, fichier
+`WA/corpus/bceao/dbnomics/eden-dbnomics-ci-ml-millesimes.csv`, 19 millésimes du 23/11/2019 au 19/03/2025,
+**identiques sur 1965-1989** ; UNdata 1.1, B.1*g, séries 10, 20 et 100). La série d'EDEN avant 1990 n'est pas une
+série cohérente :
+- **1967-1970 : égale à la série 10 d'UNdata de 1970-1973**, valeur pour valeur (76,3 ; 83,5 ; 94,1 ; 96,4), soit un
+  décalage de trois ans vers le passé ; 1966 (67,8) = WDI 1967 ;
+- **1982-1984 répètent exactement 1985-1987** (551,4 ; 586,9 ; 590,3) : bloc de trois ans dupliqué ;
+- 1985-1989 : proche de la série 20 d'UNdata (rapport de 0,95 à 1,06), sans égalité ;
+- 1971-1981 : aucune correspondance avec UNdata (rapport de 1,2 à 2,0 avec la série 10 ou 20) ni avec le WDI ;
+- à partir de 1990 : égale à la série 100 (SCN 1993, ancienne base 1997).
+
+En comparaison, le WDI 1968-1979 vaut à peu près la série 10 d'UNdata × 1,30 (rétropolation de la Banque mondiale,
+non documentée), et le WDI comme le WEO reprennent l'INSTAT depuis 1980. Comme en Côte d'Ivoire, **EDEN avant 1990
+ne doit pas servir de référence pour le Mali** ; la rétropolation INSTAT (1980-2023) fait foi, et UNdata (séries 10
+et 20) reste la seule série officielle annuelle connue pour 1970-1979. Relais à la session mali (figure
+`pib-nominal-long`, qui trace EDEN depuis 1960).
+
+### 6 bis. Règle d'usage des séries longues (Q87 a, auteur, 26/12)
+
+La décision Q87 a, prise pour tous les pays, **précise D1** pour l'usage dans les guides :
+
+1. **Affichage** : toutes les séries ensemble, en retenant les séries officielles et leurs rétropolations
+   officielles, **sans raccord calculé** ; les écarts sur les années communes sont donnés en note (modèle : senegal
+   #100). EDEN, WDI et WEO figurent en comparaison.
+2. **Ratios au PIB** : normalisation **par période** : chaque année prend la base officielle la plus récente qui la
+   couvre ; les ruptures sont marquées ; **aucun coefficient calculé** n'est appliqué.
+3. Un relevé documentaire garde le PIB de son propre document.
+
+Conséquences ici :
+- `ppg-splice` reste un **outil de contrôle** (stabilité du rapport entre bases, comparaison avec les rétropolations
+  officielles, détection de décalages comme celui d'EDEN en CI) ; il ne fournit pas la série de normalisation des
+  guides, et le tableau du banc d'essai du Mali ci-dessus est un contrôle, pas une série à publier ;
+- la méthode B (§ 3) n'est plus la règle de publication : seules les rétropolations **officielles** (INSTAT
+  1980-2023, coefficient ANStat 1996-2014, ANSD base 2014 depuis 1999) prolongent une base ;
+- l'intégration reste aux guides pays (D4).
+
+Prochaines étapes : tables 2.x et 4.5 (branches, S13) ; pont CI 2001-2004 par la BDSM, à présenter comme une rétropolation officielle et non comme un raccord.
 
 ## 7. Reports et lacunes
 
