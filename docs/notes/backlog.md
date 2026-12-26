@@ -124,7 +124,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - **Comptes nationaux longs** (26/12, `docs/notes/comptes-nationaux-longs.md` § 6) : outils au socle (core #185
   `ppg-undata-sna`, #186 `ppg-splice`) ; UNdata 1.1-1.2 capturés pour SN, CI et ML ; banc d'essai du Mali : raccord
   = INSTAT sur 1990-2023. Restes (ralentis par la priorité outils et nettoyage) : séries SN et CI, emplois et
-  volumes, pont CI 2001-2004, pont ML 1970-1980, branches (2.x) et S13 (4.5) non capturés.
+  volumes, pont ML 1970-1980. 26/12 après-midi (relance de l'auteur) : tables 2.1, 2.2, 2.4, 2.5 et 4.5
+  capturées pour SN, CI, ML (200 pages, `ppg-capture --local-list` ; pas de 4.5 pour le Mali) ; pont CI 2001-2004 :
+  l'ancienne base 1996 d'EDEN couvre 1996-2015 sans trou, mais la BDSM et EDEN 2025 donnent deux rétropolations
+  base 2015 qui diffèrent de 6 à 15 % (note § 6, relais cote-divoire). Restes : contrôles des branches et du S13
+  contre les TOFE ; table 1.3 de SN et CI.
 
 - **Contrôles de nettoyage du 26/12** (liste `cote-divoire/docs/notes/consignes-controles.md`) :
   - tests : 29 réussis ;
@@ -157,6 +161,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
     le `uv.lock` d'openfisca-ceq-afrique-ouest est encore en 3.0.x antérieure (sa contrainte `>=3.0,<4` admet la
     3.0.2) ;
   - openfisca-mali 3.2.1 (revenus nets en entrée ; vérifier l'épinglage et `ceq_framework.py`).
+
+- **west-africa** (consigne roadmap, core#227) : `scripts/couche_texte.py` remplacé par `ppg-text-layer` (west-africa
+  #14, fusionnée ; sortie identique sur un PDF test). Les mentions de `couche_texte.py` dans les notes datées restent.
 
 ## Informations reçues (roadmap, 26/12)
 
