@@ -242,12 +242,24 @@ et de distribution secondaire ; TOFE = recettes fiscales, salaires, solde global
   patronales et d'autres administrations que l'État central (même définition que la décision 02/2022, voir
   `pacte-convergence-uemoa.md`) ; aucune décomposition publiée n'a été lue.
 - **Le besoin de financement du S13 (B.9) ne suit pas le solde global du TOFE** au Sénégal : rapport de 0,33 (2020 :
-  −296 contre −903) à 1,49 (2017 : −538 contre −362). Constat non expliqué (droits constatés contre caisse,
-  périmètre, traitement des dons et des arriérés : hypothèses à vérifier sur une source) ; à relayer au guide SN
-  avant tout usage de B.9.
+  −296 contre −903) à 1,49 (2017 : −538 contre −362). **Partiellement expliqué** (comptable-national, 26/12) :
+  - verifie : la table 4.5 d'UNdata reprend exactement le compte des administrations publiques de l'ANSD (note sur les
+    comptes des secteurs institutionnels 2021-2022, p. 16-18, `WA/corpus/senegal/ansd/Note-nalyse-comptes-secteurs_institutionnels_20212022.pdf`) ;
+  - verifie : le solde caisse d'EDEN 2019-2022 est le « déficit base TOFE » d'avant l'audit (Cour des comptes, rapport
+    de février 2025, tableau n° 39, p. 43 imprimée :
+    https://www.courdescomptes.sn/wp-content/uploads/2025/02/Rapport-de%CC%81finitif-sur-la-situation-des-finances-exercice-2019-au-31-mars-2024.pdf ;
+    déficits recalculés 1 351, 1 295, 1 750, 2 192 et 2 291 Md pour 2019-2023) ; les comptes de l'ANSD sont eux aussi
+    d'avant l'audit (même PIB que la Cour) : **l'audit n'explique pas l'écart** et le creuserait ;
+  - verifie : le tableau 2 d'EDEN (millésime 2025-03-19) n'est pas cohérent en interne après 2018 (D1 > D2 de 572 à
+    1 173 Md avec des prêts nets nuls ; lignes 2023 recopiées de 2022 ; solde base engagement 2022-2023 proche des
+    déficits recalculés) : mélange de millésimes probable, à confirmer auprès de la BCEAO ;
+  - hypothèse non sourcée : périmètre (TOFE = administration centrale budgétaire ; S13 = plus sécurité sociale,
+    collectivités, établissements publics) et dépenses en capital du TOFE très au-dessus de la FBCF (776 Md en 2022) ;
+  - indécidable sans table de passage TOFE → comptes des administrations publiques (introuvable le 26/12). Seuls les
+    impôts et les intérêts se comparent de façon robuste.
 
-Prochaines étapes : expliquer l'écart B.9 / solde global du Sénégal sur une source (ANSD, comptes des administrations
-publiques ; agent comptable-national).
+Reports : annexes statistiques des articles IV du FMI (GFSM 2014), TOFE GFSM 2014 de la DPEE, nouvelle base 2021 de
+l'ANSD (note du 30/06/2026, qui pourrait intégrer l'audit).
 
 ## 7. Reports et lacunes
 

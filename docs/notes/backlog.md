@@ -177,7 +177,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - **0.7.0** (26/12, demande de mali) : `figures.nominal_gdp_long(..., eden_from=, eden_cut_reason=)` coupe EDEN avant
   une année (défaut : aucune coupe, SN et CI inchangés). Contrôles des branches UNdata 2.x faits (note § 6 :
   SCN 1993 et 2008 justes, SCN 1968 faux par branche). S13 (4.5) contre les TOFE fait le 26/12 (note § 6) : impôts à 10 % près, D.1 = 1,3-1,5 × salaires TOFE, **B.9 du S13
-  SN sans rapport stable avec le solde global** (0,33 à 1,49) : écart à expliquer sur une source (comptable-national), relais senegal.
+  SN sans rapport stable avec le solde global** (0,33 à 1,49) : partiellement expliqué (comptable-national : audit de la Cour des comptes hors cause, TOFE EDEN incohérent après
+  2018, périmètre non sourcé ; table de passage introuvable) ; reports : FMI article IV GFSM 2014, DPEE, base 2021 ANSD ; relais senegal.
+  Pont ML 1970-1980 : sans objet depuis Q87 a (pas de raccord ; séries 10 et 20 montrées côte à côte).
 
 ## Informations reçues (roadmap, 26/12)
 
