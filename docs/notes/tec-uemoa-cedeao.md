@@ -146,3 +146,16 @@ Sixième passage (27/12/2026, session core-uemoa, CDX de la Wayback Machine reve
   règlements et liste des marchandises non lus.
 - Restes : listes annexées (07/2014, C/REG.1/06/13), annexe de C/REG.1/09/13, C/REG.13/09/20 ; pistes : douanes
   nationales (bf, sn, ml), JO du Niger.
+
+## Règlements 01/2019 et 02/2019 : TEC en SH 2017 (27/12/2026, session core-uemoa)
+
+| Texte | Statut | Article et citation | URL |
+|---|---|---|---|
+| Règlement n° 01/2019/CM/UEMOA du 21 juin 2019, modifiant l'annexe du règlement 02/97 (TEC) sur la base du SH 2017 | **verifie** (BO n° 105, 2019, p. 5 imprimée, p. 9 du PDF, pdftotext) | Art. 1 : « L'annexe du Règlement n°02/97/CM/UEMOA du 28 novembre 1997 [...] est modifiée telle qu'annexée au présent Règlement [...] conformément à la version 2017 du Système harmonisé ». Art. 2 : entrée en vigueur à la signature ; « Il est applicable à partir du 1er janvier 2017 » (rétroactif). Considérants : 27e réunion du Comité de gestion du TEC (Abidjan, 5-9/12/2016), 18e réunion du Comité conjoint CEDEAO-UEMOA (Dakar, 15-16/8/2016) ; « Désireux d'harmoniser le TEC de l'UEMOA avec celui de la CEDEAO ». « Fait à Cotonou, le 21 juin 2019 », Romuald Wadagni. | https://www.uemoa.int/sites/default/files/bibliotheque/bulletin_officiel_ndeg105.pdf |
+| Règlement n° 02/2019/CM/UEMOA du 21 juin 2019, liste des marchandises composant les catégories de la NTS (SH 2017) | **verifie** (BO n° 105, p. 6 imprimée, p. 10 du PDF) | Art. 1 : les produits de la NTS « sont classés dans les différentes catégories de l'annexe au présent Règlement ». Art. 2 : « abroge toutes dispositions antérieures contraires » (donc la liste de 07/2014, SH 2012). Art. 3 : applicable « à partir du 1er janvier 2017 ». Vise le 06/2014 « du 25 septembre 2017 » (coquille déjà notée). | idem |
+| Annexe tarifaire (TEC SH 2017, droits par ligne) | **verifie** pour l'existence et l'objet (BO spécial TEC n° 108, 1er trimestre 2021, 447 p. ; préambule en police non extractible, lu par OCR : texte du 01/2019 identique) ; lignes non relevées | — | https://www.uemoa.int/sites/default/files/bibliotheque/uemoa_bulletin_officiel_de_lunion_special_tec_2020.pdf (SHA256 d3618340…53dc) |
+
+Portée : depuis le 1/1/2017, le tarif et la liste des catégories en vigueur sont ceux des règlements 01/2019 et 02/2019
+(SH 2017), non plus ceux de 06/2014 et 07/2014 (SH 2012). Les listes de 07/2014 ne servent donc qu'à la période
+2015-2016. Pour les guides : citer 01/2019 et 02/2019 (BO n° 105) pour toute ligne tarifaire de 2017 et après ; le BO
+spécial TEC de janvier 2023 (repéré dans l'index Wayback, non lu) porte probablement la version SH 2022.
