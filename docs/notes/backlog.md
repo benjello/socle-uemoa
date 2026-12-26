@@ -197,6 +197,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   - option `revenus_depuis_depense` et correctif de `incidence_table` (openfisca-ceq-afrique-ouest #55) ;
   - pensions après 2013 (openfisca-senegal #152, 0.29.18 publiée) ;
   - senegal et deploy prévenus, compte rendu envoyé à roadmap.
+  Cible de recoupement (roadmap, 26/12, sans urgence) : analyse d'incidence CEQ de la DGPPE avec la Banque mondiale sur
+  l'EHCVM 2018-19, papier de recherche AFD n° 338 (28/01/2025),
+  https://www.afd.fr/en/research-projects/fiscal-incidence-analysis. À comparer à la reprise d'OUT-06 : ordres de
+  grandeur, taux effectifs de TVA, informalité, traitement des pensions.
 
 ## Décisions prises
 
