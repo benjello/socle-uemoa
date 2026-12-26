@@ -160,4 +160,15 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Décisions attendues
 
-Aucune (25/12).
+1. **Comptes nationaux longs SN, ML, CI** (note `docs/notes/comptes-nationaux-longs.md`, 26/12) :
+   - D1 méthode : A juxtaposer les segments officiels / **B raccord par chevauchement, rétropolations officielles
+     d'abord (recommandée)** / C série internationale (WEO, WDI).
+   - D2 lieu : **captures UNdata et séries dans le dépôt de sources régional (écriture sous ~/data : accord
+     requis), outil de raccord générique au socle, instantanés dans les guides (recommandé)** / tout dans chaque
+     guide.
+   - D3 ordre : **PIB et emplois (UNdata 1.1, 1.2), puis valeur ajoutée par branche (2.1, 2.2), puis S13 (4.5) pour SN
+     et CI (recommandé)**.
+   - D4 répartition : **méthode et outil ici, captures dans le dépôt de sources régional, intégration par les
+     sessions pays (recommandé)**.
+   Faits établis : UNdata répond (pagination `v`), séries officielles depuis 1970 pour les trois pays, avec
+   chevauchement entre bases sauf CI 2001-2004 ; S13 pour SN (1990-2006, 2014-2022) et CI (1989-2000).
