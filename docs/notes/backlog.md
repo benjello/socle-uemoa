@@ -80,7 +80,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   du 27/04/2020 (suspension) et décision 02/2022 (masse salariale = rémunération des salariés TOFE, cotisations
   patronales, collectivités et sécurité sociale incluses, avantages en nature à 5 % du prix d'acquisition) `verifie`.
   Restes : **nouvel acte additionnel signé le 22/10/2026** (texte, numéro, critères, entrée en vigueur) à chercher
-  dès publication (uemoa.int, BO) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
+  dès publication (uemoa.int, BO ; 27/12 : BO n° 126 toujours le dernier, n° 127-128 en 404, `les-actes` sans acte 2026 sur le pacte) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
   25/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
   uemoa.int joignable avec `curl -k`, certificat en défaut) ; AA 01/2015 à recouper avec le BO de 2015 (absent de la liste
   `uemoa.int/bulletins-officiels-de-l-union` le 25/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
