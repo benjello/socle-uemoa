@@ -152,8 +152,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - **Reçus de roadmap, à faire sans urgence** (dépôts openfisca-ceq-afrique-ouest et openfisca-ceq, porteur à
   confirmer) :
   - ~~dossier de configuration openfisca-data-manager 7.8 (Q67 b)~~ : fait pour openfisca-ceq-afrique-ouest
-    (#53, fusionnée : module `config_directory`, ordre de DM 7.8, ancien dossier en repli, 5 lecteurs). Reste
-    openfisca-ceq (`tools/indirect_taxation/consumption_items_nomenclature.py`) ;
+    (#53, fusionnée : module `config_directory`, ordre de DM 7.8, ancien dossier en repli, 5 lecteurs) et pour
+    openfisca-ceq (#123, fusionnée avec `--admin` : relecture requise, CI verte ; version 3.0.2 publiée sur PyPI). Report :
+    le `uv.lock` d'openfisca-ceq-afrique-ouest est encore en 3.0.x antérieure (sa contrainte `>=3.0,<4` admet la
+    3.0.2) ;
   - openfisca-mali 3.2.1 (revenus nets en entrée ; vérifier l'épinglage et `ceq_framework.py`).
 
 ## Informations reçues (roadmap, 26/12)
