@@ -121,6 +121,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - 25/12 : `sauvegarde` (reste une mention historique dans son backlog), mémoires et skills de `~/.pi` et
   `~/.claude` : balayés, plus aucun usage de `socle-uemoa`.
 
+- **Comptes nationaux longs** (26/12, `docs/notes/comptes-nationaux-longs.md` § 6) : outils au socle (core #185
+  `ppg-undata-sna`, #186 `ppg-splice`) ; UNdata 1.1-1.2 capturés pour SN, CI et ML ; banc d'essai du Mali : raccord
+  = INSTAT sur 1990-2023. Restes (ralentis par la priorité outils et nettoyage) : séries SN et CI, emplois et
+  volumes, pont CI 2001-2004, pont ML 1970-1980, branches (2.x) et S13 (4.5) non capturés.
+
 ## Informations reçues (roadmap, 26/12)
 
 - **Q26 = e** (auteur) : la chaîne CEQ abandonne le pivot harmonisé Stata pour un injecteur Python par couple
@@ -160,15 +165,4 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Décisions attendues
 
-1. **Comptes nationaux longs SN, ML, CI** (note `docs/notes/comptes-nationaux-longs.md`, 26/12) :
-   - D1 méthode : A juxtaposer les segments officiels / **B raccord par chevauchement, rétropolations officielles
-     d'abord (recommandée)** / C série internationale (WEO, WDI).
-   - D2 lieu : **captures UNdata et séries dans le dépôt de sources régional (écriture sous ~/data : accord
-     requis), outil de raccord générique au socle, instantanés dans les guides (recommandé)** / tout dans chaque
-     guide.
-   - D3 ordre : **PIB et emplois (UNdata 1.1, 1.2), puis valeur ajoutée par branche (2.1, 2.2), puis S13 (4.5) pour SN
-     et CI (recommandé)**.
-   - D4 répartition : **méthode et outil ici, captures dans le dépôt de sources régional, intégration par les
-     sessions pays (recommandé)**.
-   Faits établis : UNdata répond (pagination `v`), séries officielles depuis 1970 pour les trois pays, avec
-   chevauchement entre bases sauf CI 2001-2004 ; S13 pour SN (1990-2006, 2014-2022) et CI (1989-2000).
+Aucune (26/12 : D1-D4 des comptes nationaux longs tranchées, Q63 a).
