@@ -59,7 +59,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   26/12 après-midi (juriste) : acte du 22/10/2026 toujours introuvable (dernier BO n° 126 ; presse seulement) ;
   recueil ANAC fouillé (06/2014 daté du 25/9/2014, 07/2014 résumé ; aucun texte UEMOA intégral) ; `uemoa.int/les-actes`
   parcouru (pages 0-8 : aucun acte de 2026 sur TVA, accises, TEC ou pacte) ; communiqués BCEAO sans mention du pacte.
-  Reports : CDX Wayback, e-docucenter, douanes nationales.
+  Reports : CDX Wayback, e-docucenter, douanes nationales. 27/12 : CDX fait (aucun règlement 2014 archivé) ; communiqué
+  du CM des 24-25/9/2014 lu (OCR) : examen des deux projets TEC le 24-25/9/2014 `verifie` (adoption sous ces numéros reste `atteste`) (note TEC, sixième passage) ; restent
+  textes et listes (douanes bf, sn, ml ; JO Niger).
   Restes (très faible rendement) : 06/2014, listes de C/REG.1/06/13, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
@@ -178,7 +180,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   une année (défaut : aucune coupe, SN et CI inchangés). Contrôles des branches UNdata 2.x faits (note § 6 :
   SCN 1993 et 2008 justes, SCN 1968 faux par branche). S13 (4.5) contre les TOFE fait le 26/12 (note § 6) : impôts à 10 % près, D.1 = 1,3-1,5 × salaires TOFE, **B.9 du S13
   SN sans rapport stable avec le solde global** (0,33 à 1,49) : partiellement expliqué (comptable-national : audit de la Cour des comptes hors cause, TOFE EDEN incohérent après
-  2018, périmètre non sourcé ; table de passage introuvable) ; reports : FMI article IV GFSM 2014, DPEE, base 2021 ANSD ; relais senegal.
+  2018, périmètre non sourcé ; table de passage introuvable) ; 27/12 : articles IV du FMI lus (CR 17/1, 19/27, 21/18, 22/8) : administration centrale
+  budgétaire seulement, GFSM 2001, solde = TOFE EDEN, pas de general government ni de passage (note § 6) ; reports : TOFE
+  GFSM 2014 DPEE, base GFS du FMI, base 2021 ANSD, CR 23/30 ; relais senegal.
   Pont ML 1970-1980 : sans objet depuis Q87 a (pas de raccord ; séries 10 et 20 montrées côte à côte).
 
 ## Informations reçues (roadmap, 26/12)

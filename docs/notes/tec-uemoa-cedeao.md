@@ -127,3 +127,22 @@ titres, p. 202-204) :
   (p. 121-123, « Fait à Abuja le 22 juin 2009 »), déjà `verifie` par la copie DGE ;
 - annexe de C/REG.1/09/13, prorogation C/REG.13/09/20 : absentes du recueil.
 URL : https://anac.bf/wp-content/uploads/2026/02/Recueil_Textes-CEDEAO-et-UEMOA-sur-commerce-intra-regional.pdf
+
+Sixième passage (27/12/2026, session core-uemoa, CDX de la Wayback Machine revenu en service) :
+- index CDX de `uemoa.int/sites/default/files/bibliotheque/` (1 632 URL) : règlements archivés sous la forme
+  `pages_-_reglement_NN_AAAA_cm_uemoa.pdf` jusqu'en 2003 seulement ; **aucun règlement de 2014** (06/2014 et 07/2014
+  absents sous toutes les graphies essayées) ; index de `e-docucenter.uemoa.int` (968 URL) : seul le TEC consolidé ;
+- **communiqué de presse du Conseil des ministres de l'UEMOA, Lomé, 24 et 25 septembre 2014** (scan de 4 p., OCR
+  tesseract, capture Wayback du 18/3/2017,
+  http://web.archive.org/web/20170318142453id_/http://www.uemoa.int/sites/default/files/bibliotheque/communique_de_presse_de_la_reunion_du_cm_du_24_et_25_sept_2014_signe.pdf ;
+  SHA256 faf10588…bfb1d) : « Au titre du Tarif Extérieur Commun, le Conseil a examiné deux projets de textes portant
+  respectivement sur la modification du règlement n°02/97/CM/UEMOA du 28 novembre 1997 portant adoption du Tarif
+  Extérieur Commun de l'UEMOA, et sur la définition de la liste de marchandises composant les catégories dans la
+  Nomenclature Tarifaire et Statistique de l'UEMOA basée sur la version 2012 du Système Harmonisé […]. Ces projets de
+  textes visent à mettre en conformité les textes de l'UEMOA, en matière de Tarif Extérieur Commun, avec ceux de la
+  CEDEAO. » (p. 3). Source officielle primaire : l'examen des deux projets (objet de 06/2014 et de 07/2014) à la
+  session des 24-25/9/2014 est **verifie** ; le communiqué dit « examiné » sans numéro, donc l'adoption sous les
+  numéros 06/2014 et 07/2014 le 25/9/2014 reste **atteste** (préface du TEC 2017, recueil ANAC, BO n° 114) ; texte des
+  règlements et liste des marchandises non lus.
+- Restes : listes annexées (07/2014, C/REG.1/06/13), annexe de C/REG.1/09/13, C/REG.13/09/20 ; pistes : douanes
+  nationales (bf, sn, ml), JO du Niger.
