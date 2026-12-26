@@ -227,7 +227,27 @@ PIB ; (c) PIB de 2.1 et 2.4 = PIB de la table 1.1, même série. Seuil : 0,1 %.
   (1991) et 25 % en volume (1989) ; ML série 20, jusqu'à 16 % (2014) ; SN série 30 en volume, jusqu'à 10 % (1984).
   Ces séries anciennes ne sont pas utilisables par branche sans relecture des pages.
 
-Prochaines étapes : S13 (4.5) contre les TOFE (comptable-national).
+**S13 (table 4.5) contre les TOFE d'EDEN** (26/12 ; milliards de FCFA ; impôts S13 = D.2 + D.5 du compte d'affectation
+et de distribution secondaire ; TOFE = recettes fiscales, salaires, solde global base caisse) :
+
+| Pays, série | Années | Impôts S13 / recettes fiscales TOFE | D.1 / salaires TOFE | B.9 / solde global TOFE |
+|---|---|---|---|---|
+| SN, 1000 | 2014-2022 | 1,01 à 1,10 | 1,33 à 1,52 | 0,33 à 1,49 |
+| SN, 30 et 100 | 1990-2006 | — (TOFE EDEN sans recettes fiscales avant 2014) | 1,13 à 1,36 | — |
+| CI, 10 | 1989-2000 | 0,95 à 1,20 | — | — (pas de B.9) |
+
+- Les impôts du S13 suivent les recettes fiscales du TOFE à 10 % près au Sénégal (1 % en 2021-2022) ; l'écart a le
+  signe attendu (le S13 couvre aussi les collectivités et la sécurité sociale), mais n'est pas expliqué ligne à ligne.
+- La rémunération des salariés (D.1) dépasse les salaires du TOFE d'un tiers à la moitié : D.1 inclut les cotisations
+  patronales et d'autres administrations que l'État central (même définition que la décision 02/2022, voir
+  `pacte-convergence-uemoa.md`) ; aucune décomposition publiée n'a été lue.
+- **Le besoin de financement du S13 (B.9) ne suit pas le solde global du TOFE** au Sénégal : rapport de 0,33 (2020 :
+  −296 contre −903) à 1,49 (2017 : −538 contre −362). Constat non expliqué (droits constatés contre caisse,
+  périmètre, traitement des dons et des arriérés : hypothèses à vérifier sur une source) ; à relayer au guide SN
+  avant tout usage de B.9.
+
+Prochaines étapes : expliquer l'écart B.9 / solde global du Sénégal sur une source (ANSD, comptes des administrations
+publiques ; agent comptable-national).
 
 ## 7. Reports et lacunes
 
