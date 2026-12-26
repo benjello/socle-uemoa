@@ -178,12 +178,14 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   note (modèle senegal #100) ; EDEN, WDI et WEO en comparaison. (2) Ratios au PIB : normalisation PAR PÉRIODE
   (chaque année prend la base officielle la plus récente qui la couvre), ruptures marquées, aucun coefficient calculé.
   (3) Un relevé documentaire garde le PIB de son propre document. Conséquence ici : `ppg-splice` reste un outil de
-  contrôle et ne fournit pas la série de normalisation des guides. Le § 6 de `comptes-nationaux-longs.md` est à
-  réviser dans ce sens (report, sans urgence ; les guides pays intègrent eux-mêmes).
+  contrôle et ne fournit pas la série de normalisation des guides. Le § 6 de `comptes-nationaux-longs.md` a été
+  révisé dans ce sens le 26/12 (§ 6 bis) ; les guides pays intègrent eux-mêmes.
 - **cote-divoire (26/12, PR #116, `pib-long-undata-2026-12-26.md`)** : avant 1985, la série EDEN du PIB nominal CI
   (AAASR1015A0BP) est DÉCALÉE dans le temps. EDEN 1975-1984 = SCN 1968 d'UNdata (1.1, série 10) deux ans plus tôt ;
   1972-1973 : un an plus tôt. Le FMI (SM/86/128) confirme UNdata. Le Sénégal avait trouvé EDEN aligné sur la série 20
-  en 1970-1978. Report : contrôler le Mali (EDEN avant 1985 contre UNdata). Autres constats CI : UNdata 1000 = base 2015 ;
+  en 1970-1978. ~~Report : contrôler le Mali~~ fait le 26/12 (note § 6) : EDEN ML avant 1990 incohérente
+  (1967-1970 = UNdata 1970-1973 ; 1982-1984 = copie de 1985-1987 ; 1971-1981 sans correspondance), identique dans
+  19 millésimes ; relais à la session mali. Autres constats CI : UNdata 1000 = base 2015 ;
   la rétropolation officielle 1996-2014 est un coefficient constant de 1,3823 ; WEO avant 1990 ≈ SCN 1968 × 1,382 ;
   aucun chevauchement entre les segments UNdata.
 - **Règle commune des modèles** (roadmap, 26/12) : revenus = entrées de l'injecteur ; TVA et accises calculées par
