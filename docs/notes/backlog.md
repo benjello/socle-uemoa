@@ -192,8 +192,11 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   (`docs/notes/cas-usage-out06-senegal-2021.md`). La chaîne EHCVM 2021 → CEQ marche en local ; chiffres provisoires.
   Reports, tous côté openfisca-ceq-afrique-ouest : (a) revenus construits à partir de la dépense (règle de l'auteur
   du 25/12, appliquée par roadmap ; « TaxIneq exige-t-il le revenu ? » à la réunion du 07/01) ;
-  pensions à zéro ; transferts publics ; colonnes `A_DECIDER` ; accises ; cibles 2021 ; `incidence_table`
-  (digits et period non transmis en récursion).
+  transferts publics ; colonnes `A_DECIDER` ; accises ; cibles 2021 ; classement par `ehcvm_welfare` non branché ;
+  tests sur données hors CI. Fait le 26/12 après-midi :
+  - option `revenus_depuis_depense` et correctif de `incidence_table` (openfisca-ceq-afrique-ouest #55) ;
+  - pensions après 2013 (openfisca-senegal #152, 0.29.18 publiée) ;
+  - senegal et deploy prévenus, compte rendu envoyé à roadmap.
 
 ## Décisions prises
 
