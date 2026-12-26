@@ -176,7 +176,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 - **0.7.0** (26/12, demande de mali) : `figures.nominal_gdp_long(..., eden_from=, eden_cut_reason=)` coupe EDEN avant
   une année (défaut : aucune coupe, SN et CI inchangés). Contrôles des branches UNdata 2.x faits (note § 6 :
-  SCN 1993 et 2008 justes, SCN 1968 faux par branche). Reste : S13 (4.5) contre les TOFE.
+  SCN 1993 et 2008 justes, SCN 1968 faux par branche). S13 (4.5) contre les TOFE fait le 26/12 (note § 6) : impôts à 10 % près, D.1 = 1,3-1,5 × salaires TOFE, **B.9 du S13
+  SN sans rapport stable avec le solde global** (0,33 à 1,49) : écart à expliquer sur une source (comptable-national), relais senegal.
 
 ## Informations reçues (roadmap, 26/12)
 
