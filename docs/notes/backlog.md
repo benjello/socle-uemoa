@@ -151,6 +151,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   1000). Lignes g102 de `catalogue.csv` mises à jour (URL, SHA256) ; pages inscrites aussi dans `provenance.csv`.
   Correction de senegal : les anciennes pages contenaient sans doute les valeurs (13 cellules) ; c'est le lecteur
   par position qui échouait.
+- **ppg-catalog check en relatif** (26/12) : bug corrigé au socle (core#239, fusionnée). Avec un dossier relatif, les chemins
+  depuis la racine des notices FAOLEX n'étaient pas reconnus.
 - **Règle Q83 a** (SHA256SUMS) : 26/12, 31 SHA256SUMS de west-africa supprimés (accord de l'auteur par data-guard).
   Chaque empreinte avait été vérifiée dans un catalogue (0 manquante). Trois sont gardés, ceux des dossiers parents
   `corpus/cogneau`, `corpus/cote_ivoire` et `corpus/mali`, dont des sous-dossiers ont encore des constats
@@ -245,4 +247,16 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Décisions attendues
 
-Aucune (26/12 : D1-D4 des comptes nationaux longs tranchées, Q63 a).
+- **Q-SHA (26/12, après la relance)** : supprimer les 3 `SHA256SUMS` restants de west-africa (`corpus/cogneau`,
+  `corpus/cote_ivoire`, `corpus/mali` ; 10, 1 et 25 lignes) ? Fait établi le 26/12 : leurs 36 empreintes sont
+  toutes dans un `provenance.csv` ou `catalogue.csv` du même dossier ; ils ne couvrent aucun fichier FAOLEX ou NATLEX.
+  `ppg-catalog check` en absolu (corrigé pour le relatif par core#239) : 0 non catalogué, 14 absents (2 cogneau,
+  12 FAOLEX), 2 216 sans SHA256 (notices FAOLEX/NATLEX, lues seulement, par accord de roadmap).
+  - A. Supprimer maintenant : aucune information perdue (empreintes vérifiées) ; règle Q83 a appliquée jusqu'au bout.
+    Inconvénient : la condition posée (« check propre ») n'est pas remplie à la lettre.
+  - B. Attendre que les notices aient des SHA256 : rien à faire ; mais les notices sont en lecture seule, donc
+    l'attente peut être indéfinie.
+  - **Recommandation : A** (passe par data-guard, accord de l'auteur). B si l'auteur veut d'abord une colonne sha256
+    dans les notices.
+
+Autres : aucune (D1-D4 tranchées, Q63 a).
