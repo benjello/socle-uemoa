@@ -114,24 +114,39 @@ def long_figure(eden: list[dict], wdi: list[dict], weo: list[dict]):
     return fig
 
 
-def nominal_gdp_long(prefix: str, country_of: str, root: Path | None = None) -> str:
+def cut_eden(eden: list[dict], eden_from: int | None) -> list[dict]:
+    """EDEN rows from `eden_from` on (all rows if None)."""
+    return eden if eden_from is None else [r for r in eden if int(r["periode"]) >= eden_from]
+
+
+def nominal_gdp_long(prefix: str, country_of: str, root: Path | None = None,
+                     eden_from: int | None = None, eden_cut_reason: str = "") -> str:
     """Markdown of the rich tabbed figure `#fig-pib-nominal-long` (slug "pib-nominal-long"):
     exportable table and sourced figdata (`ppg_core.figtools_riche`). The cell carries no
     `#| label: fig-…` (the component numbers the figure).
 
     `prefix`: "sn", "ci", "ml"; `country_of`: « du Sénégal », « de la Côte d'Ivoire », « du Mali »
     (French, it goes into the caption).
+
+    `eden_from`: first EDEN year shown (None: all). For the Mali, EDEN before 1990 is not a
+    coherent series (core-uemoa `docs/notes/comptes-nationaux-longs.md` § 6). `eden_cut_reason`
+    (French) is appended to the reading note when the series is cut.
     """
     from ppg_core import quarto
 
     root = root or quarto.racine()
     cache = root / "data" / "seriescache"
     eden, wdi, weo = (_read(cache, prefix, suffix) for _, suffix, _ in SERIES)
+    eden = cut_eden(eden, eden_from)
+    note = READING_NOTE
+    if eden_from is not None:
+        note += f" La série BCEAO n'est montrée qu'à partir de {eden_from}" + (
+            f" : {eden_cut_reason}" if eden_cut_reason else ".")
     _table, a0, a1 = long_table(eden, wdi, weo)
     return quarto.figure_tabs(
         long_figure(eden, wdi, weo), long_data(eden, wdi, weo), slug="pib-nominal-long",
         caption=(f"PIB nominal {country_of} selon trois diffuseurs, {a0}-{a1}, en milliards de FCFA "
                  "(séries non raccordées)"),
         sources_md=catalogue_sources(root / "catalog.yml", prefix),
-        note_lecture=READING_NOTE,
+        note_lecture=note,
     )
