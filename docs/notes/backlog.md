@@ -61,7 +61,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   parcouru (pages 0-8 : aucun acte de 2026 sur TVA, accises, TEC ou pacte) ; communiqués BCEAO sans mention du pacte.
   Reports : CDX Wayback, e-docucenter, douanes nationales. 27/12 : CDX fait (aucun règlement 2014 archivé) ; communiqué
   du CM des 24-25/9/2014 lu (OCR) : examen des deux projets TEC le 24-25/9/2014 `verifie` (adoption sous ces numéros reste `atteste`) (note TEC, sixième passage) ; restent
-  textes et listes (douanes bf, sn, ml ; JO Niger).
+  textes et listes (douanes bf, sn, ml ; JO Niger). 27/12 : **01/2019 et 02/2019 `verifie`** (BO n° 105 : TEC et catégories en SH 2017,
+  applicables au 1/1/2017, 02/2019 abroge les dispositions contraires) ; BO spécial TEC n° 108 (annexe) repéré : les listes
+  de 07/2014 ne valent que pour 2015-2016 (rendement encore plus faible). Reste : lire le BO spécial TEC de janvier 2023 (SH 2022 ?).
   Restes (très faible rendement) : 06/2014, listes de C/REG.1/06/13, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
