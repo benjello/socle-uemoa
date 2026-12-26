@@ -115,3 +115,15 @@ non vérifié).
 Lacunes restantes : listes annexées de C/REG.1/06/13 (texte lu le 26/12 dans le recueil ANAC) ; texte de 06/2014 (le
 Bulletin officiel UEMOA de 2014 n'a pas été trouvé en ligne) ; annexe de C/REG.1/09/13 (liste des produits de
 l'art. 3.3), absente du scan.
+
+Cinquième passage (26/12/2026, juriste, recueil ANAC Burkina « Textes CEDEAO et UEMOA sur le commerce
+intra-régional », 205 p. ; le Livre 2 ne reproduit intégralement que des textes CEDEAO, l'UEMOA n'y a qu'une liste de
+titres, p. 202-204) :
+- 06/2014 : toujours non lu ; le recueil le date du **25 septembre 2014** (p. 60 et 202, « modificatifs » du 02/97 :
+  02/2000 du 29 juin 2000 et 06/2014 du 25 septembre 2014), ce qui confirme la coquille « 2017 » du BO n° 106 (`atteste`) ;
+- 07/2014 du 25/9/2014 : résumé seulement (p. 61) : cinq catégories (0, I, II, III, IV) à 0, 5, 10, 20 et 35 % ; liste
+  des marchandises absente (`atteste`) ;
+- C/REG.1/06/13 : texte lu (p. 124-125, voir le tableau ci-dessus), annexe absente ; A/SA.1/06/09 reproduit aussi
+  (p. 121-123, « Fait à Abuja le 22 juin 2009 »), déjà `verifie` par la copie DGE ;
+- annexe de C/REG.1/09/13, prorogation C/REG.13/09/20 : absentes du recueil.
+URL : https://anac.bf/wp-content/uploads/2026/02/Recueil_Textes-CEDEAO-et-UEMOA-sur-commerce-intra-regional.pdf
