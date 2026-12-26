@@ -57,7 +57,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   catégories, SH 2012). 26/12 : quatrième passage, non trouvé (e-docucenter, izf.net, douanes CI et Togo) ; reste
   le CDX de la Wayback Machine (hors service le 26/12) et quelques douanes nationales.
   26/12 après-midi (juriste) : acte du 22/10/2026 toujours introuvable (dernier BO n° 126 ; presse seulement) ;
-  reports : page `uemoa.int/les-actes`, bceao.int, reste du recueil ANAC (205 p.), CDX Wayback.
+  recueil ANAC fouillé (06/2014 daté du 25/9/2014, 07/2014 résumé ; aucun texte UEMOA intégral) ; `uemoa.int/les-actes`
+  parcouru (pages 0-8 : aucun acte de 2026 sur TVA, accises, TEC ou pacte) ; communiqués BCEAO sans mention du pacte.
+  Reports : CDX Wayback, e-docucenter, douanes nationales.
   Restes (très faible rendement) : 06/2014, listes de C/REG.1/06/13, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
@@ -130,7 +132,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   capturées pour SN, CI, ML (200 pages, `ppg-capture --local-list` ; pas de 4.5 pour le Mali) ; pont CI 2001-2004 :
   l'ancienne base 1996 d'EDEN couvre 1996-2015 sans trou, mais la BDSM et EDEN 2025 donnent deux rétropolations
   base 2015 qui diffèrent de 6 à 15 % (note § 6, relais cote-divoire). Restes : contrôles des branches et du S13
-  contre les TOFE ; table 1.3 de SN et CI.
+  contre les TOFE. Table 1.3 capturée pour SN et CI le 26/12 (41 pages).
 
 - **Contrôles de nettoyage du 26/12** (liste `cote-divoire/docs/notes/consignes-controles.md`) :
   - tests : 29 réussis ;
@@ -215,7 +217,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   - option `revenus_depuis_depense` et correctif de `incidence_table` (openfisca-ceq-afrique-ouest #55) ;
   - pensions après 2013 (openfisca-senegal #152, 0.29.18 publiée) ;
   - senegal et deploy prévenus, compte rendu envoyé à roadmap.
-  Cible de recoupement (roadmap, 26/12, sans urgence) : analyse d'incidence CEQ de la DGPPE avec la Banque mondiale sur
+  Cible de recoupement (roadmap, 26/12) — fait le 26/12 : § 5 de la note OUT-06 (openfisca-ceq-afrique-ouest #56) : analyse d'incidence CEQ de la DGPPE avec la Banque mondiale sur
   l'EHCVM 2018-19, papier de recherche AFD n° 338 (28/01/2025),
   https://www.afd.fr/en/research-projects/fiscal-incidence-analysis. À comparer à la reprise d'OUT-06 : ordres de
   grandeur, taux effectifs de TVA, informalité, traitement des pensions.

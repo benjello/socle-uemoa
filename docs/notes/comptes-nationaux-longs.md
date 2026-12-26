@@ -215,6 +215,7 @@ Conséquences ici :
 | 2.4 (CITI 4, courants) | 1999-2024, 1000 | 2015-2023, 1000 | 2004-2025, 1000 |
 | 2.5 (CITI 4, constants) | 1999-2024, 1000 | 2016-2023, 1000 | 2005-2025, 1000 |
 | 4.5 (S13) | 1990-2022, 30, 100, 1000 | 1989-2000, 10 | aucune donnée |
+| 1.3 (agrégats, RNB) | 1970-2023, 20, 30, 100, 1000 | 1970-2013, 10, 100 | déjà capturée (22/12) |
 
 **Contrôles des branches** (26/12, 1 018 contrôles, tables 2.1, 2.2, 2.4, 2.5) : (a) somme des grandes branches =
 B.1g ; (b) B.1g − SIFIM (quand la ligne P.119 dit « Less ») + impôts nets sur les produits (+ écart statistique) =
@@ -226,13 +227,13 @@ PIB ; (c) PIB de 2.1 et 2.4 = PIB de la table 1.1, même série. Seuil : 0,1 %.
   (1991) et 25 % en volume (1989) ; ML série 20, jusqu'à 16 % (2014) ; SN série 30 en volume, jusqu'à 10 % (1984).
   Ces séries anciennes ne sont pas utilisables par branche sans relecture des pages.
 
-Prochaines étapes : S13 (4.5) contre les TOFE (comptable-national) ; 1.3 non capturée pour SN et CI.
+Prochaines étapes : S13 (4.5) contre les TOFE (comptable-national).
 
 ## 7. Reports et lacunes
 
 - Senegal Data Portal (`senegal.opendataforafrica.org`), ANStat (`anstat.ci`) et `ansd.sn` : toujours bloqués par
   Cloudflare le 26/12 (403 ou délai dépassé) ; EDEN en 404 depuis le 04/12.
-- UNdata : 1.2, 2.1, 2.2, 2.4, 2.5 et 4.5 capturés et lus le 26/12 (§ 6) ; 1.3 non capturée pour SN et CI. Unités à vérifier : le Mali signale
+- UNdata : 1.2, 2.1, 2.2, 2.4, 2.5 et 4.5 capturés et lus le 26/12 (§ 6) . Unités à vérifier : le Mali signale
   que la colonne « 1000 CFA franc » contient des FCFA.
 - Les séries SCN 1968 de UNdata pour la CI (1970-2000) et le SN (1979-2000) sont les seules sources officielles
   annuelles connues d'avant 1990 hors EDEN ; leur base de prix n'est pas encore identifiée.
