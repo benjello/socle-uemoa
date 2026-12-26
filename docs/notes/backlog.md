@@ -178,6 +178,9 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - **west-africa** (consigne roadmap, core#227) : `scripts/couche_texte.py` remplacé par `ppg-text-layer` (west-africa
   #14, fusionnée ; sortie identique sur un PDF test). Les mentions de `couche_texte.py` dans les notes datées restent.
 
+- **0.8.0** (27/12, proposition de mali) : module `undata_pib` (séries UNdata anciennes brutes par base, contrôles
+  déclarés `Egalite` et identité PIB = P.3 + P.5 + P.6 − P.7, PIB de normalisation par période Q87 a) ; paramètres mali et
+  senegal rejoués : sorties identiques octet par octet aux scripts des guides. Montée des guides : à leur session (relais).
 - **0.7.0** (26/12, demande de mali) : `figures.nominal_gdp_long(..., eden_from=, eden_cut_reason=)` coupe EDEN avant
   une année (défaut : aucune coupe, SN et CI inchangés). Contrôles des branches UNdata 2.x faits (note § 6 :
   SCN 1993 et 2008 justes, SCN 1968 faux par branche). S13 (4.5) contre les TOFE fait le 26/12 (note § 6) : impôts à 10 % près, D.1 = 1,3-1,5 × salaires TOFE, **B.9 du S13
