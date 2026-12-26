@@ -276,7 +276,18 @@ récents », avril 2026, tableau 14 « Opérations financières de l'État 2019-
 −211, −296, −835, −638 Md pour 2019-2022) ne fait plus que 0,11 à 0,40. **L'écart s'élargit**, ce qui confirme que les
 comptes des administrations publiques de la base 2014 n'intègrent pas l'audit.
 
-Reports : TOFE GFSM 2014 de la DPEE ; base GFS du FMI (general government 2015 et suivantes, déclaré à STA) ; nouvelle
+Base 2021 de l'ANSD (27/12, sous-agent et relecture ici) :
+- verifie : elle intègre l'audit. La note synthétique des comptes rénovés (nov. 2025,
+  `WA/corpus/senegal/ansd/Note-synthetique-resultats-comptes-nationaux-renoves-base2021.pdf`) attribue « +0,7 point » de
+  la réévaluation du PIB 2021 à « la prise en compte des données révisées du Tableau des Opérations financières de
+  l'État […] à la suite des travaux d'audit sur les finances publiques » ;
+- verifie : aucun compte S13 avec B.9 n'y est publié. Les trois classeurs du corpus (30/06/2026, version corrigée, et
+  MAJ du 26/09/2026) ne donnent pour le S13 que la consommation finale (P.3) et la valeur ajoutée (onglet « Partage de
+  la VA », 2021-2024).
+
+La question reste donc ouverte jusqu'à la publication des comptes des secteurs institutionnels en base 2021.
+
+Reports : comptes des secteurs institutionnels en base 2021 (à guetter) ; TOFE GFSM 2014 de la DPEE ; base GFS du FMI (general government 2015 et suivantes, déclaré à STA) ; nouvelle
 base 2021 de l'ANSD (note du 30/06/2026, qui pourrait intégrer l'audit) ; CR 23/30 et revues 2023-2024.
 
 ## 7. Reports et lacunes

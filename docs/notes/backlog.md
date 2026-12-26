@@ -68,7 +68,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
   5-10 % sur dix lignes au plus depuis 2009, seuils). 25/12 : 06/2002 (art. 1-4), 03/2009 (fourchettes d'accises)
-  et 01/2017 (tabacs 50-150 %, conformité au 31/12/2019) `verifie`. Restes : annexe de la 06/2002, 03/98 d'origine, art. 21 d'origine, absence de directive TVA après 2009 : `atteste` pour 2019-2025 (26/12, BO n° 95 et 105-126 dépouillés, OCR des scannés) ; trou BO 96-104 (2016-2019) hors ligne.
+  et 01/2017 (tabacs 50-150 %, conformité au 31/12/2019) `verifie`. Restes : annexe de la 06/2002, 03/98 d'origine, art. 21 d'origine, absence de directive TVA après 2009 : `atteste` pour 2019-2025 (26/12, BO n° 95 et 105-126 dépouillés, OCR des scannés) ; trou BO 96-104 (2016-2019) hors ligne. 27/12 : index CDX de la Wayback (`uemoa.int/.../bibliotheque/`) : aucun BO n° 96-104 ni de 2014-2015 archivé (seuls n° 95, 105-126 et les spéciaux) ; piste close côté Wayback.
   Reports aux guides : **CI** sourcer la transposition du taux réduit de 9 % (pas de taux réduit avant la
   02/2009) ; **SN** identifier le texte national du taux réduit de 10 % de 2011 ; **ML** aucune mention des
   directives TVA dans ses dispositifs.
@@ -188,7 +188,8 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   SN sans rapport stable avec le solde global** (0,33 à 1,49) : partiellement expliqué (comptable-national : audit de la Cour des comptes hors cause, TOFE EDEN incohérent après
   2018, périmètre non sourcé ; table de passage introuvable) ; 27/12 : articles IV du FMI lus (CR 17/1, 19/27, 21/18, 22/8) : administration centrale
   budgétaire seulement, GFSM 2001, solde = TOFE EDEN, pas de general government ni de passage (note § 6) ; reports : TOFE
-  GFSM 2014 DPEE, base GFS du FMI, base 2021 ANSD, CR 23/30 ; relais senegal.
+  GFSM 2014 DPEE, base GFS du FMI, CR 23/30 ; 27/12 : TOFE d'après audit (MFB avril 2026, apport senegal) : B.9 à 0,11-0,40 du
+  solde ; base 2021 ANSD intègre l'audit mais ne publie pas encore de B.9 du S13 (classeurs du corpus) : à guetter ; relais senegal.
   Pont ML 1970-1980 : sans objet depuis Q87 a (pas de raccord ; séries 10 et 20 montrées côte à côte).
 
 ## Informations reçues (roadmap, 26/12)
