@@ -12,3 +12,10 @@ def test_long_table_years_and_dashes():
     assert lines[2] == "| 1990 | 100 | 2015 | – | – |"
     assert lines[3] == "| 1991 | 1 100 | 2015 | 1 200 | – |"
     assert lines[4] == "| 1992 | – | – | – | 1 300 |"
+
+
+def test_cut_eden():
+    from ppg_core_uemoa.figures import cut_eden
+    eden = [{"periode": str(a), "valeur": "1", "base": "x"} for a in (1985, 1989, 1990, 1991)]
+    assert cut_eden(eden, None) == eden
+    assert [r["periode"] for r in cut_eden(eden, 1990)] == ["1990", "1991"]

@@ -216,8 +216,17 @@ Conséquences ici :
 | 2.5 (CITI 4, constants) | 1999-2024, 1000 | 2016-2023, 1000 | 2005-2025, 1000 |
 | 4.5 (S13) | 1990-2022, 30, 100, 1000 | 1989-2000, 10 | aucune donnée |
 
-Prochaines étapes : contrôles des branches (somme des valeurs ajoutées + impôts nets = PIB) et du S13 contre les TOFE
-(comptable-national) ; 1.3 non capturée pour SN et CI.
+**Contrôles des branches** (26/12, 1 018 contrôles, tables 2.1, 2.2, 2.4, 2.5) : (a) somme des grandes branches =
+B.1g ; (b) B.1g − SIFIM (quand la ligne P.119 dit « Less ») + impôts nets sur les produits (+ écart statistique) =
+PIB ; (c) PIB de 2.1 et 2.4 = PIB de la table 1.1, même série. Seuil : 0,1 %.
+- **SCN 2008 (série 1000) et SCN 1993 (série 100) : identités vérifiées** dans les trois pays (rares exceptions :
+  ML 2.5 en 2024-2025, 0,6 % ; SN 2.4 en 2023, 0,15 % ; SN 2.1 série 100 en 1999, PIB 4,3 % au-dessus de la table 1.1).
+  Au Mali et en Côte d'Ivoire, B.1g est avant déduction des SIFIM.
+- **SCN 1968 (séries 10, 20, 30) : identités souvent fausses** : CI série 10, somme des branches jusqu'à 18 % de B.1g
+  (1991) et 25 % en volume (1989) ; ML série 20, jusqu'à 16 % (2014) ; SN série 30 en volume, jusqu'à 10 % (1984).
+  Ces séries anciennes ne sont pas utilisables par branche sans relecture des pages.
+
+Prochaines étapes : S13 (4.5) contre les TOFE (comptable-national) ; 1.3 non capturée pour SN et CI.
 
 ## 7. Reports et lacunes
 

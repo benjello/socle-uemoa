@@ -51,12 +51,14 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - TEC : textes primaires lus le 25/12 (02/97, A/DEC.17/01/06, A/SA.1/06/09, protocole A/P1/7/96 du PC
   CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Puis PR #12 : PCS (04/96, 07/99,
   03/2017, 01/2018, 01/2019) et règlement 02/2000. 25/12 : C/REG.1/09/13 (MCP : TAI, TCP, plafond 70 %)
-  lu et `verifie` ; C/REG.1/06/13 et 06/2014 seulement `atteste` (visas), textes non trouvés en ligne.
+  lu et `verifie` ; 06/2014 seulement `atteste` ; C/REG.1/06/13 `verifie` le 26/12 (recueil ANAC Burkina, p. 124-125 ; listes annexées absentes).
   25/12 (PR #25) : BO UEMOA de 2014 épuisé (aucun BO 2014-début 2015 en ligne) ; 06/2014 `atteste` par le rapport
   2015 de surveillance commerciale (art. 5 nouveau cité, structure 5 899 lignes), 07/2014 identifié (liste des
   catégories, SH 2012). 26/12 : quatrième passage, non trouvé (e-docucenter, izf.net, douanes CI et Togo) ; reste
   le CDX de la Wayback Machine (hors service le 26/12) et quelques douanes nationales.
-  Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
+  26/12 après-midi (juriste) : acte du 22/10/2026 toujours introuvable (dernier BO n° 126 ; presse seulement) ;
+  reports : page `uemoa.int/les-actes`, bceao.int, reste du recueil ANAC (205 p.), CDX Wayback.
+  Restes (très faible rendement) : 06/2014, listes de C/REG.1/06/13, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
 - TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
   5-10 % sur dix lignes au plus depuis 2009, seuils). 25/12 : 06/2002 (art. 1-4), 03/2009 (fourchettes d'accises)
@@ -164,6 +166,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 - **west-africa** (consigne roadmap, core#227) : `scripts/couche_texte.py` remplacé par `ppg-text-layer` (west-africa
   #14, fusionnée ; sortie identique sur un PDF test). Les mentions de `couche_texte.py` dans les notes datées restent.
+
+- **0.7.0** (26/12, demande de mali) : `figures.nominal_gdp_long(..., eden_from=, eden_cut_reason=)` coupe EDEN avant
+  une année (défaut : aucune coupe, SN et CI inchangés). Contrôles des branches UNdata 2.x faits (note § 6 :
+  SCN 1993 et 2008 justes, SCN 1968 faux par branche). Reste : S13 (4.5) contre les TOFE.
 
 ## Informations reçues (roadmap, 26/12)
 
