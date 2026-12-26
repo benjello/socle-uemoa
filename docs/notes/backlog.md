@@ -280,7 +280,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   (`corpus/uemoa/tec/`, provenance.csv, SHA256 38d25ba2…be475). **Extraction reportée** (à faire au besoin d'une
   chaîne) : une extraction d'essai, lancée avant réception de Q122 b sur un « je suis tes recos », est conservée sur la
   branche `tec-2022` de west-africa (737bdc2, poussée, sans PR : scripts d'extraction, sondage, tests, fiche
-  `docs/chaines/tec-uemoa.md`) ; ses CSV restent sous `corpus/uemoa/tec/` (non catalogués, voir Q-TEC-CSV). Résultats
+  `docs/chaines/tec-uemoa.md`) ; ses CSV restent sous `corpus/uemoa/tec/` (supprimés, Q127 a). Résultats
   versés à la note TEC (6 378 lignes, pas 12 760 ; anomalies de la publication). Rappel de la question :
   capturer dans le corpus west-africa le BO spécial TEC de 2022 (886 p., règlements 02/2022 et
   03/2022 `verifie`, note TEC) et en extraire la liste des ≈ 12 760 lignes NTS avec leurs droits (D.D., R.S., PCS, P.C.)
@@ -293,11 +293,12 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   - **Recommandation : A**, car c'est la seule liste officielle lisible par machine et elle est stable jusqu'au prochain
     SH (2027). Je choisirais B si aucune chaîne CEQ ne calcule les droits par produit.
 
-- **Q-TEC-CSV (27/12)** : les 4 CSV de l'extraction d'essai (`tec-2022-lignes.csv`, `-listes-reglement03.csv`,
+- ~~**Q-TEC-CSV**~~ **tranchée A par l'auteur (Q127 a, via roadmap), faite le 27/12** : les 4 CSV supprimés (corpus hors git,
+  aucun commit à faire dans west-africa) ; ne restent que le PDF et capture.txt. Rappel : les 4 CSV de l'extraction d'essai (`tec-2022-lignes.csv`, `-listes-reglement03.csv`,
   `-controles.csv`, `-sondage.csv`) sont sous `corpus/uemoa/tec/` de west-africa, non catalogués.
   - A. Les supprimer : le corpus ne garde que le PDF capturé, conforme à Q122 b ; ils se régénèrent en une commande
     depuis la branche `tec-2022`. Inconvénient : suppression sous ~/data (accord requis).
   - B. Les garder tels quels : rien à faire ; mais fichiers dérivés non catalogués, que `ppg-catalog check` peut signaler.
   - **Recommandation : A.** B si une session veut déjà lire les taux par produit avant l'extraction officielle.
 
-Autres : aucune (D1-D4 tranchées, Q63 a ; Q-SHA tranchée le 27/12).
+Autres : aucune (D1-D4 tranchées, Q63 a ; Q-SHA, Q-TEC et Q-TEC-CSV tranchées le 27/12).
