@@ -82,7 +82,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   du 27/04/2020 (suspension) et décision 02/2022 (masse salariale = rémunération des salariés TOFE, cotisations
   patronales, collectivités et sécurité sociale incluses, avantages en nature à 5 % du prix d'acquisition) `verifie`.
   Restes : **nouvel acte additionnel signé le 22/10/2026** (texte, numéro, critères, entrée en vigueur) à chercher
-  dès publication (uemoa.int, BO ; 27/12 : BO n° 126 toujours le dernier, n° 127-128 en 404, `les-actes` sans acte 2026 sur le pacte) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
+  dès publication (uemoa.int, BO ; 27/12 : BO n° 126 toujours le dernier, n° 127-128 en 404, `les-actes` sans acte 2026 sur le pacte ; 27/12 soir : liste `bulletins-officiels-de-l-union` finit toujours au n° 126, 3e trimestre 2025) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
   25/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
   uemoa.int joignable avec `curl -k`, certificat en défaut) ; AA 01/2015 à recouper avec le BO de 2015 (absent de la liste
   `uemoa.int/bulletins-officiels-de-l-union` le 25/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
@@ -189,7 +189,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   2018, périmètre non sourcé ; table de passage introuvable) ; 27/12 : articles IV du FMI lus (CR 17/1, 19/27, 21/18, 22/8) : administration centrale
   budgétaire seulement, GFSM 2001, solde = TOFE EDEN, pas de general government ni de passage (note § 6) ; reports : TOFE
   GFSM 2014 DPEE, base GFS du FMI, CR 23/30 ; 27/12 : TOFE d'après audit (MFB avril 2026, apport senegal) : B.9 à 0,11-0,40 du
-  solde ; base 2021 ANSD intègre l'audit mais ne publie pas encore de B.9 du S13 (classeurs du corpus) : à guetter ; relais senegal.
+  solde ; base 2021 ANSD intègre l'audit mais ne publie pas encore de B.9 du S13 (classeurs du corpus) : à guetter ; relais senegal. 27/12 soir : revu sur ansd.sn les deux classeurs les plus récents (`Tableaux-publication_2014_2025_Base2021_publication_MAJ_1_26-09-2026.xlsx`, SHA256 744a6d66… ; `Tableaux-publication_CN2025_provisoire_MAJ_1_22-09-2026.xlsx`, cd94566a…) : feuilles agrégats, PIB, ressources-emplois, FBCF, échanges ; aucun compte de secteur, S13 ni B.9 (seul P.3 des APU) ; toujours à guetter.
   Pont ML 1970-1980 : sans objet depuis Q87 a (pas de raccord ; séries 10 et 20 montrées côte à côte).
 
 ## Informations reçues (roadmap, 26/12)
