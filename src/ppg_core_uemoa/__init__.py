@@ -12,6 +12,8 @@ Modules:
 - `dbnomics_bceao`  : BCEAO via DBnomics — API (latest version) and versioned raw exports
                       (one commit = one vintage), table of bases by country and vintage.
 - `figures`, `aof`  : figures shared by the WAEMU country guides.
+- `undata_pib`      : old GDP series from UNdata (raw series by base, controls, normalisation GDP by
+                      period, rule Q87 a); the country keeps a `Pays` of parameters (0.8.0).
 
 Former name: `socle_uemoa` (French names; compatibility shell removed in 0.3.0, rename table in
 `docs/notes/renommage/correspondance.csv`).
@@ -20,6 +22,6 @@ Former name: `socle_uemoa` (French names; compatibility shell removed in 0.3.0, 
 from . import connectors, dbnomics_bceao, macro, probe
 from .connectors import eden
 
-__version__ = "0.7.0"
+__version__ = "0.8.0"
 __all__ = ["connectors", "dbnomics_bceao", "eden", "macro", "probe"]
 

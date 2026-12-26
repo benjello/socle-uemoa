@@ -923,7 +923,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#fc2179286bd6778aee6b985eb1257d5e5068dc07" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#c094f3e9a77eda654e72226b2de8a0dde562a59c" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -940,7 +940,7 @@ quarto = [
 
 [[package]]
 name = "ppg-core-uemoa"
-version = "0.7.0"
+version = "0.8.0"
 source = { editable = "." }
 dependencies = [
     { name = "httpx" },
