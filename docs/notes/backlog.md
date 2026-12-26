@@ -254,7 +254,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 
 ## Décisions attendues
 
-- **Q-SHA (26/12, après la relance)** : supprimer les 3 `SHA256SUMS` restants de west-africa (`corpus/cogneau`,
+- ~~**Q-SHA**~~ **tranchée A par l'auteur le 27/12, faite** : 36 empreintes revues présentes dans provenance.csv ou
+  catalogue.csv, puis les 3 fichiers supprimés (aucun SHA256SUMS ne reste sous `corpus/`) ; west-africa #15 :
+  `capturer.sh` renvoie vers `ppg-capture`, `ocde_rsa_extraire.py` n'écrit plus de SHA256SUMS. Rappel de la question :
+  supprimer les 3 `SHA256SUMS` restants de west-africa (`corpus/cogneau`,
   `corpus/cote_ivoire`, `corpus/mali` ; 10, 1 et 25 lignes) ? Fait établi le 26/12 : leurs 36 empreintes sont
   toutes dans un `provenance.csv` ou `catalogue.csv` du même dossier ; ils ne couvrent aucun fichier FAOLEX ou NATLEX.
   `ppg-catalog check` en absolu (corrigé pour le relatif par core#239) : 0 non catalogué, 14 absents (2 cogneau,
@@ -266,4 +269,4 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   - **Recommandation : A** (passe par data-guard, accord de l'auteur). B si l'auteur veut d'abord une colonne sha256
     dans les notices.
 
-Autres : aucune (D1-D4 tranchées, Q63 a).
+Autres : aucune (D1-D4 tranchées, Q63 a ; Q-SHA tranchée le 27/12).
