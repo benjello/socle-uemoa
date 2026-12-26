@@ -120,6 +120,22 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 - 25/12 : `sauvegarde` (reste une mention historique dans son backlog), mémoires et skills de `~/.pi` et
   `~/.claude` : balayés, plus aucun usage de `socle-uemoa`.
 
+## Informations reçues (roadmap, 26/12)
+
+- **Q26 = e** (auteur) : la chaîne CEQ abandonne le pivot harmonisé Stata pour un injecteur Python par couple
+  (enquête, pays) vers les entités du modèle pays. `openfisca-ceq-afrique-ouest` sortira du pivot couple par couple,
+  en double voie, en commençant par EHCVM 2021 × Sénégal, après le gabarit marocain (morocco) et après Q23 (labs
+  protégés, après le 02/01). ESPS 2011, EMOP 2011 et ENV 2015 restent en réplication figée. Référence :
+  `roadmap/docs/notes/ceq-architecture-options-v2.md` § 2 et § 4. Rien à faire ici.
+- **Règle « données en amont »** (auteur, précisée) : elle vise les lots de microdonnées d'enquête, pas les séries
+  compilées. Avant de choisir un lot : producteur, diffuseurs, versions, fichiers officiels contre détenus, bruts
+  contre dérivés ; note `docs/notes/<enquete>-genealogie.md`. core-uemoa ne choisit aucun lot d'enquête (vérifié le
+  26/12 : aucune mention d'EHCVM, ESPS, EMOP, ENV ni TaxIneQ dans le dépôt) : rien à signaler.
+- **Labs protégés SN, ML, CI** : ils servent les bases harmonisées TaxIneQ (ESPS 2011, EMOP 2011, ENV 2014/15),
+  donc des dérivés. Leur généalogie est à documenter côté afrique-ouest quand le chantier des injecteurs arrivera aux
+  couples ouest-africains (modèle : `cote-divoire/docs/notes/env-2015-genealogie.md`). Le porteur reste à désigner
+  par roadmap (sources-afrique-ouest ou openfisca-ceq-afrique-ouest).
+
 ## Décisions prises
 
 - 26/12, décision de l'utilisateur (recommandations retenues) :
