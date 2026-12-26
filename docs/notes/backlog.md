@@ -275,4 +275,15 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   - **Recommandation : A** (passe par data-guard, accord de l'auteur). B si l'auteur veut d'abord une colonne sha256
     dans les notices.
 
+- **Q-TEC (27/12)** : capturer dans le corpus west-africa le BO spécial TEC de 2022 (886 p., règlements 02/2022 et
+  03/2022 `verifie`, note TEC) et en extraire la liste des ≈ 12 760 lignes NTS avec leurs droits (D.D., R.S., PCS, P.C.)
+  en série contrôlée (extracteur-tableaux : décompte par catégorie, sondage de pages, tests figés) ?
+  - A. Oui, maintenant : ppg-capture vers `corpus/uemoa/tec/`, puis script `scripts/tec_2022_extraire.py` dans
+    west-africa (branche et PR) ; donne aux guides et à la chaîne CEQ le taux de droit de douane par produit, sourcé.
+    Inconvénient : écriture sous ~/data (data-guard) ; ≈ 1 h de travail ; il manque les listes 2015-2021 (scannées ou absentes).
+  - B. Seulement capturer le PDF (provenance), extraction plus tard, quand une chaîne la demandera.
+  - C. Rien : la note suffit, chaque guide lit le BO en ligne.
+  - **Recommandation : A**, car c'est la seule liste officielle lisible par machine et elle est stable jusqu'au prochain
+    SH (2027). Je choisirais B si aucune chaîne CEQ ne calcule les droits par produit.
+
 Autres : aucune (D1-D4 tranchées, Q63 a ; Q-SHA tranchée le 27/12).

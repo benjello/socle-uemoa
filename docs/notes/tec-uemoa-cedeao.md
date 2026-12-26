@@ -159,3 +159,20 @@ Portée : depuis le 1/1/2017, le tarif et la liste des catégories en vigueur so
 (SH 2017), non plus ceux de 06/2014 et 07/2014 (SH 2012). Les listes de 07/2014 ne servent donc qu'à la période
 2015-2016. Pour les guides : citer 01/2019 et 02/2019 (BO n° 105) pour toute ligne tarifaire de 2017 et après ; le BO
 spécial TEC de janvier 2023 (repéré dans l'index Wayback, non lu) porte probablement la version SH 2022.
+
+## Règlements 02/2022 et 03/2022 : TEC en SH 2022 (27/12/2026, session core-uemoa)
+
+Source : Bulletin officiel numéro spécial « Tarif Extérieur Commun », 2e trimestre 2022 (mis en ligne en janvier 2023),
+886 p., couche texte lisible (pdftotext), https://www.uemoa.int/sites/default/files/bibliotheque/bulletin-officiel-special-tarif-exterieur-commun-tec-janvier-2023.pdf
+(SHA256 38d25ba2…be475 ; non capturé dans le corpus).
+
+| Texte | Statut | Article et citation |
+|---|---|---|
+| Règlement n° 02/2022/CM/UEMOA du 24 juin 2022, modifiant l'annexe du règlement 02/97 (TEC) sur la base du SH 2022 | **verifie** (BO spécial, p. 2-3) | Art. 1 : l'annexe du 02/97 est modifiée « conformément à la version 2022 » du SH. « Le présent Règlement, qui est applicable à partir du 1er janvier 2022 sera publié au Bulletin Officiel de l'Union. » « Fait à Dakar, le 24 juin 2022 », Sani Yaya. Avis du Comité des experts statutaire du 17 juin 2022. |
+| Règlement n° 03/2022/CM/UEMOA du 24 juin 2022, liste des marchandises composant les catégories de la NTS (SH 2022) | **verifie** (BO spécial, p. 596-597 imprimées) | Art. 1 : les marchandises de la NTS « sont classées dans les différentes catégories, en annexe du présent Règlement ». Art. 2 : « abroge toutes dispositions antérieures contraires » (donc 02/2019). Art. 3 : applicable « à partir du 1er janvier 2022 ». Considérants : 4e réunion du Comité consultatif de l'union douanière (Ouagadougou, 7-9/12/2021), 4e réunion du Comité conjoint CEDEAO-UEMOA (Accra, 8-10/11/2021). Vise encore le 06/2014 « du 25 septembre 2017 » (même coquille). |
+| Annexe du 03/2022 : « Liste des marchandises composant chaque catégorie » | **verifie** pour la forme (p. 598 et suivantes) | Une ligne par position NTS à 10 chiffres, avec unité, D.D., R.S. (1 %), PCS (0,8 %) et P.C. (0,5 %). Décompte provisoire de la couche texte (non contrôlé, à ne pas citer) : environ 12 760 lignes, D.D. à 5 % (≈ 4 720), 20 % (≈ 4 620), 10 % (≈ 2 930), 35 % (≈ 260), 0 % (≈ 200). |
+
+Portée : depuis le 1/1/2022, tarif et catégories = règlements 02/2022 et 03/2022 (SH 2022). Chronologie des listes :
+07/2014 (SH 2012, 2015-2016), 02/2019 (SH 2017, 2017-2021), 03/2022 (SH 2022, depuis 2022). La liste de 2022 est la
+seule disponible en couche texte : c'est la source à extraire pour tout calcul de droits de douane par produit (voir la
+décision Q-TEC du backlog).
