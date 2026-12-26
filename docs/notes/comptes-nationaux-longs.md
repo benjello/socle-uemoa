@@ -160,6 +160,31 @@ ne doit pas servir de référence pour le Mali** ; la rétropolation INSTAT (198
 et 20) reste la seule série officielle annuelle connue pour 1970-1979. Relais à la session mali (figure
 `pib-nominal-long`, qui trace EDEN depuis 1960).
 
+**Côte d'Ivoire, 2001-2004 : deux « rétropolations » base 2015 qui ne concordent pas** (core-uemoa, 26/12 ; PIB aux
+prix du marché, milliards de FCFA ; BDSM `UR.11.05`, `WA/corpus/uemoa/bdsm/bdsm-cn-tidy.csv` ; EDEN `AAASR1015A0BP`,
+millésimes du 23/11/2019 et du 19/03/2025 ; UNdata 1.1, séries 10, 100 et 1000) :
+
+| Année | BDSM (base 2015) | EDEN 2025 (base 2015) | EDEN 2019 (base 1996) | UNdata |
+|---|---|---|---|---|
+| 2000 | 12 089,0 | 10 547,7 | 7 630,3 | 7 605,0 (série 10) |
+| 2001 | 12 869,9 | 11 341,7 | 8 204,6 | — |
+| 2004 | 13 084,6 | 12 089,3 | 8 745,5 | — |
+| 2005 | 13 145,1 | 12 456,8 | 9 011,8 | 9 011,8 (série 100) |
+| 2014 | 26 370,6 | 24 137,1 | 17 461,0 | 17 461,0 (série 100) |
+| 2015 | 27 086,2 | 27 086,4 | 19 595,3 | 27 086,2 (série 1000) |
+
+- L'ancienne base 1996 d'EDEN (millésime 2019) couvre **sans trou 1996-2015** : elle égale la série 100 d'UNdata sur
+  2005-2014 et la série 10 à ±1,5 % sur 1998-2000. Le « trou » 2001-2004 n'existe donc que dans UNdata.
+- EDEN 2025 = ancienne base × 1,3823 (constant) : la série saute de 12,2 % entre 2014 et 2015.
+- La BDSM donne une autre rétropolation : rapport à l'ancienne base de 1,46 à 1,51 sur 2005-2014 et de 1,59 en 2000 ;
+  2014-2015 : +2,7 % seulement. Elle est de 6 à 15 % au-dessus d'EDEN 2025 sur 2000-2014.
+- 2015-2021 : BDSM = UNdata 1000 = EDEN ; 2022-2023 : BDSM 1,1 % sous UNdata (millésimes).
+
+Aucune des deux n'est attestée par un document ANStat lu (site bloqué) : on ne sait pas laquelle est « la »
+rétropolation officielle. Le profil de la BDSM (pas de saut en 2015, rapport variable) ressemble à une vraie
+rétropolation ; celui d'EDEN à un coefficient appliqué par la BCEAO. Selon Q87 a, les deux sont à montrer, sans
+raccord, avec l'écart en note. Relais à la session cote-divoire.
+
 ### 6 bis. Règle d'usage des séries longues (Q87 a, auteur, 26/12)
 
 La décision Q87 a, prise pour tous les pays, **précise D1** pour l'usage dans les guides :
@@ -179,13 +204,26 @@ Conséquences ici :
   1980-2023, coefficient ANStat 1996-2014, ANSD base 2014 depuis 1999) prolongent une base ;
 - l'intégration reste aux guides pays (D4).
 
-Prochaines étapes : tables 2.x et 4.5 (branches, S13) ; pont CI 2001-2004 par la BDSM, à présenter comme une rétropolation officielle et non comme un raccord.
+**Captures du 26/12 (suite)** : tables 2.1, 2.2 (CITI 3), 2.4, 2.5 (CITI 4) et 4.5 (S13) d'UNdata, par
+`ppg-undata-sna fetch` puis `ppg-capture --local-list` (provenance dans le `provenance.csv` du dossier pays), sous
+`WA/corpus/<pays>/undata/`. 200 pages, toutes lues avec une valeur :
+
+| Table | SN | CI | ML |
+|---|---|---|---|
+| 2.1 (CITI 3, courants) | 1970-2014, séries 20, 30, 100 | 1970-2014, 10, 100 | 1981-2023, 20, 100 |
+| 2.2 (CITI 3, constants) | 1970-2014, 20, 30, 100 | 1975-2014, 10, 100 | 1987-2023, 20, 100 |
+| 2.4 (CITI 4, courants) | 1999-2024, 1000 | 2015-2023, 1000 | 2004-2025, 1000 |
+| 2.5 (CITI 4, constants) | 1999-2024, 1000 | 2016-2023, 1000 | 2005-2025, 1000 |
+| 4.5 (S13) | 1990-2022, 30, 100, 1000 | 1989-2000, 10 | aucune donnée |
+
+Prochaines étapes : contrôles des branches (somme des valeurs ajoutées + impôts nets = PIB) et du S13 contre les TOFE
+(comptable-national) ; 1.3 non capturée pour SN et CI.
 
 ## 7. Reports et lacunes
 
 - Senegal Data Portal (`senegal.opendataforafrica.org`), ANStat (`anstat.ci`) et `ansd.sn` : toujours bloqués par
   Cloudflare le 26/12 (403 ou délai dépassé) ; EDEN en 404 depuis le 04/12.
-- UNdata : contenu de 1.2, 1.3, 2.x et 4.5 non lu (comptage seulement). Unités à vérifier : le Mali signale
+- UNdata : 1.2, 2.1, 2.2, 2.4, 2.5 et 4.5 capturés et lus le 26/12 (§ 6) ; 1.3 non capturée pour SN et CI. Unités à vérifier : le Mali signale
   que la colonne « 1000 CFA franc » contient des FCFA.
 - Les séries SCN 1968 de UNdata pour la CI (1970-2000) et le SN (1979-2000) sont les seules sources officielles
   annuelles connues d'avant 1990 hors EDEN ; leur base de prix n'est pas encore identifiée.
