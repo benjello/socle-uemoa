@@ -127,6 +127,16 @@ sous `WA/corpus/{senegal,cote_ivoire,mali}/undata/` (fichiers `undata-sna-g{G}-c
   sert qu'au contrôle.
 - 1970-1980 : la série 10 ne chevauche pas la série 20 ; un pont reste à trouver (EDEN, WDI en contrôle).
 
+**Constats du Sénégal** (session senegal, 26/12, table 1.1) :
+- la série 1000 (SCN 2008) est égale à la base 2014 de l'ANSD, à l'arrondi près, sur 1999-2023 ;
+- la série 30 (SCN 1968) est égale à EDEN sur 1979-1989 à ±0,4 près : la « base non identifiée » d'EDEN avant 1990 en
+  vient ;
+- la série 20 est égale à EDEN sur 1970-1978 à 0,6 % près.
+
+**Table 1.2 (prix constants)** : les pages capturées le 26/12 n'ont pas de colonne Value, car la sélection `c=` de l'URL
+excluait les colonnes Base Year et Value. Le lecteur est corrigé (core #198). La recapture attend l'accord de l'auteur
+pour écraser les pages.
+
 Prochaines étapes (ralenties : priorité de l'auteur aux outils et au nettoyage, 26/12) : SN et CI avec le même
 gabarit (CI : pont 2001-2004 par la BDSM) ; emplois du PIB et volumes (1.2) ; relais aux sessions pays.
 
