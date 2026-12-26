@@ -1,4 +1,4 @@
-<!-- 28/12 : 06/2002, 03/2009, 01/2017 lues (sous-agent juriste) ; dates, art. 6 de la 03/2009 et art. 6-8 de la 01/2017 contre-vérifiés par la session principale. -->
+<!-- 25/12 : 06/2002, 03/2009, 01/2017 lues (sous-agent juriste) ; dates, art. 6 de la 03/2009 et art. 6-8 de la 01/2017 contre-vérifiés par la session principale. -->
 <!-- Note du sous-agent juriste (2026-12-27), relue : art. 16, 29, 43 et date de la 02/98 (OCR du scan DGE CI, p. 4, 8, 10, 11) et art. 16, 29, 43 et date de la 02/2009 (pdftotext, p. 2-5) contre-vérifiés par la session principale. -->
 
 # TVA dans l'UEMOA : directives d'harmonisation

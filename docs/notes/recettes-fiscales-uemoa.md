@@ -1,4 +1,4 @@
-<!-- 29/12/2026 : lu par la session principale (pdftotext du BO n° 113, pages du PDF, pas les numéros imprimés qui valent PDF − 1). -->
+<!-- 25/12/2026 : lu par la session principale (pdftotext du BO n° 113, pages du PDF, pas les numéros imprimés qui valent PDF − 1). -->
 
 # Agrégat « recettes fiscales » de la surveillance multilatérale UEMOA
 

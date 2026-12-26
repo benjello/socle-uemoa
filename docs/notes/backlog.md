@@ -50,7 +50,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   (voir `docs/notes/tec-uemoa-cedeao.md`).
 - TEC : textes primaires lus le 25/12 (02/97, A/DEC.17/01/06, A/SA.1/06/09, protocole A/P1/7/96 du PC
   CEDEAO 0,5 %, déclaration d'Abuja du 15/12/2014), versés dans la note (PR #11). Puis PR #12 : PCS (04/96, 07/99,
-  03/2017, 01/2018, 01/2019) et règlement 02/2000. 27/12 : C/REG.1/09/13 (MCP : TAI, TCP, plafond 70 %)
+  03/2017, 01/2018, 01/2019) et règlement 02/2000. 25/12 : C/REG.1/09/13 (MCP : TAI, TCP, plafond 70 %)
   lu et `verifie` ; C/REG.1/06/13 et 06/2014 seulement `atteste` (visas), textes non trouvés en ligne.
   25/12 (PR #25) : BO UEMOA de 2014 épuisé (aucun BO 2014-début 2015 en ligne) ; 06/2014 `atteste` par le rapport
   2015 de surveillance commerciale (art. 5 nouveau cité, structure 5 899 lignes), 07/2014 identifié (liste des
@@ -58,26 +58,26 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   le CDX de la Wayback Machine (hors service le 26/12) et quelques douanes nationales.
   Restes (très faible rendement) : ces deux textes, l'annexe de C/REG.1/09/13, la prorogation C/REG.13/09/20.
   Report aux guides SN, CI, ML : citer leur acte national s'ils appliquent TAI ou TCP.
-- TVA : 27/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
-  5-10 % sur dix lignes au plus depuis 2009, seuils). 28/12 : 06/2002 (art. 1-4), 03/2009 (fourchettes d'accises)
+- TVA : 25/12, `docs/notes/tva-uemoa.md` (directives 02/98 et 02/2009 `verifie` : taux 15-20 %, taux réduit
+  5-10 % sur dix lignes au plus depuis 2009, seuils). 25/12 : 06/2002 (art. 1-4), 03/2009 (fourchettes d'accises)
   et 01/2017 (tabacs 50-150 %, conformité au 31/12/2019) `verifie`. Restes : annexe de la 06/2002, 03/98 d'origine, art. 21 d'origine, absence de directive TVA après 2009 : `atteste` pour 2019-2025 (26/12, BO n° 95 et 105-126 dépouillés, OCR des scannés) ; trou BO 96-104 (2016-2019) hors ligne.
   Reports aux guides : **CI** sourcer la transposition du taux réduit de 9 % (pas de taux réduit avant la
   02/2009) ; **SN** identifier le texte national du taux réduit de 10 % de 2011 ; **ML** aucune mention des
   directives TVA dans ses dispositifs.
-  Accises (28/12) : guides **SN, CI, ML** vérifier que leur taux d'accise sur les tabacs est dans 50-150 % depuis
+  Accises (25/12) : guides **SN, CI, ML** vérifier que leur taux d'accise sur les tabacs est dans 50-150 % depuis
   le 31/12/2019 (directive 01/2017) et citer l'acte national ; ne pas citer la 03/98 pour les tabacs après 2019.
-- Recettes fiscales (29/12) : `docs/notes/recettes-fiscales-uemoa.md`, décision 01/2022/CM/UEMOA `verifie`
+- Recettes fiscales (25/12) : `docs/notes/recettes-fiscales-uemoa.md`, décision 01/2022/CM/UEMOA `verifie`
   (droits constatés, exonérations nettes sauf marchés sur financement extérieur, PCS/PC exclus, collectivités
   incluses, cotisations sociales exclues). Report aux guides **SN, CI, ML** : tout taux de pression fiscale cité doit dire s'il
   suit la définition de 2022 (séries antérieures non harmonisées).
-- Pacte de convergence (29/12) : `docs/notes/pacte-convergence-uemoa.md`, AA 01/2015 (copie DGE CI), Déclaration
+- Pacte de convergence (25/12) : `docs/notes/pacte-convergence-uemoa.md`, AA 01/2015 (copie DGE CI), Déclaration
   du 27/04/2020 (suspension) et décision 02/2022 (masse salariale = rémunération des salariés TOFE, cotisations
   patronales, collectivités et sécurité sociale incluses, avantages en nature à 5 % du prix d'acquisition) `verifie`.
   Restes : **nouvel acte additionnel signé le 22/10/2026** (texte, numéro, critères, entrée en vigueur) à chercher
   dès publication (uemoa.int, BO) ; texte de la « révision des critères » évoquée par l'annexe 02/2022 ; ~~RSM juin 2026~~ lu le
-  29/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
+  25/12 (avis du Conseil des ministres du 03/04/2025 sur le projet de pacte ; cinq indicateurs suivis sans norme ;
   uemoa.int joignable avec `curl -k`, certificat en défaut) ; AA 01/2015 à recouper avec le BO de 2015 (absent de la liste
-  `uemoa.int/bulletins-officiels-de-l-union` le 29/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
+  `uemoa.int/bulletins-officiels-de-l-union` le 25/12, qui commence plus tard). BO n° 124-126 (2025) : pas de
   « pacte de convergence » dans la couche texte, mais n° 126 en partie scanné (14 Ko de texte) : non concluant. 25/12 : BO n° 126
   toujours le dernier en ligne ; note de cadrage macroéconomique (oct. 2026, veille de la signature) lue : ne cite
   pas le nouvel acte, compte des pays « respectant » les indicateurs et invoque le règlement 10/2007 (masse
@@ -107,7 +107,7 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
 ## Reports antérieurs (README)
 
 - ~~Commun régional non encore versé ici : TEC CEDEAO, directives UEMOA TVA~~ : notes `tec-uemoa-cedeao.md`
-  et `tva-uemoa.md` (27/12).
+  et `tva-uemoa.md` (25/12).
 - ~~Table `BASES` : anciennes bases CI (1996 ?), ML (1997 ?), SN (1999 ?) à confirmer~~ : vérifiées le 25/12/2026
   (DGBF annexe 3 DPBEP 2023-2025 p. 39 ; INSTAT révision 2015-2016 p. 7 ; ANSD synthèse PRCN p. 7, copie Internet
   Archive 2023-03-13), libellés sans « ? » en 0.6.0. Report à **sources-afrique-ouest** (noté dans son `backlog-stats.md`,
@@ -125,6 +125,28 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   `ppg-undata-sna`, #186 `ppg-splice`) ; UNdata 1.1-1.2 capturés pour SN, CI et ML ; banc d'essai du Mali : raccord
   = INSTAT sur 1990-2023. Restes (ralentis par la priorité outils et nettoyage) : séries SN et CI, emplois et
   volumes, pont CI 2001-2004, pont ML 1970-1980, branches (2.x) et S13 (4.5) non capturés.
+
+- **Contrôles de nettoyage du 26/12** (liste `cote-divoire/docs/notes/consignes-controles.md`) :
+  - tests : 29 réussis ;
+  - backlog : aucun renvoi par numéro de ligne ; 14 dates futures (27 à 29/12) écrites le 25/12 d'après `git blame`,
+    corrigées en 25/12 ; les « 31/12/2019 » restants sont des dates juridiques ;
+  - liens des notes : 37 URL, aucune cassée (les 404 apparents venaient de l'extraction : URL avec apostrophe ou
+    parenthèse) ;
+  - branches : 10 locales et 14 distantes déjà fusionnées, supprimées ;
+  - catalogue, intégrité et cohérence des caches : sans objet ici (paquet sans corpus) ; fait pour le dépôt de
+    sources (west-africa #12) ;
+  - statuts « annonce » : un seul (mention AUDITIA de directives fiscales révisées en 2025, `tva-uemoa.md`), relu
+    sans changement.
+- **UNdata table 1.2** : les pages capturées le 26/12 n'ont pas de colonne Value (sélection `c=` de l'URL). Lecteur
+  corrigé (core #198 : correspondance par en-tête, plus de `c=`). [ ] Recapturer les tables 1.2 des trois pays :
+  cela écrase des fichiers sous ~/data, accord de l'auteur demandé.
+- **Règle Q83 a** (SHA256SUMS) : à supprimer dossier par dossier, avec l'accord de l'auteur à chaque fois, quand
+  `ppg-catalog check` ne signale plus de fichier sans SHA256 et que core #195 est fusionnée. Pour west-africa, il
+  reste 2 216 fichiers sans SHA256 (notices FAOLEX et NATLEX, traitées par core) : pas encore.
+- **Reçus de roadmap, à faire sans urgence** (dépôts openfisca-ceq-afrique-ouest et openfisca-ceq, porteur à
+  confirmer) :
+  - dossier de configuration openfisca-data-manager 7.8 (Q67 b) ;
+  - openfisca-mali 3.2.1 (revenus nets en entrée ; vérifier l'épinglage et `ceq_framework.py`).
 
 ## Informations reçues (roadmap, 26/12)
 
