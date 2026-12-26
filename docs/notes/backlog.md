@@ -173,6 +173,27 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
   donc des dérivés. Leur généalogie est à documenter côté afrique-ouest quand le chantier des injecteurs arrivera aux
   couples ouest-africains (modèle : `cote-divoire/docs/notes/env-2015-genealogie.md`). Le porteur reste à désigner
   par roadmap (sources-afrique-ouest ou openfisca-ceq-afrique-ouest).
+- **Q87 a** (auteur, 26/12), séries longues du PIB, tous pays. (1) Affichage : toutes les séries ensemble, en retenant
+  les séries rétropolées (bases officielles et leurs rétropolations), sans raccord ; écarts sur les années communes en
+  note (modèle senegal #100) ; EDEN, WDI et WEO en comparaison. (2) Ratios au PIB : normalisation PAR PÉRIODE
+  (chaque année prend la base officielle la plus récente qui la couvre), ruptures marquées, aucun coefficient calculé.
+  (3) Un relevé documentaire garde le PIB de son propre document. Conséquence ici : `ppg-splice` reste un outil de
+  contrôle et ne fournit pas la série de normalisation des guides. Le § 6 de `comptes-nationaux-longs.md` est à
+  réviser dans ce sens (report, sans urgence ; les guides pays intègrent eux-mêmes).
+- **cote-divoire (26/12, PR #116, `pib-long-undata-2026-12-26.md`)** : avant 1985, la série EDEN du PIB nominal CI
+  (AAASR1015A0BP) est DÉCALÉE dans le temps. EDEN 1975-1984 = SCN 1968 d'UNdata (1.1, série 10) deux ans plus tôt ;
+  1972-1973 : un an plus tôt. Le FMI (SM/86/128) confirme UNdata. Le Sénégal avait trouvé EDEN aligné sur la série 20
+  en 1970-1978. Report : contrôler le Mali (EDEN avant 1985 contre UNdata). Autres constats CI : UNdata 1000 = base 2015 ;
+  la rétropolation officielle 1996-2014 est un coefficient constant de 1,3823 ; WEO avant 1990 ≈ SCN 1968 × 1,382 ;
+  aucun chevauchement entre les segments UNdata.
+- **Règle commune des modèles** (roadmap, 26/12) : revenus = entrées de l'injecteur ; TVA et accises calculées par
+  le cadre CEQ. Aucun modèle ici : rien à faire.
+- **OUT-06 Sénégal (confié par roadmap, fait le 26/12)** : cas d'usage dans openfisca-ceq-afrique-ouest #54
+  (`docs/notes/cas-usage-out06-senegal-2021.md`). La chaîne EHCVM 2021 → CEQ marche en local ; chiffres provisoires.
+  Reports, tous côté openfisca-ceq-afrique-ouest : (a) revenus construits à partir de la dépense (règle de l'auteur
+  du 25/12, appliquée par roadmap ; « TaxIneq exige-t-il le revenu ? » à la réunion du 07/01) ;
+  pensions à zéro ; transferts publics ; colonnes `A_DECIDER` ; accises ; cibles 2021 ; `incidence_table`
+  (digits et period non transmis en récursion).
 
 ## Décisions prises
 
