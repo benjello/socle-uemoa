@@ -258,8 +258,17 @@ et de distribution secondaire ; TOFE = recettes fiscales, salaires, solde global
   - indécidable sans table de passage TOFE → comptes des administrations publiques (introuvable le 26/12). Seuls les
     impôts et les intérêts se comparent de façon robuste.
 
-Reports : annexes statistiques des articles IV du FMI (GFSM 2014), TOFE GFSM 2014 de la DPEE, nouvelle base 2021 de
-l'ANSD (note du 30/06/2026, qui pourrait intégrer l'audit).
+Articles IV du FMI (27/12, chercheur-sources, relu sur les textes extraits) : **pas de solde des administrations
+publiques ni de table de passage**. verifie : CR 19/27 (annexe, « data for this coverage have only been reported for
+2015 », couverture general government) ; CR 22/8, tableau 4 « Budgetary Central Government Operations, GFSM 2001 Classification » : net
+lending/borrowing −528 (2019) et −903 (2020), soit **exactement le solde TOFE** d'EDEN ; CR 19/27, tableau 4 : −362
+(2017). Le FMI reprend donc le TOFE de l'administration centrale budgétaire (GFSM 2001, pas 2014) ; l'écart au B.9
+(−176 en 2017, +607 en 2020) n'y est pas expliqué. L'acquisition nette d'actifs non financiers de l'administration
+centrale (1 317 Md en 2020, CR 22/8) est la ligne à confronter à la FBCF du S13, sans décomposition ANSD lue.
+Copies lues : web.archive.org (CR 22/8 du 9/2/2026, CR 19/27 du 26/9/2026) ; imf.org en 403 ; CR 23/30 introuvable.
+
+Reports : TOFE GFSM 2014 de la DPEE ; base GFS du FMI (general government 2015 et suivantes, déclaré à STA) ; nouvelle
+base 2021 de l'ANSD (note du 30/06/2026, qui pourrait intégrer l'audit) ; CR 23/30 et revues 2023-2024.
 
 ## 7. Reports et lacunes
 
