@@ -137,15 +137,23 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
     sources (west-africa #12) ;
   - statuts « annonce » : un seul (mention AUDITIA de directives fiscales révisées en 2025, `tva-uemoa.md`), relu
     sans changement.
-- **UNdata table 1.2** : les pages capturées le 26/12 n'ont pas de colonne Value (sélection `c=` de l'URL). Lecteur
-  corrigé (core #198 : correspondance par en-tête, plus de `c=`). [ ] Recapturer les tables 1.2 des trois pays :
-  cela écrase des fichiers sous ~/data, accord de l'auteur demandé.
-- **Règle Q83 a** (SHA256SUMS) : à supprimer dossier par dossier, avec l'accord de l'auteur à chaque fois, quand
-  `ppg-catalog check` ne signale plus de fichier sans SHA256 et que core #195 est fusionnée. Pour west-africa, il
-  reste 2 216 fichiers sans SHA256 (notices FAOLEX et NATLEX, traitées par core) : pas encore.
+- **UNdata table 1.2** : lecteur corrigé (core #198 : correspondance par en-tête, plus de `c=`). Recapture des
+  48 pages avec écrasement (Q84 a, accord de l'auteur), par `ppg-undata-sna fetch --refresh`. Résultat : SN 986
+  lignes, CI 487, ML 853, toutes avec une valeur ; années de base SN 1977, 1987, 1999 et 2014 (séries 20, 30, 100,
+  1000). Lignes g102 de `catalogue.csv` mises à jour (URL, SHA256) ; pages inscrites aussi dans `provenance.csv`.
+  Correction de senegal : les anciennes pages contenaient sans doute les valeurs (13 cellules) ; c'est le lecteur
+  par position qui échouait.
+- **Règle Q83 a** (SHA256SUMS) : 26/12, 31 SHA256SUMS de west-africa supprimés (accord de l'auteur par data-guard).
+  Chaque empreinte avait été vérifiée dans un catalogue (0 manquante). Trois sont gardés, ceux des dossiers parents
+  `corpus/cogneau`, `corpus/cote_ivoire` et `corpus/mali`, dont des sous-dossiers ont encore des constats
+  (FAOLEX, absents). À supprimer quand `ppg-catalog check` sera propre pour eux.
+- **ppg-sanity** (core #200), lancé le 26/12 avec `--no-network` : 0 erreur, 0 avertissement ; une information (aucune
+  entrée du manifeste de données pour ce dépôt, normal pour un paquet régional). `build/` ignoré par git.
 - **Reçus de roadmap, à faire sans urgence** (dépôts openfisca-ceq-afrique-ouest et openfisca-ceq, porteur à
   confirmer) :
-  - dossier de configuration openfisca-data-manager 7.8 (Q67 b) ;
+  - ~~dossier de configuration openfisca-data-manager 7.8 (Q67 b)~~ : fait pour openfisca-ceq-afrique-ouest
+    (#53, fusionnée : module `config_directory`, ordre de DM 7.8, ancien dossier en repli, 5 lecteurs). Reste
+    openfisca-ceq (`tools/indirect_taxation/consumption_items_nomenclature.py`) ;
   - openfisca-mali 3.2.1 (revenus nets en entrée ; vérifier l'épinglage et `ceq_framework.py`).
 
 ## Informations reçues (roadmap, 26/12)
