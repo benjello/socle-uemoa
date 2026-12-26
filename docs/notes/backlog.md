@@ -162,7 +162,10 @@ Mis à jour le 25/12/2026. Plan de la migration : `plan-migration-org-ppg.md` (s
     openfisca-ceq (#123, fusionnée avec `--admin` : relecture requise, CI verte ; version 3.0.2 publiée sur PyPI). Report :
     le `uv.lock` d'openfisca-ceq-afrique-ouest est encore en 3.0.x antérieure (sa contrainte `>=3.0,<4` admet la
     3.0.2) ;
-  - openfisca-mali 3.2.1 (revenus nets en entrée ; vérifier l'épinglage et `ceq_framework.py`).
+  - ~~openfisca-mali 3.2.1~~ : suite complète d'openfisca-ceq-afrique-ouest (master ccdfd89) passée en local le 26/12
+    avec les données (CEQ 3.0.2, mali 3.2.1, extras dev, app, senegal, mali, cote-d-ivoire ; plafond 14 Go) :
+    158 réussis, 29 ignorés (fichiers TaxIneq EMOP, ENV, ESPS absents ; labs `public_policy_lab_mali` et
+    `_cote_divoire` non installés). Les tests EHCVM 2021 du Mali tournent et passent.
 
 - **west-africa** (consigne roadmap, core#227) : `scripts/couche_texte.py` remplacé par `ppg-text-layer` (west-africa
   #14, fusionnée ; sortie identique sur un PDF test). Les mentions de `couche_texte.py` dans les notes datées restent.
