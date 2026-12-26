@@ -267,6 +267,15 @@ lending/borrowing −528 (2019) et −903 (2020), soit **exactement le solde TOF
 centrale (1 317 Md en 2020, CR 22/8) est la ligne à confronter à la FBCF du S13, sans décomposition ANSD lue.
 Copies lues : web.archive.org (CR 22/8 du 9/2/2026, CR 19/27 du 26/9/2026) ; imf.org en 403 ; CR 23/30 introuvable.
 
+Apport de senegal (27/12, relu ici sur le PDF) : les deux lignes de dépenses d'EDEN ne viennent pas du même millésime. La
+ligne D2 (KKKFP1024A0AP) est le TOFE d'avant l'audit (recettes − D2 = solde caisse = Cour, tab. 39 = FMI). La ligne D1
+(KKKFP1023A0AP) mêle des millésimes. Source cohérente d'après l'audit : MFB/MEPC, « Développements économiques
+récents », avril 2026, tableau 14 « Opérations financières de l'État 2019-2031 », p. 56
+(`WA/corpus/senegal/sn-developpements-economiques-recents-2026-04.pdf`, verifie). Son solde budgétaire global vaut
+−1 870, −1 359, −2 067, −2 788 et −2 749 Md pour 2019-2023. Rapporté à ce solde, le B.9 de l'ANSD (d'avant l'audit :
+−211, −296, −835, −638 Md pour 2019-2022) ne fait plus que 0,11 à 0,40. **L'écart s'élargit**, ce qui confirme que les
+comptes des administrations publiques de la base 2014 n'intègrent pas l'audit.
+
 Reports : TOFE GFSM 2014 de la DPEE ; base GFS du FMI (general government 2015 et suivantes, déclaré à STA) ; nouvelle
 base 2021 de l'ANSD (note du 30/06/2026, qui pourrait intégrer l'audit) ; CR 23/30 et revues 2023-2024.
 
